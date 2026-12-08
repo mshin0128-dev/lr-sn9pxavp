@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 長文リーディング  APP_VERSION: v2026.12.08a -->
+<!-- 長文リーディング  APP_VERSION: v2026.12.08b -->
 <html lang="ja">
 <head>
 <meta charset="utf-8">
@@ -21,6 +21,8 @@
   --warn:#e8b46f; --warn-soft:#3a3122;
   --shadow:0 6px 24px rgba(0,0,0,.45); --shadow-card:0 8px 24px rgba(0,0,0,.3); --shadow-tab:0 10px 28px rgba(0,0,0,.4);
   --hdr:4.35rem; --st:env(safe-area-inset-top,0px); --sb:env(safe-area-inset-bottom,0px);
+  /* 下のタブバーの下端から画面下端までの距離。ホームインジケーター(safe-area の下のほう約13px)に少し重ならない程度 */
+  --tabgap:max(10px, calc(var(--sb) - 18px)); --tabh:64px;
   --sl:env(safe-area-inset-left,0px); --sr:env(safe-area-inset-right,0px);
   color-scheme:dark;
 }
@@ -37,6 +39,12 @@ html[data-fs="s"]{font-size:14.5px} html[data-fs="l"]{font-size:18px}
 html,body{margin:0;padding:0;height:100%;background:var(--bg);color:var(--text);overflow:hidden}
 body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Segoe UI",sans-serif;
   line-height:1.6;touch-action:manipulation;overflow-wrap:anywhere;word-break:normal;-webkit-user-select:none;user-select:none;position:fixed;inset:0}
+/* iOS のホーム画面版(standalone)で、縦向きに起動すると画面が上のステータスバーの高さぶん短くなり、
+   下に帯状の空きができることがある。100vh は画面全体の高さなので、standalone のときだけ 100vh にして下まで伸ばす */
+@media (display-mode: standalone), (display-mode: fullscreen){
+  html,body{height:100vh}
+  body{bottom:auto}
+}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;touch-action:manipulation}
 a{color:var(--accent)}
 svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
@@ -56,10 +64,10 @@ svg.i.sm{width:17px;height:17px}
 #hGear{color:var(--sub)}
 /* ---------- layout ---------- */
 #main{position:fixed;left:0;right:0;top:calc(var(--hdr) + var(--st));bottom:0;overflow:hidden}
-.scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:14px 16px calc(104px + var(--sb))}
+.scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:14px 16px calc(var(--tabgap) + var(--tabh) + 18px)}
 .scroll.notab{padding-bottom:calc(30px + var(--sb))}
 .scroll.hasplayer{padding-bottom:calc(230px + var(--sb))}
-#tabs{position:fixed;left:calc(12px + var(--sl));right:calc(12px + var(--sr));bottom:calc(8px + var(--sb));max-width:456px;margin:0 auto;display:flex;gap:2px;background:var(--surface);
+#tabs{position:fixed;left:calc(12px + var(--sl));right:calc(12px + var(--sr));bottom:var(--tabgap);max-width:456px;margin:0 auto;display:flex;gap:2px;background:var(--surface);
   border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow-tab);z-index:20;padding:6px}
 #tabs.off{display:none}
 #tabs button{flex:1 1 0;min-width:0;min-height:44px;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.6875rem;color:var(--sub);border-radius:20px}
@@ -188,7 +196,7 @@ svg.i.sm{width:17px;height:17px}
 .vdet .btns{margin-top:10px}
 /* ---------- dict card ---------- */
 #card{position:fixed;left:10px;right:10px;z-index:40;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
-  padding:12px 44px 14px 14px;max-height:50vh;overflow-y:auto;overflow-x:hidden;bottom:calc(84px + var(--sb))}
+  padding:12px 44px 14px 14px;max-height:50vh;overflow-y:auto;overflow-x:hidden;bottom:calc(var(--tabgap) + var(--tabh) + 10px)}
 #card[hidden]{display:none}
 #card .x{position:absolute;top:6px;right:6px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:var(--sub);border-radius:10px}
 #card .hw{font-weight:800;font-size:1.1rem;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;min-width:0}
@@ -213,7 +221,7 @@ svg.i.sm{width:17px;height:17px}
 #modal .mq{font-weight:700;font-size:1.05rem;margin:0 0 10px}
 #modal .mn{font-size:.86rem;color:var(--sub);margin:0 0 6px}
 #modal .btns{margin-top:16px}
-#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + var(--sb));z-index:70;background:var(--text);color:var(--bg);padding:9px 16px;border-radius:12px;font-size:.86rem;max-width:calc(100% - 40px);text-align:center}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--tabgap) + var(--tabh) + 16px);z-index:70;background:var(--text);color:var(--bg);padding:9px 16px;border-radius:12px;font-size:.86rem;max-width:calc(100% - 40px);text-align:center}
 #toast[hidden]{display:none}
 #boot{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--sub);padding:20px;text-align:center}
 .errnote{text-align:center;color:var(--sub);padding:30px 10px}
@@ -250,7 +258,7 @@ svg.i.sm{width:17px;height:17px}
 <audio id="audio" preload="auto" playsinline></audio>
 <script>
 'use strict';
-const APP_VERSION='v2026.12.08a';
+const APP_VERSION='v2026.12.08b';
 const LS_KEY='longread.v1';
 const WEBLIO='https://www.weblio.jp/content/';
 const RATES=[0.6,0.7,0.8,0.9,1.0,1.2];
@@ -319,6 +327,19 @@ function removeVocab(id){
   /* 墓石に最初に記録した日時(at)も残し、記録し直したときに元の日付を引き継ぐ */
   STORE.del[id]={t:Date.now(),at:(v&&v.at)||null};
   saveStore();
+}
+/* 記録した語の意味。記録したときの意味が空（08a で辞書に無かった語）なら、今の辞書でもう一度引く */
+function vocabMeaning(x){
+  if(x.ja)return {ja:x.ja,pos:x.pos||''};
+  const p=PB[x.pid];
+  if(p&&typeof x.si==='number'&&typeof x.wf==='number'&&typeof x.wt==='number'){
+    const s=p.sentBySi[x.si];
+    if(s){const e=findEntry(p,s,x.wf,x.wt);if(e&&e.ja)return {ja:e.ja,pos:e.pos||x.pos||''};}
+  }
+  const words=String(x.text||'').trim().split(/\s+/);
+  if(words.length===1){const c=commonLookup(stripEdgePunct(words[0]));if(c&&c.ja)return {ja:c.ja,pos:c.pos||x.pos||''};}
+  if(p){const g=(p.glossary||[]).find(g=>normText(g.term)===normText(x.text));if(g&&g.ja)return {ja:g.ja,pos:g.pos||x.pos||''};}
+  return {ja:'',pos:x.pos||''};
 }
 function vocabList(){return Object.keys(STORE.vocab).map(k=>STORE.vocab[k]).filter(x=>isObj(x)&&x.id&&x.text);}
 
@@ -391,24 +412,74 @@ function glExact(s,f,t){return (s.gl||[]).find(e=>e.f===f&&e.t===t)||null;}
 function glOverlaps(s,f,t){
   return (s.gl||[]).filter(e=>e.t>e.f&&!(e.f===f&&e.t===t)&&e.f<=t&&e.t>=f);
 }
-function stemCandidates(w){
-  const out=[w];
-  if(/ies$/.test(w)&&w.length>4)out.push(w.slice(0,-3)+'y');
-  if(/es$/.test(w)){out.push(w.slice(0,-2));out.push(w.slice(0,-1));}
-  if(/s$/.test(w)&&!/ss$/.test(w))out.push(w.slice(0,-1));
-  if(/ing$/.test(w)){
-    const base=w.slice(0,-3);out.push(base);out.push(base+'e');
-    if(base.length>2&&/([bcdfgklmnprtvz])\1$/.test(base))out.push(base.slice(0,-1));
+/* 語形変化を元の形に戻した候補（優先順）。_dict_work/lemma.py と同じ規則 */
+const IRREG={am:'be',is:'be',are:'be',was:'be',were:'be',been:'be',being:'be',
+  did:'do',does:'do',done:'do',went:'go',gone:'go',had:'have',has:'have',having:'have',
+  made:'make',said:'say',says:'say',took:'take',taken:'take',got:'get',gotten:'get',
+  saw:'see',seen:'see',came:'come',knew:'know',known:'know',thought:'think',found:'find',
+  gave:'give',given:'give',told:'tell',became:'become',left:'leave',felt:'feel',brought:'bring',
+  began:'begin',begun:'begin',kept:'keep',held:'hold',wrote:'write',written:'write',stood:'stand',
+  heard:'hear',meant:'mean',met:'meet',ran:'run',paid:'pay',sat:'sit',spoke:'speak',spoken:'speak',
+  led:'lead',grew:'grow',grown:'grow',lost:'lose',fell:'fall',fallen:'fall',sent:'send',built:'build',
+  understood:'understand',drew:'draw',drawn:'draw',broke:'break',broken:'break',spent:'spend',rose:'rise',risen:'rise',
+  drove:'drive',driven:'drive',bought:'buy',wore:'wear',worn:'wear',chose:'choose',chosen:'choose',sought:'seek',
+  threw:'throw',thrown:'throw',caught:'catch',dealt:'deal',slept:'sleep',taught:'teach',sold:'sell',shook:'shake',shaken:'shake',
+  won:'win',forgot:'forget',forgotten:'forget',lay:'lie',laid:'lay',ate:'eat',eaten:'eat',hid:'hide',hidden:'hide',
+  showed:'show',shown:'show',learnt:'learn',lit:'light',struck:'strike',swam:'swim',flew:'fly',flown:'fly',
+  better:'good',best:'good',worse:'bad',worst:'bad',more:'many',most:'many',less:'little',least:'little',further:'far',farther:'far',furthest:'far',
+  men:'man',women:'woman',children:'child',people:'person',feet:'foot',teeth:'tooth',mice:'mouse',lives:'life',knives:'knife',leaves:'leaf',halves:'half',shelves:'shelf',wolves:'wolf',wives:'wife'};
+const CONTR={"can't":'can',"won't":'will',"shan't":'shall',"cannot":'can'};
+function dblCons(b){return b.length>2&&b[b.length-1]===b[b.length-2]&&'aeiousl'.indexOf(b[b.length-1])<0;}
+function stemCandidates(word){
+  const w=String(word||'').toLowerCase().replace(/’/g,"'");
+  const out=[];
+  const add=(x)=>{if(x&&!out.includes(x))out.push(x);};
+  add(w);
+  if(CONTR[w])add(CONTR[w]);
+  const m=/^(.+?)('s|s'|'(?:re|ve|ll|d|m)|n't)$/.exec(w);
+  if(m){
+    const base=m[1],suf=m[2];
+    if(suf==="'s"||suf==="s'")add(base);
+    else{add(base);if(suf==="n't"&&base.endsWith('ca'))add(base+'n');}
   }
-  if(/ed$/.test(w)){
-    const base=w.slice(0,-2);out.push(base);out.push(w.slice(0,-1));out.push(base+'e');
-    if(base.length>2&&/([bcdfgklmnprtvz])\1$/.test(base))out.push(base.slice(0,-1));
+  if(IRREG[w])add(IRREG[w]);
+  const L=w.length;
+  if(L>3&&w.endsWith('ies'))add(w.slice(0,-3)+'y');
+  if(L>3&&w.endsWith('ied'))add(w.slice(0,-3)+'y');
+  if(L>4&&w.endsWith('ier'))add(w.slice(0,-3)+'y');
+  if(L>5&&w.endsWith('iest'))add(w.slice(0,-4)+'y');
+  if(L>3&&w.endsWith('es')){
+    if(/(s|x|z|ch|sh|o)es$/.test(w)){add(w.slice(0,-2));add(w.slice(0,-1));}
+    else{add(w.slice(0,-1));add(w.slice(0,-2));}
   }
-  return [...new Set(out)];
+  if(L>2&&w.endsWith('s')&&!w.endsWith('ss')&&!w.endsWith('us')&&!w.endsWith('is'))add(w.slice(0,-1));
+  if(L>4&&w.endsWith('ing')){
+    const b=w.slice(0,-3);add(b);add(b+'e');
+    if(dblCons(b))add(b.slice(0,-1));
+    if(b.endsWith('y'))add(b.slice(0,-1)+'ie');
+  }
+  if(L>3&&w.endsWith('ed')){
+    const b=w.slice(0,-2);add(b);add(w.slice(0,-1));
+    if(dblCons(b))add(b.slice(0,-1));
+  }
+  if(L>4&&w.endsWith('er')){
+    const b=w.slice(0,-2);add(b);add(w.slice(0,-1));
+    if(dblCons(b))add(b.slice(0,-1));
+  }
+  if(L>5&&w.endsWith('est')){
+    const b=w.slice(0,-3);add(b);add(w.slice(0,-2));
+    if(dblCons(b))add(b.slice(0,-1));
+  }
+  if(L>4&&w.endsWith('ly')){
+    const b=w.slice(0,-2);add(b);
+    if(b.endsWith('i'))add(b.slice(0,-1)+'y');
+    if(b.endsWith('l'))add(b+'l');
+    if(b.endsWith('le'))add(b.slice(0,-1)+'le');
+  }
+  return out;
 }
 function commonLookup(word){
-  const w=word.toLowerCase();
-  for(const cand of stemCandidates(w)){
+  for(const cand of stemCandidates(word)){
     if(COMMON.lemmas[cand])return Object.assign({term:cand},COMMON.lemmas[cand]);
   }
   return null;
@@ -561,7 +632,7 @@ function vocabHTML(v){
         '</span><span class="chev">'+ic('chev','sm')+'</span></button>';
       if(open){
         h+='<div class="vdet">';
-        h+='<div class="ja">'+esc(x.ja||'辞書に載っていません')+'</div>';
+        h+='<div class="ja">'+esc(vocabMeaning(x).ja||'辞書に載っていません')+'</div>';
         if(x.ctx)h+='<div class="ctx">'+highlightCtx(x.ctx,x.text)+'</div>';
         h+='<div class="btns"><button class="btn ghost" data-act="vgoto" data-id="'+esc(x.id)+'">長文の該当箇所を開く</button><button class="btn line" data-act="vdel" data-id="'+esc(x.id)+'">'+ic('trash','sm')+'削除</button></div>';
         h+='</div>';
@@ -731,7 +802,7 @@ function openPassageVocabSheet(pid){
   const items=vocabList().filter(x=>!STORE.del[x.id]&&x.pid===pid).sort((a,b)=>a.si-b.si);
   let body='';
   if(!items.length)body='<div class="empty">記録した語はありません</div>';
-  else body='<div>'+items.map(x=>'<div class="vitem"><div class="vrow"><span class="grow"><span class="t">'+esc(x.text)+'</span><span class="sub">'+(x.kind==='phrase'?'熟語':esc(x.pos||''))+' ・ '+esc(x.ja||'辞書に載っていません')+'</span></span></div></div>').join('')+'</div>';
+  else body='<div>'+items.map(x=>'<div class="vitem"><div class="vrow"><span class="grow"><span class="t">'+esc(x.text)+'</span><span class="sub">'+(x.kind==='phrase'?'熟語':esc(vocabMeaning(x).pos||''))+' ・ '+esc(vocabMeaning(x).ja||'辞書に載っていません')+'</span></span></div></div>').join('')+'</div>';
   showSheet('この長文の記録',body);
 }
 

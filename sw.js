@@ -1,6 +1,6 @@
 /* 長文リーディング Service Worker */
 'use strict';
-const APP_VERSION = 'v2026.12.08a';
+const APP_VERSION = 'v2026.12.08b';
 const CACHE = 'longread-' + APP_VERSION;
 const AUDIO_CACHE = 'longread-audio-v1';
 const SHELL = [
