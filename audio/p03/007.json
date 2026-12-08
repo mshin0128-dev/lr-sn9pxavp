@@ -1,0 +1,108 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 7,
+  "audio": "audio/p03/007.mp3",
+  "duration": 7.104,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.015,
+      "end": 0.3
+    },
+    {
+      "text": "is",
+      "start": 0.3,
+      "end": 0.405
+    },
+    {
+      "text": "a",
+      "start": 0.405,
+      "end": 0.455
+    },
+    {
+      "text": "performance-based",
+      "start": 0.455,
+      "end": 1.357
+    },
+    {
+      "text": "philosophy:",
+      "start": 1.357,
+      "end": 2.403
+    },
+    {
+      "text": "the",
+      "start": 2.403,
+      "end": 2.503
+    },
+    {
+      "text": "goal",
+      "start": 2.503,
+      "end": 2.823
+    },
+    {
+      "text": "is",
+      "start": 2.823,
+      "end": 2.928
+    },
+    {
+      "text": "to",
+      "start": 2.928,
+      "end": 3.013
+    },
+    {
+      "text": "protect",
+      "start": 3.013,
+      "end": 3.439
+    },
+    {
+      "text": "life,",
+      "start": 3.439,
+      "end": 4.023
+    },
+    {
+      "text": "not",
+      "start": 4.023,
+      "end": 4.233
+    },
+    {
+      "text": "to",
+      "start": 4.233,
+      "end": 4.33
+    },
+    {
+      "text": "guarantee",
+      "start": 4.33,
+      "end": 4.855
+    },
+    {
+      "text": "that",
+      "start": 4.855,
+      "end": 4.975
+    },
+    {
+      "text": "the",
+      "start": 4.975,
+      "end": 5.03
+    },
+    {
+      "text": "building",
+      "start": 5.03,
+      "end": 5.43
+    },
+    {
+      "text": "will",
+      "start": 5.43,
+      "end": 5.537
+    },
+    {
+      "text": "be",
+      "start": 5.537,
+      "end": 5.697
+    },
+    {
+      "text": "undamaged.",
+      "start": 5.697,
+      "end": 7.104
+    }
+  ]
+}

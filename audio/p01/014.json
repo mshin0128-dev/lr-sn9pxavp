@@ -1,0 +1,163 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 14,
+  "audio": "audio/p01/014.mp3",
+  "duration": 10.128,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "customer",
+      "start": 0.145,
+      "end": 0.598
+    },
+    {
+      "text": "service",
+      "start": 0.598,
+      "end": 0.998
+    },
+    {
+      "text": "team",
+      "start": 0.998,
+      "end": 1.27
+    },
+    {
+      "text": "agreed",
+      "start": 1.27,
+      "end": 1.605
+    },
+    {
+      "text": "to",
+      "start": 1.605,
+      "end": 1.685
+    },
+    {
+      "text": "work",
+      "start": 1.685,
+      "end": 2.005
+    },
+    {
+      "text": "in",
+      "start": 2.005,
+      "end": 2.095
+    },
+    {
+      "text": "rotating",
+      "start": 2.095,
+      "end": 2.531
+    },
+    {
+      "text": "shifts,",
+      "start": 2.531,
+      "end": 3.25
+    },
+    {
+      "text": "which",
+      "start": 3.25,
+      "end": 3.42
+    },
+    {
+      "text": "allowed",
+      "start": 3.42,
+      "end": 3.74
+    },
+    {
+      "text": "the",
+      "start": 3.74,
+      "end": 3.8
+    },
+    {
+      "text": "company",
+      "start": 3.8,
+      "end": 4.21
+    },
+    {
+      "text": "to",
+      "start": 4.21,
+      "end": 4.301
+    },
+    {
+      "text": "answer",
+      "start": 4.301,
+      "end": 4.621
+    },
+    {
+      "text": "calls",
+      "start": 4.621,
+      "end": 5.021
+    },
+    {
+      "text": "and",
+      "start": 5.021,
+      "end": 5.105
+    },
+    {
+      "text": "emails",
+      "start": 5.105,
+      "end": 5.61
+    },
+    {
+      "text": "from",
+      "start": 5.61,
+      "end": 5.76
+    },
+    {
+      "text": "Monday",
+      "start": 5.76,
+      "end": 6.139
+    },
+    {
+      "text": "to",
+      "start": 6.139,
+      "end": 6.229
+    },
+    {
+      "text": "Friday",
+      "start": 6.229,
+      "end": 6.81
+    },
+    {
+      "text": "even",
+      "start": 6.81,
+      "end": 7.055
+    },
+    {
+      "text": "though",
+      "start": 7.055,
+      "end": 7.245
+    },
+    {
+      "text": "each",
+      "start": 7.245,
+      "end": 7.441
+    },
+    {
+      "text": "individual",
+      "start": 7.441,
+      "end": 8.006
+    },
+    {
+      "text": "worked",
+      "start": 8.006,
+      "end": 8.308
+    },
+    {
+      "text": "only",
+      "start": 8.308,
+      "end": 8.558
+    },
+    {
+      "text": "four",
+      "start": 8.558,
+      "end": 8.841
+    },
+    {
+      "text": "days.",
+      "start": 8.841,
+      "end": 10.128
+    }
+  ]
+}

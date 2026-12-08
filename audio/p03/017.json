@@ -1,0 +1,103 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 17,
+  "audio": "audio/p03/017.mp3",
+  "duration": 7.176,
+  "words": [
+    {
+      "text": "Here,",
+      "start": 0.015,
+      "end": 0.66
+    },
+    {
+      "text": "flexible",
+      "start": 0.66,
+      "end": 1.206
+    },
+    {
+      "text": "bearings,",
+      "start": 1.206,
+      "end": 2.001
+    },
+    {
+      "text": "usually",
+      "start": 2.001,
+      "end": 2.461
+    },
+    {
+      "text": "made",
+      "start": 2.461,
+      "end": 2.706
+    },
+    {
+      "text": "of",
+      "start": 2.706,
+      "end": 2.825
+    },
+    {
+      "text": "layers",
+      "start": 2.825,
+      "end": 3.194
+    },
+    {
+      "text": "of",
+      "start": 3.194,
+      "end": 3.314
+    },
+    {
+      "text": "rubber",
+      "start": 3.314,
+      "end": 3.652
+    },
+    {
+      "text": "and",
+      "start": 3.652,
+      "end": 3.727
+    },
+    {
+      "text": "steel,",
+      "start": 3.727,
+      "end": 4.386
+    },
+    {
+      "text": "are",
+      "start": 4.386,
+      "end": 4.441
+    },
+    {
+      "text": "placed",
+      "start": 4.441,
+      "end": 4.807
+    },
+    {
+      "text": "between",
+      "start": 4.807,
+      "end": 5.107
+    },
+    {
+      "text": "the",
+      "start": 5.107,
+      "end": 5.157
+    },
+    {
+      "text": "foundation",
+      "start": 5.157,
+      "end": 5.823
+    },
+    {
+      "text": "and",
+      "start": 5.823,
+      "end": 5.929
+    },
+    {
+      "text": "the",
+      "start": 5.929,
+      "end": 5.984
+    },
+    {
+      "text": "building.",
+      "start": 5.984,
+      "end": 7.176
+    }
+  ]
+}

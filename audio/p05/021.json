@@ -1,0 +1,78 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 21,
+  "audio": "audio/p05/021.mp3",
+  "duration": 4.536,
+  "words": [
+    {
+      "text": "Look",
+      "start": 0.015,
+      "end": 0.25
+    },
+    {
+      "text": "for",
+      "start": 0.25,
+      "end": 0.385
+    },
+    {
+      "text": "the",
+      "start": 0.385,
+      "end": 0.456
+    },
+    {
+      "text": "limitations,",
+      "start": 0.456,
+      "end": 1.461
+    },
+    {
+      "text": "which",
+      "start": 1.461,
+      "end": 1.636
+    },
+    {
+      "text": "are",
+      "start": 1.636,
+      "end": 1.746
+    },
+    {
+      "text": "often",
+      "start": 1.746,
+      "end": 2.073
+    },
+    {
+      "text": "described",
+      "start": 2.073,
+      "end": 2.643
+    },
+    {
+      "text": "near",
+      "start": 2.643,
+      "end": 2.809
+    },
+    {
+      "text": "the",
+      "start": 2.809,
+      "end": 2.954
+    },
+    {
+      "text": "end",
+      "start": 2.954,
+      "end": 3.144
+    },
+    {
+      "text": "of",
+      "start": 3.144,
+      "end": 3.234
+    },
+    {
+      "text": "the",
+      "start": 3.234,
+      "end": 3.299
+    },
+    {
+      "text": "paper.",
+      "start": 3.299,
+      "end": 4.536
+    }
+  ]
+}

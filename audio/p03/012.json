@@ -1,0 +1,53 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 12,
+  "audio": "audio/p03/012.mp3",
+  "duration": 4.032,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.08
+    },
+    {
+      "text": "second",
+      "start": 0.08,
+      "end": 0.454
+    },
+    {
+      "text": "approach",
+      "start": 0.454,
+      "end": 0.954
+    },
+    {
+      "text": "is",
+      "start": 0.954,
+      "end": 1.074
+    },
+    {
+      "text": "response",
+      "start": 1.074,
+      "end": 1.575
+    },
+    {
+      "text": "control,",
+      "start": 1.575,
+      "end": 2.187
+    },
+    {
+      "text": "sometimes",
+      "start": 2.187,
+      "end": 2.766
+    },
+    {
+      "text": "called",
+      "start": 2.766,
+      "end": 3.076
+    },
+    {
+      "text": "damping.",
+      "start": 3.076,
+      "end": 4.032
+    }
+  ]
+}

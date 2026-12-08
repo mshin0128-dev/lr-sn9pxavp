@@ -1,0 +1,93 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 29,
+  "audio": "audio/p04/029.mp3",
+  "duration": 7.704,
+  "words": [
+    {
+      "text": "Instead,",
+      "start": 0.015,
+      "end": 0.801
+    },
+    {
+      "text": "the",
+      "start": 0.801,
+      "end": 0.931
+    },
+    {
+      "text": "appropriate",
+      "start": 0.931,
+      "end": 1.447
+    },
+    {
+      "text": "choice",
+      "start": 1.447,
+      "end": 1.886
+    },
+    {
+      "text": "depends",
+      "start": 1.886,
+      "end": 2.302
+    },
+    {
+      "text": "on",
+      "start": 2.302,
+      "end": 2.421
+    },
+    {
+      "text": "the",
+      "start": 2.421,
+      "end": 2.471
+    },
+    {
+      "text": "building's",
+      "start": 2.471,
+      "end": 2.901
+    },
+    {
+      "text": "height,",
+      "start": 2.901,
+      "end": 3.36
+    },
+    {
+      "text": "use,",
+      "start": 3.36,
+      "end": 4.005
+    },
+    {
+      "text": "location,",
+      "start": 4.005,
+      "end": 4.823
+    },
+    {
+      "text": "budget,",
+      "start": 4.823,
+      "end": 5.373
+    },
+    {
+      "text": "and",
+      "start": 5.373,
+      "end": 5.463
+    },
+    {
+      "text": "the",
+      "start": 5.463,
+      "end": 5.513
+    },
+    {
+      "text": "skills",
+      "start": 5.513,
+      "end": 5.954
+    },
+    {
+      "text": "available",
+      "start": 5.954,
+      "end": 6.419
+    },
+    {
+      "text": "locally.",
+      "start": 6.419,
+      "end": 7.704
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 7,
+  "audio": "audio/p02/007.mp3",
+  "duration": 12.84,
+  "words": [
+    {
+      "text": "Studies",
+      "start": 0.015,
+      "end": 0.505
+    },
+    {
+      "text": "in",
+      "start": 0.505,
+      "end": 0.625
+    },
+    {
+      "text": "which",
+      "start": 0.625,
+      "end": 0.861
+    },
+    {
+      "text": "volunteers",
+      "start": 0.861,
+      "end": 1.646
+    },
+    {
+      "text": "learned",
+      "start": 1.646,
+      "end": 1.881
+    },
+    {
+      "text": "a",
+      "start": 1.881,
+      "end": 1.906
+    },
+    {
+      "text": "list",
+      "start": 1.906,
+      "end": 2.257
+    },
+    {
+      "text": "of",
+      "start": 2.257,
+      "end": 2.352
+    },
+    {
+      "text": "words",
+      "start": 2.352,
+      "end": 2.717
+    },
+    {
+      "text": "or",
+      "start": 2.717,
+      "end": 2.832
+    },
+    {
+      "text": "a",
+      "start": 2.832,
+      "end": 2.847
+    },
+    {
+      "text": "motor",
+      "start": 2.847,
+      "end": 3.132
+    },
+    {
+      "text": "skill,",
+      "start": 3.132,
+      "end": 3.697
+    },
+    {
+      "text": "such",
+      "start": 3.697,
+      "end": 3.928
+    },
+    {
+      "text": "as",
+      "start": 3.928,
+      "end": 4.033
+    },
+    {
+      "text": "a",
+      "start": 4.033,
+      "end": 4.078
+    },
+    {
+      "text": "sequence",
+      "start": 4.078,
+      "end": 4.548
+    },
+    {
+      "text": "of",
+      "start": 4.548,
+      "end": 4.623
+    },
+    {
+      "text": "finger",
+      "start": 4.623,
+      "end": 4.952
+    },
+    {
+      "text": "movements,",
+      "start": 4.952,
+      "end": 5.63
+    },
+    {
+      "text": "have",
+      "start": 5.63,
+      "end": 5.785
+    },
+    {
+      "text": "repeatedly",
+      "start": 5.785,
+      "end": 6.24
+    },
+    {
+      "text": "found",
+      "start": 6.24,
+      "end": 6.57
+    },
+    {
+      "text": "that",
+      "start": 6.57,
+      "end": 6.663
+    },
+    {
+      "text": "people",
+      "start": 6.663,
+      "end": 6.998
+    },
+    {
+      "text": "who",
+      "start": 6.998,
+      "end": 7.07
+    },
+    {
+      "text": "slept",
+      "start": 7.07,
+      "end": 7.477
+    },
+    {
+      "text": "after",
+      "start": 7.477,
+      "end": 7.697
+    },
+    {
+      "text": "learning",
+      "start": 7.697,
+      "end": 8.033
+    },
+    {
+      "text": "performed",
+      "start": 8.033,
+      "end": 8.476
+    },
+    {
+      "text": "better",
+      "start": 8.476,
+      "end": 8.761
+    },
+    {
+      "text": "the",
+      "start": 8.761,
+      "end": 8.846
+    },
+    {
+      "text": "next",
+      "start": 8.846,
+      "end": 9.168
+    },
+    {
+      "text": "day",
+      "start": 9.168,
+      "end": 9.473
+    },
+    {
+      "text": "than",
+      "start": 9.473,
+      "end": 9.623
+    },
+    {
+      "text": "those",
+      "start": 9.623,
+      "end": 9.878
+    },
+    {
+      "text": "who",
+      "start": 9.878,
+      "end": 9.943
+    },
+    {
+      "text": "stayed",
+      "start": 9.943,
+      "end": 10.253
+    },
+    {
+      "text": "awake",
+      "start": 10.253,
+      "end": 10.66
+    },
+    {
+      "text": "for",
+      "start": 10.66,
+      "end": 10.79
+    },
+    {
+      "text": "the",
+      "start": 10.79,
+      "end": 10.865
+    },
+    {
+      "text": "same",
+      "start": 10.865,
+      "end": 11.174
+    },
+    {
+      "text": "period",
+      "start": 11.174,
+      "end": 11.535
+    },
+    {
+      "text": "of",
+      "start": 11.535,
+      "end": 11.625
+    },
+    {
+      "text": "time.",
+      "start": 11.625,
+      "end": 12.84
+    }
+  ]
+}

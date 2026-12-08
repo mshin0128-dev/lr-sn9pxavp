@@ -1,0 +1,148 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 23,
+  "audio": "audio/p03/023.mp3",
+  "duration": 11.16,
+  "words": [
+    {
+      "text": "Isolation",
+      "start": 0.015,
+      "end": 0.715
+    },
+    {
+      "text": "is",
+      "start": 0.715,
+      "end": 0.863
+    },
+    {
+      "text": "most",
+      "start": 0.863,
+      "end": 1.138
+    },
+    {
+      "text": "effective",
+      "start": 1.138,
+      "end": 1.603
+    },
+    {
+      "text": "for",
+      "start": 1.603,
+      "end": 1.763
+    },
+    {
+      "text": "relatively",
+      "start": 1.763,
+      "end": 2.273
+    },
+    {
+      "text": "stiff,",
+      "start": 2.273,
+      "end": 2.968
+    },
+    {
+      "text": "low-",
+      "start": 2.968,
+      "end": 3.193
+    },
+    {
+      "text": "to",
+      "start": 3.193,
+      "end": 3.283
+    },
+    {
+      "text": "mid-rise",
+      "start": 3.283,
+      "end": 3.827
+    },
+    {
+      "text": "buildings,",
+      "start": 3.827,
+      "end": 4.566
+    },
+    {
+      "text": "whereas",
+      "start": 4.566,
+      "end": 4.891
+    },
+    {
+      "text": "the",
+      "start": 4.891,
+      "end": 4.956
+    },
+    {
+      "text": "benefits",
+      "start": 4.956,
+      "end": 5.452
+    },
+    {
+      "text": "for",
+      "start": 5.452,
+      "end": 5.567
+    },
+    {
+      "text": "very",
+      "start": 5.567,
+      "end": 5.867
+    },
+    {
+      "text": "tall,",
+      "start": 5.867,
+      "end": 6.392
+    },
+    {
+      "text": "flexible",
+      "start": 6.392,
+      "end": 6.842
+    },
+    {
+      "text": "buildings,",
+      "start": 6.842,
+      "end": 7.525
+    },
+    {
+      "text": "which",
+      "start": 7.525,
+      "end": 7.68
+    },
+    {
+      "text": "already",
+      "start": 7.68,
+      "end": 8.09
+    },
+    {
+      "text": "have",
+      "start": 8.09,
+      "end": 8.266
+    },
+    {
+      "text": "long",
+      "start": 8.266,
+      "end": 8.551
+    },
+    {
+      "text": "natural",
+      "start": 8.551,
+      "end": 8.926
+    },
+    {
+      "text": "periods,",
+      "start": 8.926,
+      "end": 9.605
+    },
+    {
+      "text": "are",
+      "start": 9.605,
+      "end": 9.7
+    },
+    {
+      "text": "more",
+      "start": 9.7,
+      "end": 9.945
+    },
+    {
+      "text": "limited.",
+      "start": 9.945,
+      "end": 11.16
+    }
+  ]
+}

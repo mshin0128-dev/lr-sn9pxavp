@@ -1,0 +1,118 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 9,
+  "audio": "audio/p02/009.mp3",
+  "duration": 8.736,
+  "words": [
+    {
+      "text": "Sleep",
+      "start": 0.015,
+      "end": 0.417
+    },
+    {
+      "text": "alternates",
+      "start": 0.417,
+      "end": 0.974
+    },
+    {
+      "text": "between",
+      "start": 0.974,
+      "end": 1.364
+    },
+    {
+      "text": "deep",
+      "start": 1.364,
+      "end": 1.591
+    },
+    {
+      "text": "sleep,",
+      "start": 1.591,
+      "end": 2.243
+    },
+    {
+      "text": "in",
+      "start": 2.243,
+      "end": 2.353
+    },
+    {
+      "text": "which",
+      "start": 2.353,
+      "end": 2.553
+    },
+    {
+      "text": "brain",
+      "start": 2.553,
+      "end": 2.853
+    },
+    {
+      "text": "activity",
+      "start": 2.853,
+      "end": 3.348
+    },
+    {
+      "text": "becomes",
+      "start": 3.348,
+      "end": 3.705
+    },
+    {
+      "text": "slow",
+      "start": 3.705,
+      "end": 4.115
+    },
+    {
+      "text": "and",
+      "start": 4.115,
+      "end": 4.205
+    },
+    {
+      "text": "synchronized,",
+      "start": 4.205,
+      "end": 5.027
+    },
+    {
+      "text": "and",
+      "start": 5.027,
+      "end": 5.157
+    },
+    {
+      "text": "REM",
+      "start": 5.157,
+      "end": 5.402
+    },
+    {
+      "text": "sleep,",
+      "start": 5.402,
+      "end": 5.944
+    },
+    {
+      "text": "which",
+      "start": 5.944,
+      "end": 6.104
+    },
+    {
+      "text": "is",
+      "start": 6.104,
+      "end": 6.209
+    },
+    {
+      "text": "associated",
+      "start": 6.209,
+      "end": 6.899
+    },
+    {
+      "text": "with",
+      "start": 6.899,
+      "end": 7.059
+    },
+    {
+      "text": "vivid",
+      "start": 7.059,
+      "end": 7.374
+    },
+    {
+      "text": "dreams.",
+      "start": 7.374,
+      "end": 8.736
+    }
+  ]
+}

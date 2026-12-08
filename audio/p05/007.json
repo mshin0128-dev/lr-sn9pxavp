@@ -1,0 +1,63 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 7,
+  "audio": "audio/p05/007.mp3",
+  "duration": 4.104,
+  "words": [
+    {
+      "text": "Then",
+      "start": 0.015,
+      "end": 0.285
+    },
+    {
+      "text": "look",
+      "start": 0.285,
+      "end": 0.51
+    },
+    {
+      "text": "at",
+      "start": 0.51,
+      "end": 0.605
+    },
+    {
+      "text": "the",
+      "start": 0.605,
+      "end": 0.655
+    },
+    {
+      "text": "section",
+      "start": 0.655,
+      "end": 1.07
+    },
+    {
+      "text": "headings,",
+      "start": 1.07,
+      "end": 1.775
+    },
+    {
+      "text": "the",
+      "start": 1.775,
+      "end": 1.865
+    },
+    {
+      "text": "figures,",
+      "start": 1.865,
+      "end": 2.518
+    },
+    {
+      "text": "and",
+      "start": 2.518,
+      "end": 2.618
+    },
+    {
+      "text": "the",
+      "start": 2.618,
+      "end": 2.673
+    },
+    {
+      "text": "conclusion.",
+      "start": 2.673,
+      "end": 4.104
+    }
+  ]
+}

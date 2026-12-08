@@ -1,0 +1,68 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 36,
+  "audio": "audio/p05/036.mp3",
+  "duration": 4.728,
+  "words": [
+    {
+      "text": "Finally,",
+      "start": 0.015,
+      "end": 0.691
+    },
+    {
+      "text": "remember",
+      "start": 0.691,
+      "end": 1.087
+    },
+    {
+      "text": "that",
+      "start": 1.087,
+      "end": 1.223
+    },
+    {
+      "text": "reading",
+      "start": 1.223,
+      "end": 1.573
+    },
+    {
+      "text": "papers",
+      "start": 1.573,
+      "end": 1.98
+    },
+    {
+      "text": "is",
+      "start": 1.98,
+      "end": 2.09
+    },
+    {
+      "text": "a",
+      "start": 2.09,
+      "end": 2.125
+    },
+    {
+      "text": "skill",
+      "start": 2.125,
+      "end": 2.526
+    },
+    {
+      "text": "that",
+      "start": 2.526,
+      "end": 2.641
+    },
+    {
+      "text": "improves",
+      "start": 2.641,
+      "end": 3.209
+    },
+    {
+      "text": "with",
+      "start": 3.209,
+      "end": 3.339
+    },
+    {
+      "text": "practice.",
+      "start": 3.339,
+      "end": 4.728
+    }
+  ]
+}

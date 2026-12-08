@@ -1,0 +1,53 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 30,
+  "audio": "audio/p02/030.mp3",
+  "duration": 2.952,
+  "words": [
+    {
+      "text": "Rather,",
+      "start": 0.015,
+      "end": 0.59
+    },
+    {
+      "text": "it",
+      "start": 0.59,
+      "end": 0.68
+    },
+    {
+      "text": "is",
+      "start": 0.68,
+      "end": 0.825
+    },
+    {
+      "text": "that",
+      "start": 0.825,
+      "end": 1.005
+    },
+    {
+      "text": "effort",
+      "start": 1.005,
+      "end": 1.385
+    },
+    {
+      "text": "and",
+      "start": 1.385,
+      "end": 1.495
+    },
+    {
+      "text": "rest",
+      "start": 1.495,
+      "end": 1.801
+    },
+    {
+      "text": "work",
+      "start": 1.801,
+      "end": 2.036
+    },
+    {
+      "text": "together.",
+      "start": 2.036,
+      "end": 2.952
+    }
+  ]
+}

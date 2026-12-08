@@ -1,0 +1,98 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 1,
+  "audio": "audio/p05/001.mp3",
+  "duration": 6.888,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.135
+    },
+    {
+      "text": "sentences",
+      "start": 0.135,
+      "end": 0.755
+    },
+    {
+      "text": "are",
+      "start": 0.755,
+      "end": 0.836
+    },
+    {
+      "text": "long,",
+      "start": 0.836,
+      "end": 1.468
+    },
+    {
+      "text": "the",
+      "start": 1.468,
+      "end": 1.548
+    },
+    {
+      "text": "vocabulary",
+      "start": 1.548,
+      "end": 2.36
+    },
+    {
+      "text": "is",
+      "start": 2.36,
+      "end": 2.455
+    },
+    {
+      "text": "specialized,",
+      "start": 2.455,
+      "end": 3.385
+    },
+    {
+      "text": "and",
+      "start": 3.385,
+      "end": 3.465
+    },
+    {
+      "text": "the",
+      "start": 3.465,
+      "end": 3.505
+    },
+    {
+      "text": "reader",
+      "start": 3.505,
+      "end": 3.896
+    },
+    {
+      "text": "often",
+      "start": 3.896,
+      "end": 4.216
+    },
+    {
+      "text": "cannot",
+      "start": 4.216,
+      "end": 4.606
+    },
+    {
+      "text": "tell",
+      "start": 4.606,
+      "end": 4.918
+    },
+    {
+      "text": "which",
+      "start": 4.918,
+      "end": 5.127
+    },
+    {
+      "text": "parts",
+      "start": 5.127,
+      "end": 5.537
+    },
+    {
+      "text": "are",
+      "start": 5.537,
+      "end": 5.642
+    },
+    {
+      "text": "important.",
+      "start": 5.642,
+      "end": 6.888
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 27,
+  "audio": "audio/p01/027.mp3",
+  "duration": 6.528,
+  "words": [
+    {
+      "text": "Moreover,",
+      "start": 0.015,
+      "end": 0.795
+    },
+    {
+      "text": "a",
+      "start": 0.795,
+      "end": 0.85
+    },
+    {
+      "text": "trial",
+      "start": 0.85,
+      "end": 1.282
+    },
+    {
+      "text": "that",
+      "start": 1.282,
+      "end": 1.407
+    },
+    {
+      "text": "employees",
+      "start": 1.407,
+      "end": 1.952
+    },
+    {
+      "text": "know",
+      "start": 1.952,
+      "end": 2.177
+    },
+    {
+      "text": "about",
+      "start": 2.177,
+      "end": 2.413
+    },
+    {
+      "text": "may",
+      "start": 2.413,
+      "end": 2.648
+    },
+    {
+      "text": "produce",
+      "start": 2.648,
+      "end": 3.057
+    },
+    {
+      "text": "better",
+      "start": 3.057,
+      "end": 3.32
+    },
+    {
+      "text": "results",
+      "start": 3.32,
+      "end": 3.79
+    },
+    {
+      "text": "simply",
+      "start": 3.79,
+      "end": 4.19
+    },
+    {
+      "text": "because",
+      "start": 4.19,
+      "end": 4.486
+    },
+    {
+      "text": "people",
+      "start": 4.486,
+      "end": 4.778
+    },
+    {
+      "text": "want",
+      "start": 4.778,
+      "end": 5.018
+    },
+    {
+      "text": "it",
+      "start": 5.018,
+      "end": 5.092
+    },
+    {
+      "text": "to",
+      "start": 5.092,
+      "end": 5.172
+    },
+    {
+      "text": "succeed.",
+      "start": 5.172,
+      "end": 6.528
+    }
+  ]
+}

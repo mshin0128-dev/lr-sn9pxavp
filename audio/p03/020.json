@@ -1,0 +1,58 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 20,
+  "audio": "audio/p03/020.mp3",
+  "duration": 3.888,
+  "words": [
+    {
+      "text": "As",
+      "start": 0.015,
+      "end": 0.185
+    },
+    {
+      "text": "a",
+      "start": 0.185,
+      "end": 0.215
+    },
+    {
+      "text": "result,",
+      "start": 0.215,
+      "end": 1.021
+    },
+    {
+      "text": "the",
+      "start": 1.021,
+      "end": 1.178
+    },
+    {
+      "text": "upper",
+      "start": 1.178,
+      "end": 1.413
+    },
+    {
+      "text": "structure",
+      "start": 1.413,
+      "end": 1.927
+    },
+    {
+      "text": "can",
+      "start": 1.927,
+      "end": 2.054
+    },
+    {
+      "text": "remain",
+      "start": 2.054,
+      "end": 2.459
+    },
+    {
+      "text": "nearly",
+      "start": 2.459,
+      "end": 2.84
+    },
+    {
+      "text": "elastic.",
+      "start": 2.84,
+      "end": 3.888
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 2,
+  "audio": "audio/p05/002.mp3",
+  "duration": 5.952,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.085
+    },
+    {
+      "text": "common",
+      "start": 0.085,
+      "end": 0.451
+    },
+    {
+      "text": "mistake",
+      "start": 0.451,
+      "end": 0.976
+    },
+    {
+      "text": "is",
+      "start": 0.976,
+      "end": 1.086
+    },
+    {
+      "text": "to",
+      "start": 1.086,
+      "end": 1.161
+    },
+    {
+      "text": "start",
+      "start": 1.161,
+      "end": 1.501
+    },
+    {
+      "text": "at",
+      "start": 1.501,
+      "end": 1.597
+    },
+    {
+      "text": "the",
+      "start": 1.597,
+      "end": 1.652
+    },
+    {
+      "text": "first",
+      "start": 1.652,
+      "end": 1.993
+    },
+    {
+      "text": "line",
+      "start": 1.993,
+      "end": 2.339
+    },
+    {
+      "text": "and",
+      "start": 2.339,
+      "end": 2.439
+    },
+    {
+      "text": "read",
+      "start": 2.439,
+      "end": 2.644
+    },
+    {
+      "text": "every",
+      "start": 2.644,
+      "end": 2.889
+    },
+    {
+      "text": "word",
+      "start": 2.889,
+      "end": 3.223
+    },
+    {
+      "text": "in",
+      "start": 3.223,
+      "end": 3.333
+    },
+    {
+      "text": "order,",
+      "start": 3.333,
+      "end": 3.86
+    },
+    {
+      "text": "as",
+      "start": 3.86,
+      "end": 3.995
+    },
+    {
+      "text": "if",
+      "start": 3.995,
+      "end": 4.115
+    },
+    {
+      "text": "the",
+      "start": 4.115,
+      "end": 4.18
+    },
+    {
+      "text": "paper",
+      "start": 4.18,
+      "end": 4.585
+    },
+    {
+      "text": "were",
+      "start": 4.585,
+      "end": 4.746
+    },
+    {
+      "text": "a",
+      "start": 4.746,
+      "end": 4.761
+    },
+    {
+      "text": "novel.",
+      "start": 4.761,
+      "end": 5.952
+    }
+  ]
+}

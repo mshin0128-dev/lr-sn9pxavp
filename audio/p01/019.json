@@ -1,0 +1,128 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 19,
+  "audio": "audio/p01/019.mp3",
+  "duration": 7.728,
+  "words": [
+    {
+      "text": "Within",
+      "start": 0.015,
+      "end": 0.305
+    },
+    {
+      "text": "a",
+      "start": 0.305,
+      "end": 0.365
+    },
+    {
+      "text": "month,",
+      "start": 0.365,
+      "end": 0.984
+    },
+    {
+      "text": "the",
+      "start": 0.984,
+      "end": 1.064
+    },
+    {
+      "text": "number",
+      "start": 1.064,
+      "end": 1.409
+    },
+    {
+      "text": "of",
+      "start": 1.409,
+      "end": 1.469
+    },
+    {
+      "text": "complaints",
+      "start": 1.469,
+      "end": 2.063
+    },
+    {
+      "text": "had",
+      "start": 2.063,
+      "end": 2.208
+    },
+    {
+      "text": "returned",
+      "start": 2.208,
+      "end": 2.609
+    },
+    {
+      "text": "to",
+      "start": 2.609,
+      "end": 2.699
+    },
+    {
+      "text": "its",
+      "start": 2.699,
+      "end": 2.857
+    },
+    {
+      "text": "previous",
+      "start": 2.857,
+      "end": 3.274
+    },
+    {
+      "text": "level,",
+      "start": 3.274,
+      "end": 3.806
+    },
+    {
+      "text": "and",
+      "start": 3.806,
+      "end": 3.896
+    },
+    {
+      "text": "managers",
+      "start": 3.896,
+      "end": 4.423
+    },
+    {
+      "text": "began",
+      "start": 4.423,
+      "end": 4.739
+    },
+    {
+      "text": "to",
+      "start": 4.739,
+      "end": 4.809
+    },
+    {
+      "text": "see",
+      "start": 4.809,
+      "end": 5.024
+    },
+    {
+      "text": "signs",
+      "start": 5.024,
+      "end": 5.428
+    },
+    {
+      "text": "of",
+      "start": 5.428,
+      "end": 5.514
+    },
+    {
+      "text": "improvement",
+      "start": 5.514,
+      "end": 6.08
+    },
+    {
+      "text": "in",
+      "start": 6.08,
+      "end": 6.185
+    },
+    {
+      "text": "other",
+      "start": 6.185,
+      "end": 6.455
+    },
+    {
+      "text": "areas.",
+      "start": 6.455,
+      "end": 7.728
+    }
+  ]
+}

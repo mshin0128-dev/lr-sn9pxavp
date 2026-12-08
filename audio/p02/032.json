@@ -1,0 +1,108 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 32,
+  "audio": "audio/p02/032.mp3",
+  "duration": 6.552,
+  "words": [
+    {
+      "text": "Seen",
+      "start": 0.015,
+      "end": 0.37
+    },
+    {
+      "text": "in",
+      "start": 0.37,
+      "end": 0.506
+    },
+    {
+      "text": "this",
+      "start": 0.506,
+      "end": 0.711
+    },
+    {
+      "text": "light,",
+      "start": 0.711,
+      "end": 1.304
+    },
+    {
+      "text": "sleep",
+      "start": 1.304,
+      "end": 1.685
+    },
+    {
+      "text": "should",
+      "start": 1.685,
+      "end": 1.855
+    },
+    {
+      "text": "be",
+      "start": 1.855,
+      "end": 1.97
+    },
+    {
+      "text": "regarded",
+      "start": 1.97,
+      "end": 2.451
+    },
+    {
+      "text": "not",
+      "start": 2.451,
+      "end": 2.686
+    },
+    {
+      "text": "as",
+      "start": 2.686,
+      "end": 2.831
+    },
+    {
+      "text": "time",
+      "start": 2.831,
+      "end": 3.219
+    },
+    {
+      "text": "wasted",
+      "start": 3.219,
+      "end": 3.714
+    },
+    {
+      "text": "but",
+      "start": 3.714,
+      "end": 3.839
+    },
+    {
+      "text": "as",
+      "start": 3.839,
+      "end": 3.999
+    },
+    {
+      "text": "an",
+      "start": 3.999,
+      "end": 4.069
+    },
+    {
+      "text": "essential",
+      "start": 4.069,
+      "end": 4.534
+    },
+    {
+      "text": "part",
+      "start": 4.534,
+      "end": 4.835
+    },
+    {
+      "text": "of",
+      "start": 4.835,
+      "end": 4.94
+    },
+    {
+      "text": "learning",
+      "start": 4.94,
+      "end": 5.235
+    },
+    {
+      "text": "itself.",
+      "start": 5.235,
+      "end": 6.552
+    }
+  ]
+}

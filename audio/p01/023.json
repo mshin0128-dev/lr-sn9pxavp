@@ -1,0 +1,153 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 23,
+  "audio": "audio/p01/023.mp3",
+  "duration": 8.52,
+  "words": [
+    {
+      "text": "Several",
+      "start": 0.015,
+      "end": 0.395
+    },
+    {
+      "text": "staff",
+      "start": 0.395,
+      "end": 0.78
+    },
+    {
+      "text": "members",
+      "start": 0.78,
+      "end": 1.171
+    },
+    {
+      "text": "also",
+      "start": 1.171,
+      "end": 1.496
+    },
+    {
+      "text": "said",
+      "start": 1.496,
+      "end": 1.824
+    },
+    {
+      "text": "that",
+      "start": 1.824,
+      "end": 1.929
+    },
+    {
+      "text": "they",
+      "start": 1.929,
+      "end": 2.04
+    },
+    {
+      "text": "used",
+      "start": 2.04,
+      "end": 2.373
+    },
+    {
+      "text": "their",
+      "start": 2.373,
+      "end": 2.548
+    },
+    {
+      "text": "extra",
+      "start": 2.548,
+      "end": 2.881
+    },
+    {
+      "text": "day",
+      "start": 2.881,
+      "end": 3.13
+    },
+    {
+      "text": "to",
+      "start": 3.13,
+      "end": 3.22
+    },
+    {
+      "text": "study",
+      "start": 3.22,
+      "end": 3.585
+    },
+    {
+      "text": "or",
+      "start": 3.585,
+      "end": 3.655
+    },
+    {
+      "text": "care",
+      "start": 3.655,
+      "end": 3.936
+    },
+    {
+      "text": "for",
+      "start": 3.936,
+      "end": 4.096
+    },
+    {
+      "text": "relatives,",
+      "start": 4.096,
+      "end": 4.906
+    },
+    {
+      "text": "which",
+      "start": 4.906,
+      "end": 5.092
+    },
+    {
+      "text": "they",
+      "start": 5.092,
+      "end": 5.197
+    },
+    {
+      "text": "believed",
+      "start": 5.197,
+      "end": 5.597
+    },
+    {
+      "text": "made",
+      "start": 5.597,
+      "end": 5.832
+    },
+    {
+      "text": "them",
+      "start": 5.832,
+      "end": 5.942
+    },
+    {
+      "text": "more",
+      "start": 5.942,
+      "end": 6.142
+    },
+    {
+      "text": "focused",
+      "start": 6.142,
+      "end": 6.631
+    },
+    {
+      "text": "when",
+      "start": 6.631,
+      "end": 6.781
+    },
+    {
+      "text": "they",
+      "start": 6.781,
+      "end": 6.861
+    },
+    {
+      "text": "returned",
+      "start": 6.861,
+      "end": 7.276
+    },
+    {
+      "text": "to",
+      "start": 7.276,
+      "end": 7.361
+    },
+    {
+      "text": "work.",
+      "start": 7.361,
+      "end": 8.52
+    }
+  ]
+}

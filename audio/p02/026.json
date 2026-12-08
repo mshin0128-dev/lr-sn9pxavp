@@ -1,0 +1,78 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 26,
+  "audio": "audio/p02/026.mp3",
+  "duration": 5.616,
+  "words": [
+    {
+      "text": "Avoiding",
+      "start": 0.015,
+      "end": 0.476
+    },
+    {
+      "text": "caffeine",
+      "start": 0.476,
+      "end": 1.06
+    },
+    {
+      "text": "in",
+      "start": 1.06,
+      "end": 1.155
+    },
+    {
+      "text": "the",
+      "start": 1.155,
+      "end": 1.261
+    },
+    {
+      "text": "afternoon",
+      "start": 1.261,
+      "end": 1.895
+    },
+    {
+      "text": "and",
+      "start": 1.895,
+      "end": 2.04
+    },
+    {
+      "text": "limiting",
+      "start": 2.04,
+      "end": 2.485
+    },
+    {
+      "text": "bright",
+      "start": 2.485,
+      "end": 2.805
+    },
+    {
+      "text": "screens",
+      "start": 2.805,
+      "end": 3.336
+    },
+    {
+      "text": "before",
+      "start": 3.336,
+      "end": 3.621
+    },
+    {
+      "text": "bed",
+      "start": 3.621,
+      "end": 3.974
+    },
+    {
+      "text": "may",
+      "start": 3.974,
+      "end": 4.164
+    },
+    {
+      "text": "also",
+      "start": 4.164,
+      "end": 4.51
+    },
+    {
+      "text": "help.",
+      "start": 4.51,
+      "end": 5.616
+    }
+  ]
+}

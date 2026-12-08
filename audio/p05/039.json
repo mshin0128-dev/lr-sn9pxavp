@@ -1,0 +1,88 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 39,
+  "audio": "audio/p05/039.mp3",
+  "duration": 5.544,
+  "words": [
+    {
+      "text": "As",
+      "start": 0.015,
+      "end": 0.18
+    },
+    {
+      "text": "your",
+      "start": 0.18,
+      "end": 0.29
+    },
+    {
+      "text": "knowledge",
+      "start": 0.29,
+      "end": 0.71
+    },
+    {
+      "text": "grows,",
+      "start": 0.71,
+      "end": 1.366
+    },
+    {
+      "text": "familiar",
+      "start": 1.366,
+      "end": 1.807
+    },
+    {
+      "text": "concepts",
+      "start": 1.807,
+      "end": 2.452
+    },
+    {
+      "text": "will",
+      "start": 2.452,
+      "end": 2.587
+    },
+    {
+      "text": "appear",
+      "start": 2.587,
+      "end": 2.852
+    },
+    {
+      "text": "more",
+      "start": 2.852,
+      "end": 3.112
+    },
+    {
+      "text": "often",
+      "start": 3.112,
+      "end": 3.518
+    },
+    {
+      "text": "and",
+      "start": 3.518,
+      "end": 3.618
+    },
+    {
+      "text": "the",
+      "start": 3.618,
+      "end": 3.663
+    },
+    {
+      "text": "reading",
+      "start": 3.663,
+      "end": 4.074
+    },
+    {
+      "text": "will",
+      "start": 4.074,
+      "end": 4.189
+    },
+    {
+      "text": "speed",
+      "start": 4.189,
+      "end": 4.491
+    },
+    {
+      "text": "up.",
+      "start": 4.491,
+      "end": 5.544
+    }
+  ]
+}

@@ -1,0 +1,228 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 6,
+  "audio": "audio/p04/006.mp3",
+  "duration": 13.824,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.155
+    },
+    {
+      "text": "two",
+      "start": 0.155,
+      "end": 0.385
+    },
+    {
+      "text": "materials",
+      "start": 0.385,
+      "end": 0.996
+    },
+    {
+      "text": "work",
+      "start": 0.996,
+      "end": 1.226
+    },
+    {
+      "text": "well",
+      "start": 1.226,
+      "end": 1.436
+    },
+    {
+      "text": "together",
+      "start": 1.436,
+      "end": 1.799
+    },
+    {
+      "text": "partly",
+      "start": 1.799,
+      "end": 2.239
+    },
+    {
+      "text": "because",
+      "start": 2.239,
+      "end": 2.58
+    },
+    {
+      "text": "they",
+      "start": 2.58,
+      "end": 2.71
+    },
+    {
+      "text": "expand",
+      "start": 2.71,
+      "end": 3.196
+    },
+    {
+      "text": "and",
+      "start": 3.196,
+      "end": 3.291
+    },
+    {
+      "text": "contract",
+      "start": 3.291,
+      "end": 3.794
+    },
+    {
+      "text": "by",
+      "start": 3.794,
+      "end": 3.966
+    },
+    {
+      "text": "similar",
+      "start": 3.966,
+      "end": 4.376
+    },
+    {
+      "text": "amounts",
+      "start": 4.376,
+      "end": 4.847
+    },
+    {
+      "text": "when",
+      "start": 4.847,
+      "end": 4.997
+    },
+    {
+      "text": "the",
+      "start": 4.997,
+      "end": 5.047
+    },
+    {
+      "text": "temperature",
+      "start": 5.047,
+      "end": 5.531
+    },
+    {
+      "text": "changes,",
+      "start": 5.531,
+      "end": 6.263
+    },
+    {
+      "text": "and",
+      "start": 6.263,
+      "end": 6.378
+    },
+    {
+      "text": "partly",
+      "start": 6.378,
+      "end": 6.788
+    },
+    {
+      "text": "because",
+      "start": 6.788,
+      "end": 7.074
+    },
+    {
+      "text": "the",
+      "start": 7.074,
+      "end": 7.144
+    },
+    {
+      "text": "concrete",
+      "start": 7.144,
+      "end": 7.619
+    },
+    {
+      "text": "protects",
+      "start": 7.619,
+      "end": 8.069
+    },
+    {
+      "text": "the",
+      "start": 8.069,
+      "end": 8.134
+    },
+    {
+      "text": "steel",
+      "start": 8.134,
+      "end": 8.483
+    },
+    {
+      "text": "from",
+      "start": 8.483,
+      "end": 8.654
+    },
+    {
+      "text": "corrosion,",
+      "start": 8.654,
+      "end": 9.519
+    },
+    {
+      "text": "at",
+      "start": 9.519,
+      "end": 9.589
+    },
+    {
+      "text": "least",
+      "start": 9.589,
+      "end": 9.899
+    },
+    {
+      "text": "as",
+      "start": 9.899,
+      "end": 10.034
+    },
+    {
+      "text": "long",
+      "start": 10.034,
+      "end": 10.31
+    },
+    {
+      "text": "as",
+      "start": 10.31,
+      "end": 10.43
+    },
+    {
+      "text": "the",
+      "start": 10.43,
+      "end": 10.495
+    },
+    {
+      "text": "cover",
+      "start": 10.495,
+      "end": 10.843
+    },
+    {
+      "text": "is",
+      "start": 10.843,
+      "end": 10.96
+    },
+    {
+      "text": "thick",
+      "start": 10.96,
+      "end": 11.21
+    },
+    {
+      "text": "enough",
+      "start": 11.21,
+      "end": 11.583
+    },
+    {
+      "text": "and",
+      "start": 11.583,
+      "end": 11.653
+    },
+    {
+      "text": "remains",
+      "start": 11.653,
+      "end": 12.167
+    },
+    {
+      "text": "in",
+      "start": 12.167,
+      "end": 12.297
+    },
+    {
+      "text": "good",
+      "start": 12.297,
+      "end": 12.497
+    },
+    {
+      "text": "condition.",
+      "start": 12.497,
+      "end": 13.824
+    }
+  ]
+}

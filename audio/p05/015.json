@@ -1,0 +1,43 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 15,
+  "audio": "audio/p05/015.mp3",
+  "duration": 2.88,
+  "words": [
+    {
+      "text": "Then",
+      "start": 0.015,
+      "end": 0.285
+    },
+    {
+      "text": "examine",
+      "start": 0.285,
+      "end": 0.792
+    },
+    {
+      "text": "the",
+      "start": 0.792,
+      "end": 0.852
+    },
+    {
+      "text": "figures",
+      "start": 0.852,
+      "end": 1.334
+    },
+    {
+      "text": "and",
+      "start": 1.334,
+      "end": 1.439
+    },
+    {
+      "text": "tables",
+      "start": 1.439,
+      "end": 1.889
+    },
+    {
+      "text": "closely.",
+      "start": 1.889,
+      "end": 2.88
+    }
+  ]
+}

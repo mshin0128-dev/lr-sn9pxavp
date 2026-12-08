@@ -1,0 +1,83 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 29,
+  "audio": "audio/p03/029.mp3",
+  "duration": 6.048,
+  "words": [
+    {
+      "text": "Each",
+      "start": 0.015,
+      "end": 0.27
+    },
+    {
+      "text": "earthquake",
+      "start": 0.27,
+      "end": 0.842
+    },
+    {
+      "text": "teaches",
+      "start": 0.842,
+      "end": 1.193
+    },
+    {
+      "text": "something",
+      "start": 1.193,
+      "end": 1.578
+    },
+    {
+      "text": "new,",
+      "start": 1.578,
+      "end": 2.128
+    },
+    {
+      "text": "and",
+      "start": 2.128,
+      "end": 2.213
+    },
+    {
+      "text": "the",
+      "start": 2.213,
+      "end": 2.263
+    },
+    {
+      "text": "field",
+      "start": 2.263,
+      "end": 2.623
+    },
+    {
+      "text": "continues",
+      "start": 2.623,
+      "end": 3.159
+    },
+    {
+      "text": "to",
+      "start": 3.159,
+      "end": 3.239
+    },
+    {
+      "text": "revise",
+      "start": 3.239,
+      "end": 3.719
+    },
+    {
+      "text": "its",
+      "start": 3.719,
+      "end": 3.859
+    },
+    {
+      "text": "assumptions",
+      "start": 3.859,
+      "end": 4.467
+    },
+    {
+      "text": "in",
+      "start": 4.467,
+      "end": 4.567
+    },
+    {
+      "text": "response.",
+      "start": 4.567,
+      "end": 6.048
+    }
+  ]
+}

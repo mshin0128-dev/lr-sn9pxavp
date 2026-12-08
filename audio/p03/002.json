@@ -1,0 +1,138 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 2,
+  "audio": "audio/p03/002.mp3",
+  "duration": 8.928,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.135
+    },
+    {
+      "text": "central",
+      "start": 0.135,
+      "end": 0.556
+    },
+    {
+      "text": "question",
+      "start": 0.556,
+      "end": 1.046
+    },
+    {
+      "text": "is",
+      "start": 1.046,
+      "end": 1.183
+    },
+    {
+      "text": "deceptively",
+      "start": 1.183,
+      "end": 1.749
+    },
+    {
+      "text": "simple:",
+      "start": 1.749,
+      "end": 2.715
+    },
+    {
+      "text": "how",
+      "start": 2.715,
+      "end": 2.883
+    },
+    {
+      "text": "can",
+      "start": 2.883,
+      "end": 3.013
+    },
+    {
+      "text": "a",
+      "start": 3.013,
+      "end": 3.063
+    },
+    {
+      "text": "structure",
+      "start": 3.063,
+      "end": 3.604
+    },
+    {
+      "text": "remain",
+      "start": 3.604,
+      "end": 3.938
+    },
+    {
+      "text": "safe",
+      "start": 3.938,
+      "end": 4.393
+    },
+    {
+      "text": "when",
+      "start": 4.393,
+      "end": 4.513
+    },
+    {
+      "text": "subjected",
+      "start": 4.513,
+      "end": 4.998
+    },
+    {
+      "text": "to",
+      "start": 4.998,
+      "end": 5.078
+    },
+    {
+      "text": "forces",
+      "start": 5.078,
+      "end": 5.588
+    },
+    {
+      "text": "that",
+      "start": 5.588,
+      "end": 5.688
+    },
+    {
+      "text": "are",
+      "start": 5.688,
+      "end": 5.768
+    },
+    {
+      "text": "far",
+      "start": 5.768,
+      "end": 6.042
+    },
+    {
+      "text": "larger",
+      "start": 6.042,
+      "end": 6.492
+    },
+    {
+      "text": "than",
+      "start": 6.492,
+      "end": 6.627
+    },
+    {
+      "text": "those",
+      "start": 6.627,
+      "end": 6.827
+    },
+    {
+      "text": "of",
+      "start": 6.827,
+      "end": 6.912
+    },
+    {
+      "text": "ordinary",
+      "start": 6.912,
+      "end": 7.407
+    },
+    {
+      "text": "daily",
+      "start": 7.407,
+      "end": 7.714
+    },
+    {
+      "text": "use?",
+      "start": 7.714,
+      "end": 8.928
+    }
+  ]
+}

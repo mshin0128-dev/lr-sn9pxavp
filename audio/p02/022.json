@@ -1,0 +1,138 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 22,
+  "audio": "audio/p02/022.mp3",
+  "duration": 9.456,
+  "words": [
+    {
+      "text": "Some",
+      "start": 0.015,
+      "end": 0.32
+    },
+    {
+      "text": "school",
+      "start": 0.32,
+      "end": 0.654
+    },
+    {
+      "text": "districts",
+      "start": 0.654,
+      "end": 1.144
+    },
+    {
+      "text": "have",
+      "start": 1.144,
+      "end": 1.235
+    },
+    {
+      "text": "experimented",
+      "start": 1.235,
+      "end": 1.926
+    },
+    {
+      "text": "with",
+      "start": 1.926,
+      "end": 2.082
+    },
+    {
+      "text": "later",
+      "start": 2.082,
+      "end": 2.342
+    },
+    {
+      "text": "start",
+      "start": 2.342,
+      "end": 2.664
+    },
+    {
+      "text": "times,",
+      "start": 2.664,
+      "end": 3.429
+    },
+    {
+      "text": "and",
+      "start": 3.429,
+      "end": 3.534
+    },
+    {
+      "text": "several",
+      "start": 3.534,
+      "end": 3.879
+    },
+    {
+      "text": "reports",
+      "start": 3.879,
+      "end": 4.352
+    },
+    {
+      "text": "have",
+      "start": 4.352,
+      "end": 4.442
+    },
+    {
+      "text": "described",
+      "start": 4.442,
+      "end": 4.937
+    },
+    {
+      "text": "improvements",
+      "start": 4.937,
+      "end": 5.5
+    },
+    {
+      "text": "in",
+      "start": 5.5,
+      "end": 5.575
+    },
+    {
+      "text": "attendance",
+      "start": 5.575,
+      "end": 6.055
+    },
+    {
+      "text": "and",
+      "start": 6.055,
+      "end": 6.125
+    },
+    {
+      "text": "alertness,",
+      "start": 6.125,
+      "end": 6.913
+    },
+    {
+      "text": "though",
+      "start": 6.913,
+      "end": 7.048
+    },
+    {
+      "text": "the",
+      "start": 7.048,
+      "end": 7.188
+    },
+    {
+      "text": "evidence",
+      "start": 7.188,
+      "end": 7.599
+    },
+    {
+      "text": "is",
+      "start": 7.599,
+      "end": 7.699
+    },
+    {
+      "text": "still",
+      "start": 7.699,
+      "end": 7.977
+    },
+    {
+      "text": "being",
+      "start": 7.977,
+      "end": 8.233
+    },
+    {
+      "text": "gathered.",
+      "start": 8.233,
+      "end": 9.456
+    }
+  ]
+}

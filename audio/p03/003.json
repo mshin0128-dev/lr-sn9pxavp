@@ -1,0 +1,103 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 3,
+  "audio": "audio/p03/003.mp3",
+  "duration": 7.368,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.14
+    },
+    {
+      "text": "traditional",
+      "start": 0.14,
+      "end": 0.716
+    },
+    {
+      "text": "answer",
+      "start": 0.716,
+      "end": 1.166
+    },
+    {
+      "text": "is",
+      "start": 1.166,
+      "end": 1.289
+    },
+    {
+      "text": "earthquake-resistant",
+      "start": 1.289,
+      "end": 2.245
+    },
+    {
+      "text": "design,",
+      "start": 2.245,
+      "end": 3.006
+    },
+    {
+      "text": "in",
+      "start": 3.006,
+      "end": 3.116
+    },
+    {
+      "text": "which",
+      "start": 3.116,
+      "end": 3.302
+    },
+    {
+      "text": "a",
+      "start": 3.302,
+      "end": 3.342
+    },
+    {
+      "text": "building",
+      "start": 3.342,
+      "end": 3.737
+    },
+    {
+      "text": "is",
+      "start": 3.737,
+      "end": 3.867
+    },
+    {
+      "text": "made",
+      "start": 3.867,
+      "end": 4.088
+    },
+    {
+      "text": "strong",
+      "start": 4.088,
+      "end": 4.583
+    },
+    {
+      "text": "and",
+      "start": 4.583,
+      "end": 4.707
+    },
+    {
+      "text": "ductile",
+      "start": 4.707,
+      "end": 5.249
+    },
+    {
+      "text": "enough",
+      "start": 5.249,
+      "end": 5.491
+    },
+    {
+      "text": "to",
+      "start": 5.491,
+      "end": 5.576
+    },
+    {
+      "text": "withstand",
+      "start": 5.576,
+      "end": 6.107
+    },
+    {
+      "text": "shaking.",
+      "start": 6.107,
+      "end": 7.368
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 28,
+  "audio": "audio/p01/028.mp3",
+  "duration": 9.192,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "these",
+      "start": 0.17,
+      "end": 0.451
+    },
+    {
+      "text": "reasons,",
+      "start": 0.451,
+      "end": 1.202
+    },
+    {
+      "text": "Hartley",
+      "start": 1.202,
+      "end": 1.588
+    },
+    {
+      "text": "decided",
+      "start": 1.588,
+      "end": 2.052
+    },
+    {
+      "text": "to",
+      "start": 2.052,
+      "end": 2.182
+    },
+    {
+      "text": "extend",
+      "start": 2.182,
+      "end": 2.572
+    },
+    {
+      "text": "the",
+      "start": 2.572,
+      "end": 2.637
+    },
+    {
+      "text": "trial",
+      "start": 2.637,
+      "end": 3.007
+    },
+    {
+      "text": "by",
+      "start": 3.007,
+      "end": 3.193
+    },
+    {
+      "text": "another",
+      "start": 3.193,
+      "end": 3.488
+    },
+    {
+      "text": "six",
+      "start": 3.488,
+      "end": 3.825
+    },
+    {
+      "text": "months",
+      "start": 3.825,
+      "end": 4.23
+    },
+    {
+      "text": "and",
+      "start": 4.23,
+      "end": 4.316
+    },
+    {
+      "text": "to",
+      "start": 4.316,
+      "end": 4.391
+    },
+    {
+      "text": "compare",
+      "start": 4.391,
+      "end": 4.811
+    },
+    {
+      "text": "its",
+      "start": 4.811,
+      "end": 4.966
+    },
+    {
+      "text": "results",
+      "start": 4.966,
+      "end": 5.465
+    },
+    {
+      "text": "with",
+      "start": 5.465,
+      "end": 5.625
+    },
+    {
+      "text": "those",
+      "start": 5.625,
+      "end": 5.855
+    },
+    {
+      "text": "of",
+      "start": 5.855,
+      "end": 5.93
+    },
+    {
+      "text": "a",
+      "start": 5.93,
+      "end": 5.97
+    },
+    {
+      "text": "similar",
+      "start": 5.97,
+      "end": 6.371
+    },
+    {
+      "text": "department",
+      "start": 6.371,
+      "end": 6.931
+    },
+    {
+      "text": "that",
+      "start": 6.931,
+      "end": 7.028
+    },
+    {
+      "text": "kept",
+      "start": 7.028,
+      "end": 7.318
+    },
+    {
+      "text": "the",
+      "start": 7.318,
+      "end": 7.373
+    },
+    {
+      "text": "five-day",
+      "start": 7.373,
+      "end": 7.877
+    },
+    {
+      "text": "schedule.",
+      "start": 7.877,
+      "end": 9.192
+    }
+  ]
+}

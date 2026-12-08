@@ -1,0 +1,168 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 33,
+  "audio": "audio/p02/033.mp3",
+  "duration": 9.432,
+  "words": [
+    {
+      "text": "Even",
+      "start": 0.015,
+      "end": 0.27
+    },
+    {
+      "text": "a",
+      "start": 0.27,
+      "end": 0.335
+    },
+    {
+      "text": "single",
+      "start": 0.335,
+      "end": 0.741
+    },
+    {
+      "text": "night",
+      "start": 0.741,
+      "end": 0.991
+    },
+    {
+      "text": "of",
+      "start": 0.991,
+      "end": 1.076
+    },
+    {
+      "text": "poor",
+      "start": 1.076,
+      "end": 1.363
+    },
+    {
+      "text": "sleep",
+      "start": 1.363,
+      "end": 1.748
+    },
+    {
+      "text": "before",
+      "start": 1.748,
+      "end": 2.034
+    },
+    {
+      "text": "an",
+      "start": 2.034,
+      "end": 2.074
+    },
+    {
+      "text": "exam",
+      "start": 2.074,
+      "end": 2.529
+    },
+    {
+      "text": "can",
+      "start": 2.529,
+      "end": 2.659
+    },
+    {
+      "text": "reduce",
+      "start": 2.659,
+      "end": 2.997
+    },
+    {
+      "text": "attention,",
+      "start": 2.997,
+      "end": 3.774
+    },
+    {
+      "text": "which",
+      "start": 3.774,
+      "end": 3.941
+    },
+    {
+      "text": "is",
+      "start": 3.941,
+      "end": 4.046
+    },
+    {
+      "text": "why",
+      "start": 4.046,
+      "end": 4.276
+    },
+    {
+      "text": "a",
+      "start": 4.276,
+      "end": 4.321
+    },
+    {
+      "text": "calm",
+      "start": 4.321,
+      "end": 4.651
+    },
+    {
+      "text": "evening",
+      "start": 4.651,
+      "end": 5.046
+    },
+    {
+      "text": "and",
+      "start": 5.046,
+      "end": 5.176
+    },
+    {
+      "text": "an",
+      "start": 5.176,
+      "end": 5.261
+    },
+    {
+      "text": "early",
+      "start": 5.261,
+      "end": 5.537
+    },
+    {
+      "text": "bedtime",
+      "start": 5.537,
+      "end": 6.082
+    },
+    {
+      "text": "are",
+      "start": 6.082,
+      "end": 6.192
+    },
+    {
+      "text": "often",
+      "start": 6.192,
+      "end": 6.507
+    },
+    {
+      "text": "better",
+      "start": 6.507,
+      "end": 6.739
+    },
+    {
+      "text": "preparation",
+      "start": 6.739,
+      "end": 7.445
+    },
+    {
+      "text": "than",
+      "start": 7.445,
+      "end": 7.545
+    },
+    {
+      "text": "another",
+      "start": 7.545,
+      "end": 7.887
+    },
+    {
+      "text": "hour",
+      "start": 7.887,
+      "end": 8.117
+    },
+    {
+      "text": "of",
+      "start": 8.117,
+      "end": 8.187
+    },
+    {
+      "text": "cramming.",
+      "start": 8.187,
+      "end": 9.432
+    }
+  ]
+}

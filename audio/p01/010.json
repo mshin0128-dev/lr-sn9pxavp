@@ -1,0 +1,98 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 10,
+  "audio": "audio/p01/010.mp3",
+  "duration": 6.72,
+  "words": [
+    {
+      "text": "Before",
+      "start": 0.015,
+      "end": 0.396
+    },
+    {
+      "text": "the",
+      "start": 0.396,
+      "end": 0.486
+    },
+    {
+      "text": "trial",
+      "start": 0.486,
+      "end": 0.852
+    },
+    {
+      "text": "began,",
+      "start": 0.852,
+      "end": 1.664
+    },
+    {
+      "text": "a",
+      "start": 1.664,
+      "end": 1.709
+    },
+    {
+      "text": "small",
+      "start": 1.709,
+      "end": 2.069
+    },
+    {
+      "text": "committee",
+      "start": 2.069,
+      "end": 2.456
+    },
+    {
+      "text": "made",
+      "start": 2.456,
+      "end": 2.676
+    },
+    {
+      "text": "up",
+      "start": 2.676,
+      "end": 2.817
+    },
+    {
+      "text": "of",
+      "start": 2.817,
+      "end": 2.907
+    },
+    {
+      "text": "managers",
+      "start": 2.907,
+      "end": 3.417
+    },
+    {
+      "text": "and",
+      "start": 3.417,
+      "end": 3.497
+    },
+    {
+      "text": "ordinary",
+      "start": 3.497,
+      "end": 3.954
+    },
+    {
+      "text": "employees",
+      "start": 3.954,
+      "end": 4.535
+    },
+    {
+      "text": "spent",
+      "start": 4.535,
+      "end": 4.831
+    },
+    {
+      "text": "two",
+      "start": 4.831,
+      "end": 5.021
+    },
+    {
+      "text": "months",
+      "start": 5.021,
+      "end": 5.362
+    },
+    {
+      "text": "preparing.",
+      "start": 5.362,
+      "end": 6.72
+    }
+  ]
+}

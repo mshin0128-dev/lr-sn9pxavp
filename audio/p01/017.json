@@ -1,0 +1,108 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 17,
+  "audio": "audio/p01/017.mp3",
+  "duration": 7.656,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.135
+    },
+    {
+      "text": "sales",
+      "start": 0.135,
+      "end": 0.551
+    },
+    {
+      "text": "team",
+      "start": 0.551,
+      "end": 0.83
+    },
+    {
+      "text": "in",
+      "start": 0.83,
+      "end": 0.955
+    },
+    {
+      "text": "particular",
+      "start": 0.955,
+      "end": 1.495
+    },
+    {
+      "text": "reported",
+      "start": 1.495,
+      "end": 1.987
+    },
+    {
+      "text": "that",
+      "start": 1.987,
+      "end": 2.102
+    },
+    {
+      "text": "clients",
+      "start": 2.102,
+      "end": 2.542
+    },
+    {
+      "text": "sometimes",
+      "start": 2.542,
+      "end": 3.052
+    },
+    {
+      "text": "expected",
+      "start": 3.052,
+      "end": 3.518
+    },
+    {
+      "text": "immediate",
+      "start": 3.518,
+      "end": 3.925
+    },
+    {
+      "text": "replies",
+      "start": 3.925,
+      "end": 4.501
+    },
+    {
+      "text": "on",
+      "start": 4.501,
+      "end": 4.651
+    },
+    {
+      "text": "days",
+      "start": 4.651,
+      "end": 5.108
+    },
+    {
+      "text": "when",
+      "start": 5.108,
+      "end": 5.263
+    },
+    {
+      "text": "their",
+      "start": 5.263,
+      "end": 5.373
+    },
+    {
+      "text": "usual",
+      "start": 5.373,
+      "end": 5.774
+    },
+    {
+      "text": "contact",
+      "start": 5.774,
+      "end": 6.322
+    },
+    {
+      "text": "was",
+      "start": 6.322,
+      "end": 6.492
+    },
+    {
+      "text": "off.",
+      "start": 6.492,
+      "end": 7.656
+    }
+  ]
+}

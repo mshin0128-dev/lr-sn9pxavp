@@ -1,0 +1,148 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 25,
+  "audio": "audio/p03/025.mp3",
+  "duration": 9.192,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.15
+    },
+    {
+      "text": "best",
+      "start": 0.15,
+      "end": 0.48
+    },
+    {
+      "text": "choice",
+      "start": 0.48,
+      "end": 0.861
+    },
+    {
+      "text": "depends",
+      "start": 0.861,
+      "end": 1.29
+    },
+    {
+      "text": "on",
+      "start": 1.29,
+      "end": 1.42
+    },
+    {
+      "text": "the",
+      "start": 1.42,
+      "end": 1.465
+    },
+    {
+      "text": "site,",
+      "start": 1.465,
+      "end": 2.051
+    },
+    {
+      "text": "the",
+      "start": 2.051,
+      "end": 2.141
+    },
+    {
+      "text": "budget,",
+      "start": 2.141,
+      "end": 2.778
+    },
+    {
+      "text": "the",
+      "start": 2.778,
+      "end": 2.858
+    },
+    {
+      "text": "function",
+      "start": 2.858,
+      "end": 3.269
+    },
+    {
+      "text": "of",
+      "start": 3.269,
+      "end": 3.364
+    },
+    {
+      "text": "the",
+      "start": 3.364,
+      "end": 3.429
+    },
+    {
+      "text": "building,",
+      "start": 3.429,
+      "end": 4.046
+    },
+    {
+      "text": "and",
+      "start": 4.046,
+      "end": 4.146
+    },
+    {
+      "text": "the",
+      "start": 4.146,
+      "end": 4.246
+    },
+    {
+      "text": "expected",
+      "start": 4.246,
+      "end": 4.722
+    },
+    {
+      "text": "ground",
+      "start": 4.722,
+      "end": 5.071
+    },
+    {
+      "text": "motion,",
+      "start": 5.071,
+      "end": 5.733
+    },
+    {
+      "text": "and",
+      "start": 5.733,
+      "end": 5.848
+    },
+    {
+      "text": "often",
+      "start": 5.848,
+      "end": 6.138
+    },
+    {
+      "text": "a",
+      "start": 6.138,
+      "end": 6.193
+    },
+    {
+      "text": "design",
+      "start": 6.193,
+      "end": 6.689
+    },
+    {
+      "text": "combines",
+      "start": 6.689,
+      "end": 7.224
+    },
+    {
+      "text": "more",
+      "start": 7.224,
+      "end": 7.445
+    },
+    {
+      "text": "than",
+      "start": 7.445,
+      "end": 7.595
+    },
+    {
+      "text": "one",
+      "start": 7.595,
+      "end": 7.809
+    },
+    {
+      "text": "strategy.",
+      "start": 7.809,
+      "end": 9.192
+    }
+  ]
+}

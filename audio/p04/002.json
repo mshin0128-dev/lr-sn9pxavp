@@ -1,0 +1,133 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 2,
+  "audio": "audio/p04/002.mp3",
+  "duration": 10.104,
+  "words": [
+    {
+      "text": "Comparing",
+      "start": 0.015,
+      "end": 0.541
+    },
+    {
+      "text": "them",
+      "start": 0.541,
+      "end": 0.686
+    },
+    {
+      "text": "shows",
+      "start": 0.686,
+      "end": 1.076
+    },
+    {
+      "text": "how",
+      "start": 1.076,
+      "end": 1.297
+    },
+    {
+      "text": "engineers",
+      "start": 1.297,
+      "end": 1.853
+    },
+    {
+      "text": "choose",
+      "start": 1.853,
+      "end": 2.133
+    },
+    {
+      "text": "materials",
+      "start": 2.133,
+      "end": 2.708
+    },
+    {
+      "text": "by",
+      "start": 2.708,
+      "end": 2.853
+    },
+    {
+      "text": "weighing",
+      "start": 2.853,
+      "end": 3.198
+    },
+    {
+      "text": "strength,",
+      "start": 3.198,
+      "end": 3.893
+    },
+    {
+      "text": "weight,",
+      "start": 3.893,
+      "end": 4.429
+    },
+    {
+      "text": "durability,",
+      "start": 4.429,
+      "end": 5.234
+    },
+    {
+      "text": "cost,",
+      "start": 5.234,
+      "end": 5.829
+    },
+    {
+      "text": "and",
+      "start": 5.829,
+      "end": 5.939
+    },
+    {
+      "text": "environmental",
+      "start": 5.939,
+      "end": 6.565
+    },
+    {
+      "text": "impact",
+      "start": 6.565,
+      "end": 7.038
+    },
+    {
+      "text": "rather",
+      "start": 7.038,
+      "end": 7.308
+    },
+    {
+      "text": "than",
+      "start": 7.308,
+      "end": 7.448
+    },
+    {
+      "text": "by",
+      "start": 7.448,
+      "end": 7.583
+    },
+    {
+      "text": "looking",
+      "start": 7.583,
+      "end": 7.939
+    },
+    {
+      "text": "for",
+      "start": 7.939,
+      "end": 8.129
+    },
+    {
+      "text": "a",
+      "start": 8.129,
+      "end": 8.144
+    },
+    {
+      "text": "single",
+      "start": 8.144,
+      "end": 8.534
+    },
+    {
+      "text": "best",
+      "start": 8.534,
+      "end": 8.863
+    },
+    {
+      "text": "option.",
+      "start": 8.863,
+      "end": 10.104
+    }
+  ]
+}

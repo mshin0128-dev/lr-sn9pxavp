@@ -1,0 +1,108 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 11,
+  "audio": "audio/p05/011.mp3",
+  "duration": 5.736,
+  "words": [
+    {
+      "text": "If",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "the",
+      "start": 0.17,
+      "end": 0.315
+    },
+    {
+      "text": "answer",
+      "start": 0.315,
+      "end": 0.68
+    },
+    {
+      "text": "to",
+      "start": 0.68,
+      "end": 0.786
+    },
+    {
+      "text": "the",
+      "start": 0.786,
+      "end": 0.846
+    },
+    {
+      "text": "last",
+      "start": 0.846,
+      "end": 1.22
+    },
+    {
+      "text": "question",
+      "start": 1.22,
+      "end": 1.654
+    },
+    {
+      "text": "is",
+      "start": 1.654,
+      "end": 1.809
+    },
+    {
+      "text": "no,",
+      "start": 1.809,
+      "end": 2.39
+    },
+    {
+      "text": "you",
+      "start": 2.39,
+      "end": 2.485
+    },
+    {
+      "text": "can",
+      "start": 2.485,
+      "end": 2.635
+    },
+    {
+      "text": "stop",
+      "start": 2.635,
+      "end": 2.988
+    },
+    {
+      "text": "here",
+      "start": 2.988,
+      "end": 3.284
+    },
+    {
+      "text": "and",
+      "start": 3.284,
+      "end": 3.369
+    },
+    {
+      "text": "save",
+      "start": 3.369,
+      "end": 3.669
+    },
+    {
+      "text": "your",
+      "start": 3.669,
+      "end": 3.759
+    },
+    {
+      "text": "time",
+      "start": 3.759,
+      "end": 4.119
+    },
+    {
+      "text": "for",
+      "start": 4.119,
+      "end": 4.274
+    },
+    {
+      "text": "another",
+      "start": 4.274,
+      "end": 4.53
+    },
+    {
+      "text": "paper.",
+      "start": 4.53,
+      "end": 5.736
+    }
+  ]
+}

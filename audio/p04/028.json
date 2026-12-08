@@ -1,0 +1,33 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 28,
+  "audio": "audio/p04/028.mp3",
+  "duration": 2.256,
+  "words": [
+    {
+      "text": "Neither",
+      "start": 0.015,
+      "end": 0.35
+    },
+    {
+      "text": "material",
+      "start": 0.35,
+      "end": 0.96
+    },
+    {
+      "text": "is",
+      "start": 0.96,
+      "end": 1.065
+    },
+    {
+      "text": "simply",
+      "start": 1.065,
+      "end": 1.439
+    },
+    {
+      "text": "better.",
+      "start": 1.439,
+      "end": 2.256
+    }
+  ]
+}

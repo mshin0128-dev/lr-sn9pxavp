@@ -1,0 +1,103 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 29,
+  "audio": "audio/p05/029.mp3",
+  "duration": 5.52,
+  "words": [
+    {
+      "text": "It",
+      "start": 0.015,
+      "end": 0.125
+    },
+    {
+      "text": "is",
+      "start": 0.125,
+      "end": 0.26
+    },
+    {
+      "text": "also",
+      "start": 0.26,
+      "end": 0.621
+    },
+    {
+      "text": "helpful",
+      "start": 0.621,
+      "end": 1.031
+    },
+    {
+      "text": "to",
+      "start": 1.031,
+      "end": 1.146
+    },
+    {
+      "text": "keep",
+      "start": 1.146,
+      "end": 1.363
+    },
+    {
+      "text": "a",
+      "start": 1.363,
+      "end": 1.418
+    },
+    {
+      "text": "personal",
+      "start": 1.418,
+      "end": 1.858
+    },
+    {
+      "text": "glossary",
+      "start": 1.858,
+      "end": 2.384
+    },
+    {
+      "text": "of",
+      "start": 2.384,
+      "end": 2.459
+    },
+    {
+      "text": "terms",
+      "start": 2.459,
+      "end": 2.888
+    },
+    {
+      "text": "in",
+      "start": 2.888,
+      "end": 2.983
+    },
+    {
+      "text": "your",
+      "start": 2.983,
+      "end": 3.083
+    },
+    {
+      "text": "field",
+      "start": 3.083,
+      "end": 3.496
+    },
+    {
+      "text": "and",
+      "start": 3.496,
+      "end": 3.593
+    },
+    {
+      "text": "to",
+      "start": 3.593,
+      "end": 3.668
+    },
+    {
+      "text": "review",
+      "start": 3.668,
+      "end": 4.033
+    },
+    {
+      "text": "it",
+      "start": 4.033,
+      "end": 4.128
+    },
+    {
+      "text": "regularly.",
+      "start": 4.128,
+      "end": 5.52
+    }
+  ]
+}

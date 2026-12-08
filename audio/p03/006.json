@@ -1,0 +1,188 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 6,
+  "audio": "audio/p03/006.mp3",
+  "duration": 11.664,
+  "words": [
+    {
+      "text": "Modern",
+      "start": 0.015,
+      "end": 0.405
+    },
+    {
+      "text": "codes",
+      "start": 0.405,
+      "end": 0.865
+    },
+    {
+      "text": "therefore",
+      "start": 0.865,
+      "end": 1.325
+    },
+    {
+      "text": "expect",
+      "start": 1.325,
+      "end": 1.715
+    },
+    {
+      "text": "a",
+      "start": 1.715,
+      "end": 1.76
+    },
+    {
+      "text": "building",
+      "start": 1.76,
+      "end": 2.15
+    },
+    {
+      "text": "not",
+      "start": 2.15,
+      "end": 2.355
+    },
+    {
+      "text": "to",
+      "start": 2.355,
+      "end": 2.445
+    },
+    {
+      "text": "be",
+      "start": 2.445,
+      "end": 2.58
+    },
+    {
+      "text": "damaged",
+      "start": 2.58,
+      "end": 3.025
+    },
+    {
+      "text": "by",
+      "start": 3.025,
+      "end": 3.178
+    },
+    {
+      "text": "moderate",
+      "start": 3.178,
+      "end": 3.55
+    },
+    {
+      "text": "earthquakes,",
+      "start": 3.55,
+      "end": 4.328
+    },
+    {
+      "text": "and,",
+      "start": 4.328,
+      "end": 4.81
+    },
+    {
+      "text": "in",
+      "start": 4.81,
+      "end": 4.895
+    },
+    {
+      "text": "a",
+      "start": 4.895,
+      "end": 4.945
+    },
+    {
+      "text": "very",
+      "start": 4.945,
+      "end": 5.285
+    },
+    {
+      "text": "rare",
+      "start": 5.285,
+      "end": 5.636
+    },
+    {
+      "text": "and",
+      "start": 5.636,
+      "end": 5.701
+    },
+    {
+      "text": "severe",
+      "start": 5.701,
+      "end": 6.137
+    },
+    {
+      "text": "event,",
+      "start": 6.137,
+      "end": 6.746
+    },
+    {
+      "text": "to",
+      "start": 6.746,
+      "end": 6.841
+    },
+    {
+      "text": "avoid",
+      "start": 6.841,
+      "end": 7.161
+    },
+    {
+      "text": "collapse",
+      "start": 7.161,
+      "end": 7.732
+    },
+    {
+      "text": "even",
+      "start": 7.732,
+      "end": 7.952
+    },
+    {
+      "text": "if",
+      "start": 7.952,
+      "end": 8.092
+    },
+    {
+      "text": "it",
+      "start": 8.092,
+      "end": 8.167
+    },
+    {
+      "text": "is",
+      "start": 8.167,
+      "end": 8.315
+    },
+    {
+      "text": "damaged,",
+      "start": 8.315,
+      "end": 9.057
+    },
+    {
+      "text": "so",
+      "start": 9.057,
+      "end": 9.207
+    },
+    {
+      "text": "that",
+      "start": 9.207,
+      "end": 9.347
+    },
+    {
+      "text": "occupants",
+      "start": 9.347,
+      "end": 9.873
+    },
+    {
+      "text": "have",
+      "start": 9.873,
+      "end": 10.008
+    },
+    {
+      "text": "time",
+      "start": 10.008,
+      "end": 10.318
+    },
+    {
+      "text": "to",
+      "start": 10.318,
+      "end": 10.403
+    },
+    {
+      "text": "escape.",
+      "start": 10.403,
+      "end": 11.664
+    }
+  ]
+}

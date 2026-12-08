@@ -1,0 +1,33 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 7,
+  "audio": "audio/p04/007.mp3",
+  "duration": 3.048,
+  "words": [
+    {
+      "text": "Reinforced",
+      "start": 0.015,
+      "end": 0.727
+    },
+    {
+      "text": "concrete",
+      "start": 0.727,
+      "end": 1.295
+    },
+    {
+      "text": "has",
+      "start": 1.295,
+      "end": 1.485
+    },
+    {
+      "text": "several",
+      "start": 1.485,
+      "end": 1.872
+    },
+    {
+      "text": "advantages.",
+      "start": 1.872,
+      "end": 3.048
+    }
+  ]
+}

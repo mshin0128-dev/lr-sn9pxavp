@@ -1,0 +1,43 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 5,
+  "audio": "audio/p05/005.mp3",
+  "duration": 2.352,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.15
+    },
+    {
+      "text": "first",
+      "start": 0.15,
+      "end": 0.519
+    },
+    {
+      "text": "pass",
+      "start": 0.519,
+      "end": 0.949
+    },
+    {
+      "text": "is",
+      "start": 0.949,
+      "end": 1.054
+    },
+    {
+      "text": "a",
+      "start": 1.054,
+      "end": 1.109
+    },
+    {
+      "text": "quick",
+      "start": 1.109,
+      "end": 1.4
+    },
+    {
+      "text": "survey.",
+      "start": 1.4,
+      "end": 2.352
+    }
+  ]
+}

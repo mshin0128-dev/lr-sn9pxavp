@@ -1,0 +1,88 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 34,
+  "audio": "audio/p01/034.mp3",
+  "duration": 6.024,
+  "words": [
+    {
+      "text": "Other",
+      "start": 0.015,
+      "end": 0.255
+    },
+    {
+      "text": "firms",
+      "start": 0.255,
+      "end": 0.695
+    },
+    {
+      "text": "in",
+      "start": 0.695,
+      "end": 0.802
+    },
+    {
+      "text": "the",
+      "start": 0.802,
+      "end": 0.852
+    },
+    {
+      "text": "region",
+      "start": 0.852,
+      "end": 1.286
+    },
+    {
+      "text": "are",
+      "start": 1.286,
+      "end": 1.371
+    },
+    {
+      "text": "watching",
+      "start": 1.371,
+      "end": 1.758
+    },
+    {
+      "text": "closely,",
+      "start": 1.758,
+      "end": 2.538
+    },
+    {
+      "text": "and",
+      "start": 2.538,
+      "end": 2.633
+    },
+    {
+      "text": "several",
+      "start": 2.633,
+      "end": 3.033
+    },
+    {
+      "text": "have",
+      "start": 3.033,
+      "end": 3.149
+    },
+    {
+      "text": "already",
+      "start": 3.149,
+      "end": 3.535
+    },
+    {
+      "text": "contacted",
+      "start": 3.535,
+      "end": 4.131
+    },
+    {
+      "text": "Hartley",
+      "start": 4.131,
+      "end": 4.536
+    },
+    {
+      "text": "for",
+      "start": 4.536,
+      "end": 4.698
+    },
+    {
+      "text": "advice.",
+      "start": 4.698,
+      "end": 6.024
+    }
+  ]
+}

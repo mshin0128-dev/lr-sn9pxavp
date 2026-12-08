@@ -1,0 +1,138 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 31,
+  "audio": "audio/p02/031.mp3",
+  "duration": 7.848,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.075
+    },
+    {
+      "text": "student",
+      "start": 0.075,
+      "end": 0.53
+    },
+    {
+      "text": "who",
+      "start": 0.53,
+      "end": 0.63
+    },
+    {
+      "text": "studies",
+      "start": 0.63,
+      "end": 1.071
+    },
+    {
+      "text": "for",
+      "start": 1.071,
+      "end": 1.181
+    },
+    {
+      "text": "several",
+      "start": 1.181,
+      "end": 1.598
+    },
+    {
+      "text": "hours",
+      "start": 1.598,
+      "end": 1.982
+    },
+    {
+      "text": "and",
+      "start": 1.982,
+      "end": 2.087
+    },
+    {
+      "text": "then",
+      "start": 2.087,
+      "end": 2.237
+    },
+    {
+      "text": "sleeps",
+      "start": 2.237,
+      "end": 2.652
+    },
+    {
+      "text": "well",
+      "start": 2.652,
+      "end": 2.968
+    },
+    {
+      "text": "is",
+      "start": 2.968,
+      "end": 3.098
+    },
+    {
+      "text": "likely",
+      "start": 3.098,
+      "end": 3.443
+    },
+    {
+      "text": "to",
+      "start": 3.443,
+      "end": 3.518
+    },
+    {
+      "text": "retain",
+      "start": 3.518,
+      "end": 3.985
+    },
+    {
+      "text": "more",
+      "start": 3.985,
+      "end": 4.205
+    },
+    {
+      "text": "than",
+      "start": 4.205,
+      "end": 4.345
+    },
+    {
+      "text": "one",
+      "start": 4.345,
+      "end": 4.541
+    },
+    {
+      "text": "who",
+      "start": 4.541,
+      "end": 4.626
+    },
+    {
+      "text": "sacrifices",
+      "start": 4.626,
+      "end": 5.411
+    },
+    {
+      "text": "sleep",
+      "start": 5.411,
+      "end": 5.768
+    },
+    {
+      "text": "for",
+      "start": 5.768,
+      "end": 5.948
+    },
+    {
+      "text": "extra",
+      "start": 5.948,
+      "end": 6.253
+    },
+    {
+      "text": "hours",
+      "start": 6.253,
+      "end": 6.593
+    },
+    {
+      "text": "of",
+      "start": 6.593,
+      "end": 6.693
+    },
+    {
+      "text": "reading.",
+      "start": 6.693,
+      "end": 7.848
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 13,
+  "audio": "audio/p03/013.mp3",
+  "duration": 10.656,
+  "words": [
+    {
+      "text": "Instead",
+      "start": 0.015,
+      "end": 0.432
+    },
+    {
+      "text": "of",
+      "start": 0.432,
+      "end": 0.547
+    },
+    {
+      "text": "relying",
+      "start": 0.547,
+      "end": 1.022
+    },
+    {
+      "text": "only",
+      "start": 1.022,
+      "end": 1.362
+    },
+    {
+      "text": "on",
+      "start": 1.362,
+      "end": 1.502
+    },
+    {
+      "text": "the",
+      "start": 1.502,
+      "end": 1.552
+    },
+    {
+      "text": "structure",
+      "start": 1.552,
+      "end": 2.053
+    },
+    {
+      "text": "itself,",
+      "start": 2.053,
+      "end": 2.77
+    },
+    {
+      "text": "designers",
+      "start": 2.77,
+      "end": 3.32
+    },
+    {
+      "text": "install",
+      "start": 3.32,
+      "end": 3.72
+    },
+    {
+      "text": "devices",
+      "start": 3.72,
+      "end": 4.296
+    },
+    {
+      "text": "that",
+      "start": 4.296,
+      "end": 4.391
+    },
+    {
+      "text": "absorb",
+      "start": 4.391,
+      "end": 4.767
+    },
+    {
+      "text": "energy",
+      "start": 4.767,
+      "end": 5.168
+    },
+    {
+      "text": "from",
+      "start": 5.168,
+      "end": 5.343
+    },
+    {
+      "text": "the",
+      "start": 5.343,
+      "end": 5.393
+    },
+    {
+      "text": "shaking,",
+      "start": 5.393,
+      "end": 6.231
+    },
+    {
+      "text": "much",
+      "start": 6.231,
+      "end": 6.475
+    },
+    {
+      "text": "as",
+      "start": 6.475,
+      "end": 6.58
+    },
+    {
+      "text": "shock",
+      "start": 6.58,
+      "end": 6.895
+    },
+    {
+      "text": "absorbers",
+      "start": 6.895,
+      "end": 7.397
+    },
+    {
+      "text": "in",
+      "start": 7.397,
+      "end": 7.483
+    },
+    {
+      "text": "a",
+      "start": 7.483,
+      "end": 7.528
+    },
+    {
+      "text": "car",
+      "start": 7.528,
+      "end": 7.899
+    },
+    {
+      "text": "reduce",
+      "start": 7.899,
+      "end": 8.339
+    },
+    {
+      "text": "vibration",
+      "start": 8.339,
+      "end": 8.995
+    },
+    {
+      "text": "from",
+      "start": 8.995,
+      "end": 9.16
+    },
+    {
+      "text": "a",
+      "start": 9.16,
+      "end": 9.185
+    },
+    {
+      "text": "rough",
+      "start": 9.185,
+      "end": 9.517
+    },
+    {
+      "text": "road.",
+      "start": 9.517,
+      "end": 10.656
+    }
+  ]
+}

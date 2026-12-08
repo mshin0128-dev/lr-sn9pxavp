@@ -1,0 +1,178 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 27,
+  "audio": "audio/p04/027.mp3",
+  "duration": 9.984,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "connections",
+      "start": 0.145,
+      "end": 0.711
+    },
+    {
+      "text": "between",
+      "start": 0.711,
+      "end": 1.082
+    },
+    {
+      "text": "members",
+      "start": 1.082,
+      "end": 1.533
+    },
+    {
+      "text": "are",
+      "start": 1.533,
+      "end": 1.636
+    },
+    {
+      "text": "often",
+      "start": 1.636,
+      "end": 1.962
+    },
+    {
+      "text": "the",
+      "start": 1.962,
+      "end": 2.017
+    },
+    {
+      "text": "most",
+      "start": 2.017,
+      "end": 2.287
+    },
+    {
+      "text": "delicate",
+      "start": 2.287,
+      "end": 2.662
+    },
+    {
+      "text": "part",
+      "start": 2.662,
+      "end": 2.905
+    },
+    {
+      "text": "of",
+      "start": 2.905,
+      "end": 2.97
+    },
+    {
+      "text": "such",
+      "start": 2.97,
+      "end": 3.235
+    },
+    {
+      "text": "buildings,",
+      "start": 3.235,
+      "end": 3.949
+    },
+    {
+      "text": "since",
+      "start": 3.949,
+      "end": 4.199
+    },
+    {
+      "text": "the",
+      "start": 4.199,
+      "end": 4.249
+    },
+    {
+      "text": "performance",
+      "start": 4.249,
+      "end": 4.784
+    },
+    {
+      "text": "of",
+      "start": 4.784,
+      "end": 4.854
+    },
+    {
+      "text": "a",
+      "start": 4.854,
+      "end": 4.894
+    },
+    {
+      "text": "structure",
+      "start": 4.894,
+      "end": 5.481
+    },
+    {
+      "text": "is",
+      "start": 5.481,
+      "end": 5.591
+    },
+    {
+      "text": "frequently",
+      "start": 5.591,
+      "end": 6.072
+    },
+    {
+      "text": "determined",
+      "start": 6.072,
+      "end": 6.51
+    },
+    {
+      "text": "not",
+      "start": 6.51,
+      "end": 6.706
+    },
+    {
+      "text": "by",
+      "start": 6.706,
+      "end": 6.886
+    },
+    {
+      "text": "the",
+      "start": 6.886,
+      "end": 6.951
+    },
+    {
+      "text": "members",
+      "start": 6.951,
+      "end": 7.367
+    },
+    {
+      "text": "themselves",
+      "start": 7.367,
+      "end": 7.969
+    },
+    {
+      "text": "but",
+      "start": 7.969,
+      "end": 8.084
+    },
+    {
+      "text": "by",
+      "start": 8.084,
+      "end": 8.245
+    },
+    {
+      "text": "the",
+      "start": 8.245,
+      "end": 8.31
+    },
+    {
+      "text": "way",
+      "start": 8.31,
+      "end": 8.555
+    },
+    {
+      "text": "they",
+      "start": 8.555,
+      "end": 8.678
+    },
+    {
+      "text": "are",
+      "start": 8.678,
+      "end": 8.758
+    },
+    {
+      "text": "joined.",
+      "start": 8.758,
+      "end": 9.984
+    }
+  ]
+}

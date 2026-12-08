@@ -1,0 +1,123 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 0,
+  "audio": "audio/p01/000.mp3",
+  "duration": 9.24,
+  "words": [
+    {
+      "text": "Last",
+      "start": 0.015,
+      "end": 0.37
+    },
+    {
+      "text": "spring,",
+      "start": 0.37,
+      "end": 1.058
+    },
+    {
+      "text": "the",
+      "start": 1.058,
+      "end": 1.143
+    },
+    {
+      "text": "management",
+      "start": 1.143,
+      "end": 1.664
+    },
+    {
+      "text": "of",
+      "start": 1.664,
+      "end": 1.749
+    },
+    {
+      "text": "Hartley",
+      "start": 1.749,
+      "end": 2.111
+    },
+    {
+      "text": "Supplies,",
+      "start": 2.111,
+      "end": 3.07
+    },
+    {
+      "text": "a",
+      "start": 3.07,
+      "end": 3.115
+    },
+    {
+      "text": "mid-sized",
+      "start": 3.115,
+      "end": 3.694
+    },
+    {
+      "text": "company",
+      "start": 3.694,
+      "end": 4.13
+    },
+    {
+      "text": "that",
+      "start": 4.13,
+      "end": 4.25
+    },
+    {
+      "text": "sells",
+      "start": 4.25,
+      "end": 4.548
+    },
+    {
+      "text": "office",
+      "start": 4.548,
+      "end": 4.908
+    },
+    {
+      "text": "furniture",
+      "start": 4.908,
+      "end": 5.313
+    },
+    {
+      "text": "to",
+      "start": 5.313,
+      "end": 5.398
+    },
+    {
+      "text": "businesses",
+      "start": 5.398,
+      "end": 5.898
+    },
+    {
+      "text": "across",
+      "start": 5.898,
+      "end": 6.233
+    },
+    {
+      "text": "the",
+      "start": 6.233,
+      "end": 6.274
+    },
+    {
+      "text": "region,",
+      "start": 6.274,
+      "end": 6.915
+    },
+    {
+      "text": "announced",
+      "start": 6.915,
+      "end": 7.331
+    },
+    {
+      "text": "a",
+      "start": 7.331,
+      "end": 7.371
+    },
+    {
+      "text": "surprising",
+      "start": 7.371,
+      "end": 8.021
+    },
+    {
+      "text": "plan.",
+      "start": 8.021,
+      "end": 9.24
+    }
+  ]
+}

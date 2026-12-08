@@ -1,0 +1,148 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 14,
+  "audio": "audio/p05/014.mp3",
+  "duration": 10.392,
+  "words": [
+    {
+      "text": "Pay",
+      "start": 0.015,
+      "end": 0.28
+    },
+    {
+      "text": "attention",
+      "start": 0.28,
+      "end": 0.767
+    },
+    {
+      "text": "to",
+      "start": 0.767,
+      "end": 0.845
+    },
+    {
+      "text": "the",
+      "start": 0.845,
+      "end": 0.925
+    },
+    {
+      "text": "sentence",
+      "start": 0.925,
+      "end": 1.45
+    },
+    {
+      "text": "that",
+      "start": 1.45,
+      "end": 1.563
+    },
+    {
+      "text": "states",
+      "start": 1.563,
+      "end": 1.933
+    },
+    {
+      "text": "what",
+      "start": 1.933,
+      "end": 2.103
+    },
+    {
+      "text": "is",
+      "start": 2.103,
+      "end": 2.243
+    },
+    {
+      "text": "new",
+      "start": 2.243,
+      "end": 2.504
+    },
+    {
+      "text": "in",
+      "start": 2.504,
+      "end": 2.614
+    },
+    {
+      "text": "this",
+      "start": 2.614,
+      "end": 2.774
+    },
+    {
+      "text": "paper,",
+      "start": 2.774,
+      "end": 3.394
+    },
+    {
+      "text": "often",
+      "start": 3.394,
+      "end": 3.664
+    },
+    {
+      "text": "introduced",
+      "start": 3.664,
+      "end": 4.159
+    },
+    {
+      "text": "by",
+      "start": 4.159,
+      "end": 4.33
+    },
+    {
+      "text": "phrases",
+      "start": 4.33,
+      "end": 4.832
+    },
+    {
+      "text": "such",
+      "start": 4.832,
+      "end": 5.091
+    },
+    {
+      "text": "as",
+      "start": 5.091,
+      "end": 5.331
+    },
+    {
+      "text": "\"in",
+      "start": 5.331,
+      "end": 5.805
+    },
+    {
+      "text": "this",
+      "start": 5.805,
+      "end": 5.975
+    },
+    {
+      "text": "study,",
+      "start": 5.975,
+      "end": 6.609
+    },
+    {
+      "text": "we",
+      "start": 6.609,
+      "end": 6.741
+    },
+    {
+      "text": "propose\"",
+      "start": 6.741,
+      "end": 7.686
+    },
+    {
+      "text": "or",
+      "start": 7.686,
+      "end": 7.801
+    },
+    {
+      "text": "\"this",
+      "start": 7.801,
+      "end": 8.413
+    },
+    {
+      "text": "paper",
+      "start": 8.413,
+      "end": 8.807
+    },
+    {
+      "text": "investigates.\"",
+      "start": 8.807,
+      "end": 10.392
+    }
+  ]
+}

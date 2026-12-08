@@ -1,0 +1,128 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 0,
+  "audio": "audio/p02/000.mp3",
+  "duration": 6.816,
+  "words": [
+    {
+      "text": "Many",
+      "start": 0.015,
+      "end": 0.295
+    },
+    {
+      "text": "students",
+      "start": 0.295,
+      "end": 0.778
+    },
+    {
+      "text": "believe",
+      "start": 0.778,
+      "end": 1.185
+    },
+    {
+      "text": "that",
+      "start": 1.185,
+      "end": 1.3
+    },
+    {
+      "text": "the",
+      "start": 1.3,
+      "end": 1.365
+    },
+    {
+      "text": "best",
+      "start": 1.365,
+      "end": 1.685
+    },
+    {
+      "text": "way",
+      "start": 1.685,
+      "end": 1.905
+    },
+    {
+      "text": "to",
+      "start": 1.905,
+      "end": 1.985
+    },
+    {
+      "text": "prepare",
+      "start": 1.985,
+      "end": 2.411
+    },
+    {
+      "text": "for",
+      "start": 2.411,
+      "end": 2.576
+    },
+    {
+      "text": "an",
+      "start": 2.576,
+      "end": 2.621
+    },
+    {
+      "text": "important",
+      "start": 2.621,
+      "end": 3.034
+    },
+    {
+      "text": "exam",
+      "start": 3.034,
+      "end": 3.551
+    },
+    {
+      "text": "is",
+      "start": 3.551,
+      "end": 3.671
+    },
+    {
+      "text": "to",
+      "start": 3.671,
+      "end": 3.751
+    },
+    {
+      "text": "stay",
+      "start": 3.751,
+      "end": 4.039
+    },
+    {
+      "text": "up",
+      "start": 4.039,
+      "end": 4.209
+    },
+    {
+      "text": "late",
+      "start": 4.209,
+      "end": 4.491
+    },
+    {
+      "text": "and",
+      "start": 4.491,
+      "end": 4.596
+    },
+    {
+      "text": "study",
+      "start": 4.596,
+      "end": 5.02
+    },
+    {
+      "text": "as",
+      "start": 5.02,
+      "end": 5.168
+    },
+    {
+      "text": "long",
+      "start": 5.168,
+      "end": 5.423
+    },
+    {
+      "text": "as",
+      "start": 5.423,
+      "end": 5.546
+    },
+    {
+      "text": "possible.",
+      "start": 5.546,
+      "end": 6.816
+    }
+  ]
+}

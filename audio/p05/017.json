@@ -1,0 +1,108 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 17,
+  "audio": "audio/p05/017.mp3",
+  "duration": 6.528,
+  "words": [
+    {
+      "text": "Do",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "not",
+      "start": 0.17,
+      "end": 0.38
+    },
+    {
+      "text": "worry",
+      "start": 0.38,
+      "end": 0.798
+    },
+    {
+      "text": "if",
+      "start": 0.798,
+      "end": 0.913
+    },
+    {
+      "text": "you",
+      "start": 0.913,
+      "end": 0.993
+    },
+    {
+      "text": "cannot",
+      "start": 0.993,
+      "end": 1.368
+    },
+    {
+      "text": "follow",
+      "start": 1.368,
+      "end": 1.769
+    },
+    {
+      "text": "every",
+      "start": 1.769,
+      "end": 2.044
+    },
+    {
+      "text": "equation",
+      "start": 2.044,
+      "end": 2.529
+    },
+    {
+      "text": "yet;",
+      "start": 2.529,
+      "end": 3.125
+    },
+    {
+      "text": "mark",
+      "start": 3.125,
+      "end": 3.4
+    },
+    {
+      "text": "the",
+      "start": 3.4,
+      "end": 3.46
+    },
+    {
+      "text": "parts",
+      "start": 3.46,
+      "end": 3.9
+    },
+    {
+      "text": "that",
+      "start": 3.9,
+      "end": 3.996
+    },
+    {
+      "text": "you",
+      "start": 3.996,
+      "end": 4.101
+    },
+    {
+      "text": "do",
+      "start": 4.101,
+      "end": 4.211
+    },
+    {
+      "text": "not",
+      "start": 4.211,
+      "end": 4.432
+    },
+    {
+      "text": "understand",
+      "start": 4.432,
+      "end": 5.12
+    },
+    {
+      "text": "and",
+      "start": 5.12,
+      "end": 5.21
+    },
+    {
+      "text": "continue.",
+      "start": 5.21,
+      "end": 6.528
+    }
+  ]
+}

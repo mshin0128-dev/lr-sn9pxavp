@@ -1,0 +1,103 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 15,
+  "audio": "audio/p03/015.mp3",
+  "duration": 6.912,
+  "words": [
+    {
+      "text": "Because",
+      "start": 0.015,
+      "end": 0.436
+    },
+    {
+      "text": "these",
+      "start": 0.436,
+      "end": 0.686
+    },
+    {
+      "text": "devices",
+      "start": 0.686,
+      "end": 1.276
+    },
+    {
+      "text": "reduce",
+      "start": 1.276,
+      "end": 1.701
+    },
+    {
+      "text": "the",
+      "start": 1.701,
+      "end": 1.831
+    },
+    {
+      "text": "amplitude",
+      "start": 1.831,
+      "end": 2.311
+    },
+    {
+      "text": "of",
+      "start": 2.311,
+      "end": 2.403
+    },
+    {
+      "text": "vibration,",
+      "start": 2.403,
+      "end": 3.278
+    },
+    {
+      "text": "they",
+      "start": 3.278,
+      "end": 3.413
+    },
+    {
+      "text": "can",
+      "start": 3.413,
+      "end": 3.543
+    },
+    {
+      "text": "limit",
+      "start": 3.543,
+      "end": 3.838
+    },
+    {
+      "text": "damage",
+      "start": 3.838,
+      "end": 4.288
+    },
+    {
+      "text": "to",
+      "start": 4.288,
+      "end": 4.395
+    },
+    {
+      "text": "both",
+      "start": 4.395,
+      "end": 4.66
+    },
+    {
+      "text": "the",
+      "start": 4.66,
+      "end": 4.711
+    },
+    {
+      "text": "structure",
+      "start": 4.711,
+      "end": 5.275
+    },
+    {
+      "text": "and",
+      "start": 5.275,
+      "end": 5.34
+    },
+    {
+      "text": "its",
+      "start": 5.34,
+      "end": 5.481
+    },
+    {
+      "text": "contents.",
+      "start": 5.481,
+      "end": 6.912
+    }
+  ]
+}

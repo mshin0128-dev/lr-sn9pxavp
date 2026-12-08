@@ -1,0 +1,33 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 9,
+  "audio": "audio/p05/009.mp3",
+  "duration": 1.704,
+  "words": [
+    {
+      "text": "What",
+      "start": 0.015,
+      "end": 0.19
+    },
+    {
+      "text": "did",
+      "start": 0.19,
+      "end": 0.375
+    },
+    {
+      "text": "the",
+      "start": 0.375,
+      "end": 0.512
+    },
+    {
+      "text": "authors",
+      "start": 0.512,
+      "end": 0.948
+    },
+    {
+      "text": "do?",
+      "start": 0.948,
+      "end": 1.704
+    }
+  ]
+}

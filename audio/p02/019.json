@@ -1,0 +1,98 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 19,
+  "audio": "audio/p02/019.mp3",
+  "duration": 7.248,
+  "words": [
+    {
+      "text": "Artificial",
+      "start": 0.015,
+      "end": 0.59
+    },
+    {
+      "text": "lighting,",
+      "start": 0.59,
+      "end": 1.301
+    },
+    {
+      "text": "long",
+      "start": 1.301,
+      "end": 1.641
+    },
+    {
+      "text": "working",
+      "start": 1.641,
+      "end": 1.956
+    },
+    {
+      "text": "hours,",
+      "start": 1.956,
+      "end": 2.533
+    },
+    {
+      "text": "and",
+      "start": 2.533,
+      "end": 2.613
+    },
+    {
+      "text": "the",
+      "start": 2.613,
+      "end": 2.668
+    },
+    {
+      "text": "constant",
+      "start": 2.668,
+      "end": 3.128
+    },
+    {
+      "text": "availability",
+      "start": 3.128,
+      "end": 3.773
+    },
+    {
+      "text": "of",
+      "start": 3.773,
+      "end": 3.848
+    },
+    {
+      "text": "entertainment",
+      "start": 3.848,
+      "end": 4.468
+    },
+    {
+      "text": "all",
+      "start": 4.468,
+      "end": 4.673
+    },
+    {
+      "text": "make",
+      "start": 4.673,
+      "end": 4.893
+    },
+    {
+      "text": "it",
+      "start": 4.893,
+      "end": 4.968
+    },
+    {
+      "text": "easy",
+      "start": 4.968,
+      "end": 5.278
+    },
+    {
+      "text": "to",
+      "start": 5.278,
+      "end": 5.363
+    },
+    {
+      "text": "postpone",
+      "start": 5.363,
+      "end": 5.936
+    },
+    {
+      "text": "bedtime.",
+      "start": 5.936,
+      "end": 7.248
+    }
+  ]
+}

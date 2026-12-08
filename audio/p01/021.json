@@ -1,0 +1,98 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 21,
+  "audio": "audio/p01/021.mp3",
+  "duration": 6.912,
+  "words": [
+    {
+      "text": "Employee",
+      "start": 0.015,
+      "end": 0.486
+    },
+    {
+      "text": "surveys",
+      "start": 0.486,
+      "end": 0.997
+    },
+    {
+      "text": "showed",
+      "start": 0.997,
+      "end": 1.322
+    },
+    {
+      "text": "that",
+      "start": 1.322,
+      "end": 1.422
+    },
+    {
+      "text": "people",
+      "start": 1.422,
+      "end": 1.752
+    },
+    {
+      "text": "felt",
+      "start": 1.752,
+      "end": 2.003
+    },
+    {
+      "text": "less",
+      "start": 2.003,
+      "end": 2.303
+    },
+    {
+      "text": "stressed",
+      "start": 2.303,
+      "end": 2.816
+    },
+    {
+      "text": "and",
+      "start": 2.816,
+      "end": 2.886
+    },
+    {
+      "text": "more",
+      "start": 2.886,
+      "end": 3.076
+    },
+    {
+      "text": "motivated,",
+      "start": 3.076,
+      "end": 3.843
+    },
+    {
+      "text": "and",
+      "start": 3.843,
+      "end": 3.963
+    },
+    {
+      "text": "absences",
+      "start": 3.963,
+      "end": 4.638
+    },
+    {
+      "text": "due",
+      "start": 4.638,
+      "end": 4.803
+    },
+    {
+      "text": "to",
+      "start": 4.803,
+      "end": 4.893
+    },
+    {
+      "text": "illness",
+      "start": 4.893,
+      "end": 5.323
+    },
+    {
+      "text": "had",
+      "start": 5.323,
+      "end": 5.468
+    },
+    {
+      "text": "decreased.",
+      "start": 5.468,
+      "end": 6.912
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 7,
+  "audio": "audio/p01/007.mp3",
+  "duration": 7.872,
+  "words": [
+    {
+      "text": "Exit",
+      "start": 0.015,
+      "end": 0.335
+    },
+    {
+      "text": "interviews",
+      "start": 0.335,
+      "end": 0.846
+    },
+    {
+      "text": "showed",
+      "start": 0.846,
+      "end": 1.176
+    },
+    {
+      "text": "that",
+      "start": 1.176,
+      "end": 1.291
+    },
+    {
+      "text": "many",
+      "start": 1.291,
+      "end": 1.566
+    },
+    {
+      "text": "employees",
+      "start": 1.566,
+      "end": 2.09
+    },
+    {
+      "text": "were",
+      "start": 2.09,
+      "end": 2.185
+    },
+    {
+      "text": "not",
+      "start": 2.185,
+      "end": 2.386
+    },
+    {
+      "text": "leaving",
+      "start": 2.386,
+      "end": 2.796
+    },
+    {
+      "text": "because",
+      "start": 2.796,
+      "end": 3.091
+    },
+    {
+      "text": "of",
+      "start": 3.091,
+      "end": 3.162
+    },
+    {
+      "text": "salary",
+      "start": 3.162,
+      "end": 3.698
+    },
+    {
+      "text": "but",
+      "start": 3.698,
+      "end": 3.818
+    },
+    {
+      "text": "because",
+      "start": 3.818,
+      "end": 4.15
+    },
+    {
+      "text": "they",
+      "start": 4.15,
+      "end": 4.26
+    },
+    {
+      "text": "felt",
+      "start": 4.26,
+      "end": 4.498
+    },
+    {
+      "text": "exhausted",
+      "start": 4.498,
+      "end": 5.135
+    },
+    {
+      "text": "and",
+      "start": 5.135,
+      "end": 5.235
+    },
+    {
+      "text": "had",
+      "start": 5.235,
+      "end": 5.41
+    },
+    {
+      "text": "little",
+      "start": 5.41,
+      "end": 5.661
+    },
+    {
+      "text": "time",
+      "start": 5.661,
+      "end": 5.996
+    },
+    {
+      "text": "for",
+      "start": 5.996,
+      "end": 6.116
+    },
+    {
+      "text": "family",
+      "start": 6.116,
+      "end": 6.566
+    },
+    {
+      "text": "or",
+      "start": 6.566,
+      "end": 6.645
+    },
+    {
+      "text": "study.",
+      "start": 6.645,
+      "end": 7.872
+    }
+  ]
+}

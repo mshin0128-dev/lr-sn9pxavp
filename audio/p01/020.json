@@ -1,0 +1,83 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 20,
+  "audio": "audio/p01/020.mp3",
+  "duration": 4.776,
+  "words": [
+    {
+      "text": "By",
+      "start": 0.015,
+      "end": 0.195
+    },
+    {
+      "text": "the",
+      "start": 0.195,
+      "end": 0.365
+    },
+    {
+      "text": "end",
+      "start": 0.365,
+      "end": 0.56
+    },
+    {
+      "text": "of",
+      "start": 0.56,
+      "end": 0.66
+    },
+    {
+      "text": "the",
+      "start": 0.66,
+      "end": 0.725
+    },
+    {
+      "text": "six",
+      "start": 0.725,
+      "end": 1.074
+    },
+    {
+      "text": "months,",
+      "start": 1.074,
+      "end": 1.669
+    },
+    {
+      "text": "the",
+      "start": 1.669,
+      "end": 1.759
+    },
+    {
+      "text": "company",
+      "start": 1.759,
+      "end": 2.179
+    },
+    {
+      "text": "had",
+      "start": 2.179,
+      "end": 2.324
+    },
+    {
+      "text": "collected",
+      "start": 2.324,
+      "end": 2.783
+    },
+    {
+      "text": "a",
+      "start": 2.783,
+      "end": 2.818
+    },
+    {
+      "text": "range",
+      "start": 2.818,
+      "end": 3.222
+    },
+    {
+      "text": "of",
+      "start": 3.222,
+      "end": 3.292
+    },
+    {
+      "text": "information.",
+      "start": 3.292,
+      "end": 4.776
+    }
+  ]
+}

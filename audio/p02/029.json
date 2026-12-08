@@ -1,0 +1,83 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 29,
+  "audio": "audio/p02/029.mp3",
+  "duration": 5.16,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.16
+    },
+    {
+      "text": "the",
+      "start": 0.16,
+      "end": 0.305
+    },
+    {
+      "text": "end,",
+      "start": 0.305,
+      "end": 0.867
+    },
+    {
+      "text": "the",
+      "start": 0.867,
+      "end": 0.952
+    },
+    {
+      "text": "message",
+      "start": 0.952,
+      "end": 1.38
+    },
+    {
+      "text": "from",
+      "start": 1.38,
+      "end": 1.56
+    },
+    {
+      "text": "sleep",
+      "start": 1.56,
+      "end": 1.947
+    },
+    {
+      "text": "research",
+      "start": 1.947,
+      "end": 2.406
+    },
+    {
+      "text": "is",
+      "start": 2.406,
+      "end": 2.531
+    },
+    {
+      "text": "not",
+      "start": 2.531,
+      "end": 2.752
+    },
+    {
+      "text": "that",
+      "start": 2.752,
+      "end": 2.867
+    },
+    {
+      "text": "studying",
+      "start": 2.867,
+      "end": 3.297
+    },
+    {
+      "text": "hard",
+      "start": 3.297,
+      "end": 3.628
+    },
+    {
+      "text": "is",
+      "start": 3.628,
+      "end": 3.763
+    },
+    {
+      "text": "unimportant.",
+      "start": 3.763,
+      "end": 5.16
+    }
+  ]
+}

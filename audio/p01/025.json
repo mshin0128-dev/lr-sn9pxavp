@@ -1,0 +1,93 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 25,
+  "audio": "audio/p01/025.mp3",
+  "duration": 5.976,
+  "words": [
+    {
+      "text": "Indeed,",
+      "start": 0.015,
+      "end": 0.783
+    },
+    {
+      "text": "experts",
+      "start": 0.783,
+      "end": 1.25
+    },
+    {
+      "text": "who",
+      "start": 1.25,
+      "end": 1.32
+    },
+    {
+      "text": "study",
+      "start": 1.32,
+      "end": 1.675
+    },
+    {
+      "text": "working",
+      "start": 1.675,
+      "end": 2.029
+    },
+    {
+      "text": "hours",
+      "start": 2.029,
+      "end": 2.351
+    },
+    {
+      "text": "point",
+      "start": 2.351,
+      "end": 2.601
+    },
+    {
+      "text": "out",
+      "start": 2.601,
+      "end": 2.857
+    },
+    {
+      "text": "that",
+      "start": 2.857,
+      "end": 2.942
+    },
+    {
+      "text": "a",
+      "start": 2.942,
+      "end": 2.992
+    },
+    {
+      "text": "shorter",
+      "start": 2.992,
+      "end": 3.377
+    },
+    {
+      "text": "week",
+      "start": 3.377,
+      "end": 3.703
+    },
+    {
+      "text": "does",
+      "start": 3.703,
+      "end": 3.883
+    },
+    {
+      "text": "not",
+      "start": 3.883,
+      "end": 4.113
+    },
+    {
+      "text": "suit",
+      "start": 4.113,
+      "end": 4.408
+    },
+    {
+      "text": "every",
+      "start": 4.408,
+      "end": 4.633
+    },
+    {
+      "text": "business.",
+      "start": 4.633,
+      "end": 5.976
+    }
+  ]
+}

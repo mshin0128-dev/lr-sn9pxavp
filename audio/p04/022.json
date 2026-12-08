@@ -1,0 +1,223 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 22,
+  "audio": "audio/p04/022.mp3",
+  "duration": 14.304,
+  "words": [
+    {
+      "text": "Fire",
+      "start": 0.015,
+      "end": 0.365
+    },
+    {
+      "text": "safety,",
+      "start": 0.365,
+      "end": 1.059
+    },
+    {
+      "text": "a",
+      "start": 1.059,
+      "end": 1.104
+    },
+    {
+      "text": "major",
+      "start": 1.104,
+      "end": 1.464
+    },
+    {
+      "text": "concern,",
+      "start": 1.464,
+      "end": 2.271
+    },
+    {
+      "text": "is",
+      "start": 2.271,
+      "end": 2.407
+    },
+    {
+      "text": "generally",
+      "start": 2.407,
+      "end": 2.867
+    },
+    {
+      "text": "addressed",
+      "start": 2.867,
+      "end": 3.309
+    },
+    {
+      "text": "in",
+      "start": 3.309,
+      "end": 3.414
+    },
+    {
+      "text": "two",
+      "start": 3.414,
+      "end": 3.608
+    },
+    {
+      "text": "ways:",
+      "start": 3.608,
+      "end": 4.458
+    },
+    {
+      "text": "by",
+      "start": 4.458,
+      "end": 4.603
+    },
+    {
+      "text": "protecting",
+      "start": 4.603,
+      "end": 5.118
+    },
+    {
+      "text": "the",
+      "start": 5.118,
+      "end": 5.178
+    },
+    {
+      "text": "timber",
+      "start": 5.178,
+      "end": 5.544
+    },
+    {
+      "text": "with",
+      "start": 5.544,
+      "end": 5.694
+    },
+    {
+      "text": "fire-resistant",
+      "start": 5.694,
+      "end": 6.499
+    },
+    {
+      "text": "board,",
+      "start": 6.499,
+      "end": 7.091
+    },
+    {
+      "text": "and",
+      "start": 7.091,
+      "end": 7.206
+    },
+    {
+      "text": "by",
+      "start": 7.206,
+      "end": 7.346
+    },
+    {
+      "text": "making",
+      "start": 7.346,
+      "end": 7.691
+    },
+    {
+      "text": "use",
+      "start": 7.691,
+      "end": 7.941
+    },
+    {
+      "text": "of",
+      "start": 7.941,
+      "end": 8.006
+    },
+    {
+      "text": "the",
+      "start": 8.006,
+      "end": 8.076
+    },
+    {
+      "text": "fact",
+      "start": 8.076,
+      "end": 8.48
+    },
+    {
+      "text": "that",
+      "start": 8.48,
+      "end": 8.606
+    },
+    {
+      "text": "thick",
+      "start": 8.606,
+      "end": 8.856
+    },
+    {
+      "text": "timber",
+      "start": 8.856,
+      "end": 9.208
+    },
+    {
+      "text": "chars",
+      "start": 9.208,
+      "end": 9.648
+    },
+    {
+      "text": "on",
+      "start": 9.648,
+      "end": 9.754
+    },
+    {
+      "text": "the",
+      "start": 9.754,
+      "end": 9.799
+    },
+    {
+      "text": "surface,",
+      "start": 9.799,
+      "end": 10.581
+    },
+    {
+      "text": "which",
+      "start": 10.581,
+      "end": 10.761
+    },
+    {
+      "text": "insulates",
+      "start": 10.761,
+      "end": 11.341
+    },
+    {
+      "text": "the",
+      "start": 11.341,
+      "end": 11.471
+    },
+    {
+      "text": "inner",
+      "start": 11.471,
+      "end": 11.661
+    },
+    {
+      "text": "core",
+      "start": 11.661,
+      "end": 12.057
+    },
+    {
+      "text": "and",
+      "start": 12.057,
+      "end": 12.13
+    },
+    {
+      "text": "slows",
+      "start": 12.13,
+      "end": 12.572
+    },
+    {
+      "text": "the",
+      "start": 12.572,
+      "end": 12.622
+    },
+    {
+      "text": "loss",
+      "start": 12.622,
+      "end": 12.966
+    },
+    {
+      "text": "of",
+      "start": 12.966,
+      "end": 13.026
+    },
+    {
+      "text": "strength.",
+      "start": 13.026,
+      "end": 14.304
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 21,
+  "audio": "audio/p02/021.mp3",
+  "duration": 9.0,
+  "words": [
+    {
+      "text": "Teenagers",
+      "start": 0.015,
+      "end": 0.58
+    },
+    {
+      "text": "face",
+      "start": 0.58,
+      "end": 0.866
+    },
+    {
+      "text": "a",
+      "start": 0.866,
+      "end": 0.911
+    },
+    {
+      "text": "particular",
+      "start": 0.911,
+      "end": 1.426
+    },
+    {
+      "text": "difficulty,",
+      "start": 1.426,
+      "end": 2.189
+    },
+    {
+      "text": "because",
+      "start": 2.189,
+      "end": 2.469
+    },
+    {
+      "text": "their",
+      "start": 2.469,
+      "end": 2.569
+    },
+    {
+      "text": "biological",
+      "start": 2.569,
+      "end": 3.274
+    },
+    {
+      "text": "rhythms",
+      "start": 3.274,
+      "end": 3.678
+    },
+    {
+      "text": "naturally",
+      "start": 3.678,
+      "end": 4.179
+    },
+    {
+      "text": "shift",
+      "start": 4.179,
+      "end": 4.496
+    },
+    {
+      "text": "later",
+      "start": 4.496,
+      "end": 4.756
+    },
+    {
+      "text": "during",
+      "start": 4.756,
+      "end": 4.986
+    },
+    {
+      "text": "adolescence,",
+      "start": 4.986,
+      "end": 5.889
+    },
+    {
+      "text": "while",
+      "start": 5.889,
+      "end": 6.044
+    },
+    {
+      "text": "school",
+      "start": 6.044,
+      "end": 6.364
+    },
+    {
+      "text": "start",
+      "start": 6.364,
+      "end": 6.725
+    },
+    {
+      "text": "times",
+      "start": 6.725,
+      "end": 7.104
+    },
+    {
+      "text": "often",
+      "start": 7.104,
+      "end": 7.441
+    },
+    {
+      "text": "remain",
+      "start": 7.441,
+      "end": 7.811
+    },
+    {
+      "text": "early.",
+      "start": 7.811,
+      "end": 9.0
+    }
+  ]
+}

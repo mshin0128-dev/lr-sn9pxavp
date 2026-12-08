@@ -1,0 +1,143 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 30,
+  "audio": "audio/p01/030.mp3",
+  "duration": 9.192,
+  "words": [
+    {
+      "text": "Managers",
+      "start": 0.015,
+      "end": 0.535
+    },
+    {
+      "text": "say",
+      "start": 0.535,
+      "end": 0.77
+    },
+    {
+      "text": "they",
+      "start": 0.77,
+      "end": 0.897
+    },
+    {
+      "text": "now",
+      "start": 0.897,
+      "end": 1.192
+    },
+    {
+      "text": "ask",
+      "start": 1.192,
+      "end": 1.512
+    },
+    {
+      "text": "more",
+      "start": 1.512,
+      "end": 1.782
+    },
+    {
+      "text": "often",
+      "start": 1.782,
+      "end": 2.108
+    },
+    {
+      "text": "whether",
+      "start": 2.108,
+      "end": 2.394
+    },
+    {
+      "text": "a",
+      "start": 2.394,
+      "end": 2.419
+    },
+    {
+      "text": "task",
+      "start": 2.419,
+      "end": 2.851
+    },
+    {
+      "text": "is",
+      "start": 2.851,
+      "end": 2.976
+    },
+    {
+      "text": "truly",
+      "start": 2.976,
+      "end": 3.316
+    },
+    {
+      "text": "necessary",
+      "start": 3.316,
+      "end": 3.917
+    },
+    {
+      "text": "before",
+      "start": 3.917,
+      "end": 4.227
+    },
+    {
+      "text": "assigning",
+      "start": 4.227,
+      "end": 4.655
+    },
+    {
+      "text": "it,",
+      "start": 4.655,
+      "end": 5.069
+    },
+    {
+      "text": "and",
+      "start": 5.069,
+      "end": 5.171
+    },
+    {
+      "text": "employees",
+      "start": 5.171,
+      "end": 5.712
+    },
+    {
+      "text": "have",
+      "start": 5.712,
+      "end": 5.797
+    },
+    {
+      "text": "become",
+      "start": 5.797,
+      "end": 6.138
+    },
+    {
+      "text": "more",
+      "start": 6.138,
+      "end": 6.353
+    },
+    {
+      "text": "willing",
+      "start": 6.353,
+      "end": 6.667
+    },
+    {
+      "text": "to",
+      "start": 6.667,
+      "end": 6.747
+    },
+    {
+      "text": "point",
+      "start": 6.747,
+      "end": 7.039
+    },
+    {
+      "text": "out",
+      "start": 7.039,
+      "end": 7.229
+    },
+    {
+      "text": "wasteful",
+      "start": 7.229,
+      "end": 7.734
+    },
+    {
+      "text": "routines.",
+      "start": 7.734,
+      "end": 9.192
+    }
+  ]
+}

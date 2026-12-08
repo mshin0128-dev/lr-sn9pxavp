@@ -1,0 +1,113 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 9,
+  "audio": "audio/p01/009.mp3",
+  "duration": 6.48,
+  "words": [
+    {
+      "text": "\"We",
+      "start": 0.0,
+      "end": 0.175
+    },
+    {
+      "text": "needed",
+      "start": 0.175,
+      "end": 0.496
+    },
+    {
+      "text": "to",
+      "start": 0.496,
+      "end": 0.581
+    },
+    {
+      "text": "try",
+      "start": 0.581,
+      "end": 0.871
+    },
+    {
+      "text": "something",
+      "start": 0.871,
+      "end": 1.256
+    },
+    {
+      "text": "different,\"",
+      "start": 1.256,
+      "end": 1.825
+    },
+    {
+      "text": "she",
+      "start": 1.825,
+      "end": 1.985
+    },
+    {
+      "text": "said",
+      "start": 1.985,
+      "end": 2.23
+    },
+    {
+      "text": "at",
+      "start": 2.23,
+      "end": 2.325
+    },
+    {
+      "text": "the",
+      "start": 2.325,
+      "end": 2.392
+    },
+    {
+      "text": "first",
+      "start": 2.392,
+      "end": 2.707
+    },
+    {
+      "text": "staff",
+      "start": 2.707,
+      "end": 3.092
+    },
+    {
+      "text": "meeting,",
+      "start": 3.092,
+      "end": 3.443
+    },
+    {
+      "text": "\"and",
+      "start": 3.443,
+      "end": 3.71
+    },
+    {
+      "text": "we",
+      "start": 3.71,
+      "end": 3.815
+    },
+    {
+      "text": "needed",
+      "start": 3.815,
+      "end": 4.12
+    },
+    {
+      "text": "to",
+      "start": 4.12,
+      "end": 4.205
+    },
+    {
+      "text": "measure",
+      "start": 4.205,
+      "end": 4.561
+    },
+    {
+      "text": "the",
+      "start": 4.561,
+      "end": 4.631
+    },
+    {
+      "text": "results",
+      "start": 4.631,
+      "end": 5.134
+    },
+    {
+      "text": "honestly.\"",
+      "start": 5.134,
+      "end": 6.48
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 23,
+  "audio": "audio/p05/023.mp3",
+  "duration": 6.648,
+  "words": [
+    {
+      "text": "Learning",
+      "start": 0.015,
+      "end": 0.394
+    },
+    {
+      "text": "to",
+      "start": 0.394,
+      "end": 0.469
+    },
+    {
+      "text": "notice",
+      "start": 0.469,
+      "end": 0.859
+    },
+    {
+      "text": "a",
+      "start": 0.859,
+      "end": 0.914
+    },
+    {
+      "text": "gap",
+      "start": 0.914,
+      "end": 1.268
+    },
+    {
+      "text": "between",
+      "start": 1.268,
+      "end": 1.598
+    },
+    {
+      "text": "what",
+      "start": 1.598,
+      "end": 1.778
+    },
+    {
+      "text": "was",
+      "start": 1.778,
+      "end": 1.96
+    },
+    {
+      "text": "claimed",
+      "start": 1.96,
+      "end": 2.412
+    },
+    {
+      "text": "and",
+      "start": 2.412,
+      "end": 2.507
+    },
+    {
+      "text": "what",
+      "start": 2.507,
+      "end": 2.637
+    },
+    {
+      "text": "was",
+      "start": 2.637,
+      "end": 2.822
+    },
+    {
+      "text": "demonstrated",
+      "start": 2.822,
+      "end": 3.472
+    },
+    {
+      "text": "is",
+      "start": 3.472,
+      "end": 3.603
+    },
+    {
+      "text": "one",
+      "start": 3.603,
+      "end": 3.728
+    },
+    {
+      "text": "of",
+      "start": 3.728,
+      "end": 3.813
+    },
+    {
+      "text": "the",
+      "start": 3.813,
+      "end": 3.883
+    },
+    {
+      "text": "most",
+      "start": 3.883,
+      "end": 4.168
+    },
+    {
+      "text": "valuable",
+      "start": 4.168,
+      "end": 4.688
+    },
+    {
+      "text": "skills",
+      "start": 4.688,
+      "end": 5.188
+    },
+    {
+      "text": "in",
+      "start": 5.188,
+      "end": 5.298
+    },
+    {
+      "text": "research.",
+      "start": 5.298,
+      "end": 6.648
+    }
+  ]
+}

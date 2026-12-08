@@ -1,0 +1,68 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 19,
+  "audio": "audio/p04/019.mp3",
+  "duration": 6.072,
+  "words": [
+    {
+      "text": "Glued",
+      "start": 0.015,
+      "end": 0.417
+    },
+    {
+      "text": "laminated",
+      "start": 0.417,
+      "end": 1.052
+    },
+    {
+      "text": "timber,",
+      "start": 1.052,
+      "end": 1.676
+    },
+    {
+      "text": "made",
+      "start": 1.676,
+      "end": 1.901
+    },
+    {
+      "text": "by",
+      "start": 1.901,
+      "end": 2.061
+    },
+    {
+      "text": "bonding",
+      "start": 2.061,
+      "end": 2.491
+    },
+    {
+      "text": "boards",
+      "start": 2.491,
+      "end": 2.816
+    },
+    {
+      "text": "together,",
+      "start": 2.816,
+      "end": 3.469
+    },
+    {
+      "text": "allows",
+      "start": 3.469,
+      "end": 3.859
+    },
+    {
+      "text": "large,",
+      "start": 3.859,
+      "end": 4.49
+    },
+    {
+      "text": "long",
+      "start": 4.49,
+      "end": 4.764
+    },
+    {
+      "text": "members.",
+      "start": 4.764,
+      "end": 6.072
+    }
+  ]
+}

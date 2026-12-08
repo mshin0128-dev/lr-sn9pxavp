@@ -1,0 +1,103 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 13,
+  "audio": "audio/p05/013.mp3",
+  "duration": 6.936,
+  "words": [
+    {
+      "text": "Now",
+      "start": 0.015,
+      "end": 0.25
+    },
+    {
+      "text": "you",
+      "start": 0.25,
+      "end": 0.44
+    },
+    {
+      "text": "read",
+      "start": 0.44,
+      "end": 0.705
+    },
+    {
+      "text": "the",
+      "start": 0.705,
+      "end": 0.825
+    },
+    {
+      "text": "introduction,",
+      "start": 0.825,
+      "end": 1.764
+    },
+    {
+      "text": "which",
+      "start": 1.764,
+      "end": 1.961
+    },
+    {
+      "text": "usually",
+      "start": 1.961,
+      "end": 2.451
+    },
+    {
+      "text": "explains",
+      "start": 2.451,
+      "end": 3.042
+    },
+    {
+      "text": "why",
+      "start": 3.042,
+      "end": 3.259
+    },
+    {
+      "text": "the",
+      "start": 3.259,
+      "end": 3.339
+    },
+    {
+      "text": "problem",
+      "start": 3.339,
+      "end": 3.754
+    },
+    {
+      "text": "matters",
+      "start": 3.754,
+      "end": 4.159
+    },
+    {
+      "text": "and",
+      "start": 4.159,
+      "end": 4.254
+    },
+    {
+      "text": "what",
+      "start": 4.254,
+      "end": 4.39
+    },
+    {
+      "text": "earlier",
+      "start": 4.39,
+      "end": 4.755
+    },
+    {
+      "text": "studies",
+      "start": 4.755,
+      "end": 5.195
+    },
+    {
+      "text": "have",
+      "start": 5.195,
+      "end": 5.3
+    },
+    {
+      "text": "already",
+      "start": 5.3,
+      "end": 5.695
+    },
+    {
+      "text": "shown.",
+      "start": 5.695,
+      "end": 6.936
+    }
+  ]
+}

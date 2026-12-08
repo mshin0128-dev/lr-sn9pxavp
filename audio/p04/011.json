@@ -1,0 +1,143 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 11,
+  "audio": "audio/p04/011.mp3",
+  "duration": 9.528,
+  "words": [
+    {
+      "text": "Moreover,",
+      "start": 0.015,
+      "end": 0.812
+    },
+    {
+      "text": "the",
+      "start": 0.812,
+      "end": 0.902
+    },
+    {
+      "text": "quality",
+      "start": 0.902,
+      "end": 1.392
+    },
+    {
+      "text": "of",
+      "start": 1.392,
+      "end": 1.477
+    },
+    {
+      "text": "the",
+      "start": 1.477,
+      "end": 1.547
+    },
+    {
+      "text": "finished",
+      "start": 1.547,
+      "end": 1.916
+    },
+    {
+      "text": "structure",
+      "start": 1.916,
+      "end": 2.403
+    },
+    {
+      "text": "depends",
+      "start": 2.403,
+      "end": 2.813
+    },
+    {
+      "text": "heavily",
+      "start": 2.813,
+      "end": 3.237
+    },
+    {
+      "text": "on",
+      "start": 3.237,
+      "end": 3.367
+    },
+    {
+      "text": "workmanship",
+      "start": 3.367,
+      "end": 3.973
+    },
+    {
+      "text": "at",
+      "start": 3.973,
+      "end": 4.063
+    },
+    {
+      "text": "the",
+      "start": 4.063,
+      "end": 4.103
+    },
+    {
+      "text": "construction",
+      "start": 4.103,
+      "end": 4.665
+    },
+    {
+      "text": "site,",
+      "start": 4.665,
+      "end": 5.192
+    },
+    {
+      "text": "including",
+      "start": 5.192,
+      "end": 5.593
+    },
+    {
+      "text": "the",
+      "start": 5.593,
+      "end": 5.648
+    },
+    {
+      "text": "placement",
+      "start": 5.648,
+      "end": 6.173
+    },
+    {
+      "text": "and",
+      "start": 6.173,
+      "end": 6.313
+    },
+    {
+      "text": "compaction",
+      "start": 6.313,
+      "end": 6.918
+    },
+    {
+      "text": "of",
+      "start": 6.918,
+      "end": 7.013
+    },
+    {
+      "text": "the",
+      "start": 7.013,
+      "end": 7.078
+    },
+    {
+      "text": "concrete",
+      "start": 7.078,
+      "end": 7.609
+    },
+    {
+      "text": "and",
+      "start": 7.609,
+      "end": 7.709
+    },
+    {
+      "text": "the",
+      "start": 7.709,
+      "end": 7.769
+    },
+    {
+      "text": "curing",
+      "start": 7.769,
+      "end": 8.142
+    },
+    {
+      "text": "process.",
+      "start": 8.142,
+      "end": 9.528
+    }
+  ]
+}

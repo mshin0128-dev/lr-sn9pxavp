@@ -1,0 +1,83 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 24,
+  "audio": "audio/p01/024.mp3",
+  "duration": 5.448,
+  "words": [
+    {
+      "text": "Management",
+      "start": 0.015,
+      "end": 0.577
+    },
+    {
+      "text": "was",
+      "start": 0.577,
+      "end": 0.757
+    },
+    {
+      "text": "careful,",
+      "start": 0.757,
+      "end": 1.365
+    },
+    {
+      "text": "however,",
+      "start": 1.365,
+      "end": 1.94
+    },
+    {
+      "text": "not",
+      "start": 1.94,
+      "end": 2.154
+    },
+    {
+      "text": "to",
+      "start": 2.154,
+      "end": 2.259
+    },
+    {
+      "text": "claim",
+      "start": 2.259,
+      "end": 2.673
+    },
+    {
+      "text": "that",
+      "start": 2.673,
+      "end": 2.791
+    },
+    {
+      "text": "the",
+      "start": 2.791,
+      "end": 2.831
+    },
+    {
+      "text": "results",
+      "start": 2.831,
+      "end": 3.371
+    },
+    {
+      "text": "would",
+      "start": 3.371,
+      "end": 3.481
+    },
+    {
+      "text": "apply",
+      "start": 3.481,
+      "end": 3.835
+    },
+    {
+      "text": "to",
+      "start": 3.835,
+      "end": 3.932
+    },
+    {
+      "text": "every",
+      "start": 3.932,
+      "end": 4.182
+    },
+    {
+      "text": "company.",
+      "start": 4.182,
+      "end": 5.448
+    }
+  ]
+}

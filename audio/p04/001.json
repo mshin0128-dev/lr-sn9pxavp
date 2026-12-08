@@ -1,0 +1,73 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 1,
+  "audio": "audio/p04/001.mp3",
+  "duration": 5.256,
+  "words": [
+    {
+      "text": "One",
+      "start": 0.015,
+      "end": 0.255
+    },
+    {
+      "text": "is",
+      "start": 0.255,
+      "end": 0.385
+    },
+    {
+      "text": "a",
+      "start": 0.385,
+      "end": 0.42
+    },
+    {
+      "text": "manufactured",
+      "start": 0.42,
+      "end": 1.231
+    },
+    {
+      "text": "composite",
+      "start": 1.231,
+      "end": 1.791
+    },
+    {
+      "text": "poured",
+      "start": 1.791,
+      "end": 2.112
+    },
+    {
+      "text": "on",
+      "start": 2.112,
+      "end": 2.272
+    },
+    {
+      "text": "site;",
+      "start": 2.272,
+      "end": 2.932
+    },
+    {
+      "text": "the",
+      "start": 2.932,
+      "end": 3.082
+    },
+    {
+      "text": "other",
+      "start": 3.082,
+      "end": 3.292
+    },
+    {
+      "text": "grows",
+      "start": 3.292,
+      "end": 3.683
+    },
+    {
+      "text": "in",
+      "start": 3.683,
+      "end": 3.803
+    },
+    {
+      "text": "forests.",
+      "start": 3.803,
+      "end": 5.256
+    }
+  ]
+}

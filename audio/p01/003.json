@@ -1,0 +1,123 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 3,
+  "audio": "audio/p01/003.mp3",
+  "duration": 7.824,
+  "words": [
+    {
+      "text": "Some",
+      "start": 0.015,
+      "end": 0.315
+    },
+    {
+      "text": "staff",
+      "start": 0.315,
+      "end": 0.702
+    },
+    {
+      "text": "members",
+      "start": 0.702,
+      "end": 1.073
+    },
+    {
+      "text": "welcomed",
+      "start": 1.073,
+      "end": 1.488
+    },
+    {
+      "text": "the",
+      "start": 1.488,
+      "end": 1.615
+    },
+    {
+      "text": "idea",
+      "start": 1.615,
+      "end": 1.965
+    },
+    {
+      "text": "immediately,",
+      "start": 1.965,
+      "end": 2.794
+    },
+    {
+      "text": "while",
+      "start": 2.794,
+      "end": 2.989
+    },
+    {
+      "text": "others",
+      "start": 2.989,
+      "end": 3.284
+    },
+    {
+      "text": "worried",
+      "start": 3.284,
+      "end": 3.655
+    },
+    {
+      "text": "that",
+      "start": 3.655,
+      "end": 3.77
+    },
+    {
+      "text": "the",
+      "start": 3.77,
+      "end": 3.815
+    },
+    {
+      "text": "same",
+      "start": 3.815,
+      "end": 4.122
+    },
+    {
+      "text": "amount",
+      "start": 4.122,
+      "end": 4.402
+    },
+    {
+      "text": "of",
+      "start": 4.402,
+      "end": 4.502
+    },
+    {
+      "text": "work",
+      "start": 4.502,
+      "end": 4.857
+    },
+    {
+      "text": "would",
+      "start": 4.857,
+      "end": 4.987
+    },
+    {
+      "text": "simply",
+      "start": 4.987,
+      "end": 5.349
+    },
+    {
+      "text": "be",
+      "start": 5.349,
+      "end": 5.481
+    },
+    {
+      "text": "squeezed",
+      "start": 5.481,
+      "end": 6.029
+    },
+    {
+      "text": "into",
+      "start": 6.029,
+      "end": 6.194
+    },
+    {
+      "text": "fewer",
+      "start": 6.194,
+      "end": 6.549
+    },
+    {
+      "text": "hours.",
+      "start": 6.549,
+      "end": 7.824
+    }
+  ]
+}

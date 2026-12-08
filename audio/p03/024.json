@@ -1,0 +1,103 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 24,
+  "audio": "audio/p03/024.mp3",
+  "duration": 7.176,
+  "words": [
+    {
+      "text": "Dampers",
+      "start": 0.015,
+      "end": 0.58
+    },
+    {
+      "text": "can",
+      "start": 0.58,
+      "end": 0.72
+    },
+    {
+      "text": "be",
+      "start": 0.72,
+      "end": 0.856
+    },
+    {
+      "text": "added",
+      "start": 0.856,
+      "end": 1.166
+    },
+    {
+      "text": "to",
+      "start": 1.166,
+      "end": 1.318
+    },
+    {
+      "text": "existing",
+      "start": 1.318,
+      "end": 1.828
+    },
+    {
+      "text": "buildings",
+      "start": 1.828,
+      "end": 2.308
+    },
+    {
+      "text": "during",
+      "start": 2.308,
+      "end": 2.56
+    },
+    {
+      "text": "retrofit,",
+      "start": 2.56,
+      "end": 3.376
+    },
+    {
+      "text": "an",
+      "start": 3.376,
+      "end": 3.441
+    },
+    {
+      "text": "important",
+      "start": 3.441,
+      "end": 3.847
+    },
+    {
+      "text": "advantage",
+      "start": 3.847,
+      "end": 4.381
+    },
+    {
+      "text": "in",
+      "start": 4.381,
+      "end": 4.461
+    },
+    {
+      "text": "a",
+      "start": 4.461,
+      "end": 4.511
+    },
+    {
+      "text": "country",
+      "start": 4.511,
+      "end": 4.961
+    },
+    {
+      "text": "with",
+      "start": 4.961,
+      "end": 5.142
+    },
+    {
+      "text": "many",
+      "start": 5.142,
+      "end": 5.442
+    },
+    {
+      "text": "older",
+      "start": 5.442,
+      "end": 5.701
+    },
+    {
+      "text": "structures.",
+      "start": 5.701,
+      "end": 7.176
+    }
+  ]
+}

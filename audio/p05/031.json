@@ -1,0 +1,48 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 31,
+  "audio": "audio/p05/031.mp3",
+  "duration": 2.784,
+  "words": [
+    {
+      "text": "Taking",
+      "start": 0.015,
+      "end": 0.385
+    },
+    {
+      "text": "notes",
+      "start": 0.385,
+      "end": 0.798
+    },
+    {
+      "text": "is",
+      "start": 0.798,
+      "end": 0.938
+    },
+    {
+      "text": "just",
+      "start": 0.938,
+      "end": 1.217
+    },
+    {
+      "text": "as",
+      "start": 1.217,
+      "end": 1.317
+    },
+    {
+      "text": "important",
+      "start": 1.317,
+      "end": 1.792
+    },
+    {
+      "text": "as",
+      "start": 1.792,
+      "end": 1.942
+    },
+    {
+      "text": "reading.",
+      "start": 1.942,
+      "end": 2.784
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 12,
+  "audio": "audio/p02/012.mp3",
+  "duration": 2.616,
+  "words": [
+    {
+      "text": "Lack",
+      "start": 0.015,
+      "end": 0.33
+    },
+    {
+      "text": "of",
+      "start": 0.33,
+      "end": 0.421
+    },
+    {
+      "text": "sleep",
+      "start": 0.421,
+      "end": 0.878
+    },
+    {
+      "text": "affects",
+      "start": 0.878,
+      "end": 1.342
+    },
+    {
+      "text": "more",
+      "start": 1.342,
+      "end": 1.583
+    },
+    {
+      "text": "than",
+      "start": 1.583,
+      "end": 1.718
+    },
+    {
+      "text": "memory.",
+      "start": 1.718,
+      "end": 2.616
+    }
+  ]
+}

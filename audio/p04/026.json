@@ -1,0 +1,38 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 26,
+  "audio": "audio/p04/026.mp3",
+  "duration": 2.856,
+  "words": [
+    {
+      "text": "Others",
+      "start": 0.015,
+      "end": 0.365
+    },
+    {
+      "text": "combine",
+      "start": 0.365,
+      "end": 0.805
+    },
+    {
+      "text": "timber",
+      "start": 0.805,
+      "end": 1.25
+    },
+    {
+      "text": "with",
+      "start": 1.25,
+      "end": 1.415
+    },
+    {
+      "text": "steel",
+      "start": 1.415,
+      "end": 1.755
+    },
+    {
+      "text": "connectors.",
+      "start": 1.755,
+      "end": 2.856
+    }
+  ]
+}

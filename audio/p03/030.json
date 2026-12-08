@@ -1,0 +1,143 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 30,
+  "audio": "audio/p03/030.mp3",
+  "duration": 9.0,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.015,
+      "end": 0.23
+    },
+    {
+      "text": "a",
+      "start": 0.23,
+      "end": 0.255
+    },
+    {
+      "text": "student",
+      "start": 0.255,
+      "end": 0.702
+    },
+    {
+      "text": "entering",
+      "start": 0.702,
+      "end": 1.052
+    },
+    {
+      "text": "this",
+      "start": 1.052,
+      "end": 1.247
+    },
+    {
+      "text": "field,",
+      "start": 1.247,
+      "end": 1.946
+    },
+    {
+      "text": "the",
+      "start": 1.946,
+      "end": 2.027
+    },
+    {
+      "text": "most",
+      "start": 2.027,
+      "end": 2.292
+    },
+    {
+      "text": "important",
+      "start": 2.292,
+      "end": 2.731
+    },
+    {
+      "text": "habit",
+      "start": 2.731,
+      "end": 3.097
+    },
+    {
+      "text": "may",
+      "start": 3.097,
+      "end": 3.259
+    },
+    {
+      "text": "be",
+      "start": 3.259,
+      "end": 3.414
+    },
+    {
+      "text": "humility:",
+      "start": 3.414,
+      "end": 4.35
+    },
+    {
+      "text": "to",
+      "start": 4.35,
+      "end": 4.44
+    },
+    {
+      "text": "remember",
+      "start": 4.44,
+      "end": 4.855
+    },
+    {
+      "text": "that",
+      "start": 4.855,
+      "end": 4.955
+    },
+    {
+      "text": "a",
+      "start": 4.955,
+      "end": 5.01
+    },
+    {
+      "text": "calculation",
+      "start": 5.01,
+      "end": 5.782
+    },
+    {
+      "text": "is",
+      "start": 5.782,
+      "end": 5.915
+    },
+    {
+      "text": "only",
+      "start": 5.915,
+      "end": 6.18
+    },
+    {
+      "text": "as",
+      "start": 6.18,
+      "end": 6.315
+    },
+    {
+      "text": "reliable",
+      "start": 6.315,
+      "end": 6.895
+    },
+    {
+      "text": "as",
+      "start": 6.895,
+      "end": 7.015
+    },
+    {
+      "text": "the",
+      "start": 7.015,
+      "end": 7.131
+    },
+    {
+      "text": "assumptions",
+      "start": 7.131,
+      "end": 7.7
+    },
+    {
+      "text": "behind",
+      "start": 7.7,
+      "end": 8.074
+    },
+    {
+      "text": "it.",
+      "start": 8.074,
+      "end": 9.0
+    }
+  ]
+}

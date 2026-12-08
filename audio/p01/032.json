@@ -1,0 +1,63 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 32,
+  "audio": "audio/p01/032.mp3",
+  "duration": 4.272,
+  "words": [
+    {
+      "text": "\"We",
+      "start": 0.0,
+      "end": 0.16
+    },
+    {
+      "text": "stopped",
+      "start": 0.16,
+      "end": 0.59
+    },
+    {
+      "text": "assuming",
+      "start": 0.59,
+      "end": 1.112
+    },
+    {
+      "text": "that",
+      "start": 1.112,
+      "end": 1.23
+    },
+    {
+      "text": "more",
+      "start": 1.23,
+      "end": 1.505
+    },
+    {
+      "text": "hours",
+      "start": 1.505,
+      "end": 1.87
+    },
+    {
+      "text": "meant",
+      "start": 1.87,
+      "end": 2.091
+    },
+    {
+      "text": "more",
+      "start": 2.091,
+      "end": 2.306
+    },
+    {
+      "text": "value,\"",
+      "start": 2.306,
+      "end": 2.926
+    },
+    {
+      "text": "she",
+      "start": 2.926,
+      "end": 3.106
+    },
+    {
+      "text": "said.",
+      "start": 3.106,
+      "end": 4.272
+    }
+  ]
+}

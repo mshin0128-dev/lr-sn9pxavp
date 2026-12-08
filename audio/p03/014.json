@@ -1,0 +1,203 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 14,
+  "audio": "audio/p03/014.mp3",
+  "duration": 12.24,
+  "words": [
+    {
+      "text": "Examples",
+      "start": 0.015,
+      "end": 0.61
+    },
+    {
+      "text": "include",
+      "start": 0.61,
+      "end": 1.009
+    },
+    {
+      "text": "metal",
+      "start": 1.009,
+      "end": 1.325
+    },
+    {
+      "text": "dampers",
+      "start": 1.325,
+      "end": 1.87
+    },
+    {
+      "text": "that",
+      "start": 1.87,
+      "end": 1.986
+    },
+    {
+      "text": "yield",
+      "start": 1.986,
+      "end": 2.352
+    },
+    {
+      "text": "and",
+      "start": 2.352,
+      "end": 2.487
+    },
+    {
+      "text": "dissipate",
+      "start": 2.487,
+      "end": 2.963
+    },
+    {
+      "text": "energy,",
+      "start": 2.963,
+      "end": 3.651
+    },
+    {
+      "text": "viscous",
+      "start": 3.651,
+      "end": 4.081
+    },
+    {
+      "text": "dampers",
+      "start": 4.081,
+      "end": 4.621
+    },
+    {
+      "text": "that",
+      "start": 4.621,
+      "end": 4.73
+    },
+    {
+      "text": "use",
+      "start": 4.73,
+      "end": 4.955
+    },
+    {
+      "text": "fluid,",
+      "start": 4.955,
+      "end": 5.475
+    },
+    {
+      "text": "and",
+      "start": 5.475,
+      "end": 5.585
+    },
+    {
+      "text": "a",
+      "start": 5.585,
+      "end": 5.63
+    },
+    {
+      "text": "tuned",
+      "start": 5.63,
+      "end": 5.961
+    },
+    {
+      "text": "mass",
+      "start": 5.961,
+      "end": 6.281
+    },
+    {
+      "text": "damper,",
+      "start": 6.281,
+      "end": 6.978
+    },
+    {
+      "text": "which",
+      "start": 6.978,
+      "end": 7.144
+    },
+    {
+      "text": "is",
+      "start": 7.144,
+      "end": 7.239
+    },
+    {
+      "text": "a",
+      "start": 7.239,
+      "end": 7.294
+    },
+    {
+      "text": "heavy",
+      "start": 7.294,
+      "end": 7.579
+    },
+    {
+      "text": "weight",
+      "start": 7.579,
+      "end": 7.865
+    },
+    {
+      "text": "attached",
+      "start": 7.865,
+      "end": 8.3
+    },
+    {
+      "text": "to",
+      "start": 8.3,
+      "end": 8.39
+    },
+    {
+      "text": "the",
+      "start": 8.39,
+      "end": 8.465
+    },
+    {
+      "text": "top",
+      "start": 8.465,
+      "end": 8.765
+    },
+    {
+      "text": "of",
+      "start": 8.765,
+      "end": 8.835
+    },
+    {
+      "text": "a",
+      "start": 8.835,
+      "end": 8.885
+    },
+    {
+      "text": "tall",
+      "start": 8.885,
+      "end": 9.19
+    },
+    {
+      "text": "building",
+      "start": 9.19,
+      "end": 9.63
+    },
+    {
+      "text": "and",
+      "start": 9.63,
+      "end": 9.735
+    },
+    {
+      "text": "designed",
+      "start": 9.735,
+      "end": 10.171
+    },
+    {
+      "text": "to",
+      "start": 10.171,
+      "end": 10.246
+    },
+    {
+      "text": "move",
+      "start": 10.246,
+      "end": 10.568
+    },
+    {
+      "text": "against",
+      "start": 10.568,
+      "end": 10.952
+    },
+    {
+      "text": "its",
+      "start": 10.952,
+      "end": 11.062
+    },
+    {
+      "text": "sway.",
+      "start": 11.062,
+      "end": 12.24
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 12,
+  "audio": "audio/p04/012.mp3",
+  "duration": 3.12,
+  "words": [
+    {
+      "text": "Timber",
+      "start": 0.015,
+      "end": 0.491
+    },
+    {
+      "text": "is",
+      "start": 0.491,
+      "end": 0.621
+    },
+    {
+      "text": "far",
+      "start": 0.621,
+      "end": 0.891
+    },
+    {
+      "text": "lighter",
+      "start": 0.891,
+      "end": 1.333
+    },
+    {
+      "text": "in",
+      "start": 1.333,
+      "end": 1.418
+    },
+    {
+      "text": "relation",
+      "start": 1.418,
+      "end": 1.945
+    },
+    {
+      "text": "to",
+      "start": 1.945,
+      "end": 2.034
+    },
+    {
+      "text": "its",
+      "start": 2.034,
+      "end": 2.179
+    },
+    {
+      "text": "strength.",
+      "start": 2.179,
+      "end": 3.12
+    }
+  ]
+}

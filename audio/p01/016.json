@@ -1,0 +1,103 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 16,
+  "audio": "audio/p01/016.mp3",
+  "duration": 6.144,
+  "words": [
+    {
+      "text": "Some",
+      "start": 0.015,
+      "end": 0.285
+    },
+    {
+      "text": "employees",
+      "start": 0.285,
+      "end": 0.86
+    },
+    {
+      "text": "found",
+      "start": 0.86,
+      "end": 1.1
+    },
+    {
+      "text": "it",
+      "start": 1.1,
+      "end": 1.177
+    },
+    {
+      "text": "hard",
+      "start": 1.177,
+      "end": 1.492
+    },
+    {
+      "text": "to",
+      "start": 1.492,
+      "end": 1.587
+    },
+    {
+      "text": "complete",
+      "start": 1.587,
+      "end": 2.007
+    },
+    {
+      "text": "their",
+      "start": 2.007,
+      "end": 2.132
+    },
+    {
+      "text": "tasks",
+      "start": 2.132,
+      "end": 2.683
+    },
+    {
+      "text": "within",
+      "start": 2.683,
+      "end": 2.883
+    },
+    {
+      "text": "the",
+      "start": 2.883,
+      "end": 2.933
+    },
+    {
+      "text": "new",
+      "start": 2.933,
+      "end": 3.098
+    },
+    {
+      "text": "schedule,",
+      "start": 3.098,
+      "end": 3.81
+    },
+    {
+      "text": "and",
+      "start": 3.81,
+      "end": 3.916
+    },
+    {
+      "text": "a",
+      "start": 3.916,
+      "end": 3.966
+    },
+    {
+      "text": "few",
+      "start": 3.966,
+      "end": 4.206
+    },
+    {
+      "text": "deadlines",
+      "start": 4.206,
+      "end": 4.795
+    },
+    {
+      "text": "were",
+      "start": 4.795,
+      "end": 4.91
+    },
+    {
+      "text": "missed.",
+      "start": 4.91,
+      "end": 6.144
+    }
+  ]
+}

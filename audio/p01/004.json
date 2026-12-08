@@ -1,0 +1,53 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 4,
+  "audio": "audio/p01/004.mp3",
+  "duration": 3.792,
+  "words": [
+    {
+      "text": "Customers,",
+      "start": 0.015,
+      "end": 0.732
+    },
+    {
+      "text": "too,",
+      "start": 0.732,
+      "end": 1.379
+    },
+    {
+      "text": "wanted",
+      "start": 1.379,
+      "end": 1.68
+    },
+    {
+      "text": "to",
+      "start": 1.68,
+      "end": 1.75
+    },
+    {
+      "text": "know",
+      "start": 1.75,
+      "end": 1.995
+    },
+    {
+      "text": "whether",
+      "start": 1.995,
+      "end": 2.265
+    },
+    {
+      "text": "service",
+      "start": 2.265,
+      "end": 2.745
+    },
+    {
+      "text": "would",
+      "start": 2.745,
+      "end": 2.875
+    },
+    {
+      "text": "suffer.",
+      "start": 2.875,
+      "end": 3.792
+    }
+  ]
+}

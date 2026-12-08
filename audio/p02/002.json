@@ -1,0 +1,78 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 2,
+  "audio": "audio/p02/002.mp3",
+  "duration": 4.56,
+  "words": [
+    {
+      "text": "Sleep",
+      "start": 0.015,
+      "end": 0.425
+    },
+    {
+      "text": "is",
+      "start": 0.425,
+      "end": 0.58
+    },
+    {
+      "text": "not",
+      "start": 0.58,
+      "end": 0.817
+    },
+    {
+      "text": "simply",
+      "start": 0.817,
+      "end": 1.202
+    },
+    {
+      "text": "a",
+      "start": 1.202,
+      "end": 1.252
+    },
+    {
+      "text": "period",
+      "start": 1.252,
+      "end": 1.662
+    },
+    {
+      "text": "of",
+      "start": 1.662,
+      "end": 1.787
+    },
+    {
+      "text": "rest",
+      "start": 1.787,
+      "end": 2.193
+    },
+    {
+      "text": "in",
+      "start": 2.193,
+      "end": 2.308
+    },
+    {
+      "text": "which",
+      "start": 2.308,
+      "end": 2.528
+    },
+    {
+      "text": "the",
+      "start": 2.528,
+      "end": 2.588
+    },
+    {
+      "text": "brain",
+      "start": 2.588,
+      "end": 2.974
+    },
+    {
+      "text": "switches",
+      "start": 2.974,
+      "end": 3.393
+    },
+    {
+      "text": "off.",
+      "start": 3.393,
+      "end": 4.56
+    }
+  ]
+}

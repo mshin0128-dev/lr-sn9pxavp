@@ -1,0 +1,83 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 16,
+  "audio": "audio/p04/016.mp3",
+  "duration": 6.48,
+  "words": [
+    {
+      "text": "It",
+      "start": 0.015,
+      "end": 0.125
+    },
+    {
+      "text": "also",
+      "start": 0.125,
+      "end": 0.553
+    },
+    {
+      "text": "absorbs",
+      "start": 0.553,
+      "end": 1.073
+    },
+    {
+      "text": "moisture,",
+      "start": 1.073,
+      "end": 1.835
+    },
+    {
+      "text": "which",
+      "start": 1.835,
+      "end": 2.008
+    },
+    {
+      "text": "can",
+      "start": 2.008,
+      "end": 2.153
+    },
+    {
+      "text": "cause",
+      "start": 2.153,
+      "end": 2.433
+    },
+    {
+      "text": "shrinkage,",
+      "start": 2.433,
+      "end": 3.223
+    },
+    {
+      "text": "swelling,",
+      "start": 3.223,
+      "end": 3.923
+    },
+    {
+      "text": "and",
+      "start": 3.923,
+      "end": 4.033
+    },
+    {
+      "text": "decay,",
+      "start": 4.033,
+      "end": 4.695
+    },
+    {
+      "text": "and",
+      "start": 4.695,
+      "end": 4.82
+    },
+    {
+      "text": "it",
+      "start": 4.82,
+      "end": 4.905
+    },
+    {
+      "text": "is",
+      "start": 4.905,
+      "end": 5.055
+    },
+    {
+      "text": "combustible.",
+      "start": 5.055,
+      "end": 6.48
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 15,
+  "audio": "audio/p01/015.mp3",
+  "duration": 2.112,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "first",
+      "start": 0.145,
+      "end": 0.511
+    },
+    {
+      "text": "weeks",
+      "start": 0.511,
+      "end": 0.887
+    },
+    {
+      "text": "were",
+      "start": 0.887,
+      "end": 0.987
+    },
+    {
+      "text": "not",
+      "start": 0.987,
+      "end": 1.252
+    },
+    {
+      "text": "easy.",
+      "start": 1.252,
+      "end": 2.112
+    }
+  ]
+}

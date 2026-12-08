@@ -1,0 +1,128 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 8,
+  "audio": "audio/p01/008.mp3",
+  "duration": 7.824,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "chief",
+      "start": 0.145,
+      "end": 0.474
+    },
+    {
+      "text": "executive,",
+      "start": 0.474,
+      "end": 1.2
+    },
+    {
+      "text": "Maria",
+      "start": 1.2,
+      "end": 1.54
+    },
+    {
+      "text": "Delgado,",
+      "start": 1.54,
+      "end": 2.34
+    },
+    {
+      "text": "argued",
+      "start": 2.34,
+      "end": 2.76
+    },
+    {
+      "text": "that",
+      "start": 2.76,
+      "end": 2.865
+    },
+    {
+      "text": "the",
+      "start": 2.865,
+      "end": 2.925
+    },
+    {
+      "text": "firm",
+      "start": 2.925,
+      "end": 3.235
+    },
+    {
+      "text": "could",
+      "start": 3.235,
+      "end": 3.375
+    },
+    {
+      "text": "not",
+      "start": 3.375,
+      "end": 3.575
+    },
+    {
+      "text": "keep",
+      "start": 3.575,
+      "end": 3.795
+    },
+    {
+      "text": "paying",
+      "start": 3.795,
+      "end": 4.164
+    },
+    {
+      "text": "to",
+      "start": 4.164,
+      "end": 4.254
+    },
+    {
+      "text": "train",
+      "start": 4.254,
+      "end": 4.572
+    },
+    {
+      "text": "new",
+      "start": 4.572,
+      "end": 4.751
+    },
+    {
+      "text": "workers",
+      "start": 4.751,
+      "end": 5.238
+    },
+    {
+      "text": "only",
+      "start": 5.238,
+      "end": 5.513
+    },
+    {
+      "text": "to",
+      "start": 5.513,
+      "end": 5.578
+    },
+    {
+      "text": "lose",
+      "start": 5.578,
+      "end": 5.91
+    },
+    {
+      "text": "them",
+      "start": 5.91,
+      "end": 6.075
+    },
+    {
+      "text": "within",
+      "start": 6.075,
+      "end": 6.345
+    },
+    {
+      "text": "two",
+      "start": 6.345,
+      "end": 6.535
+    },
+    {
+      "text": "years.",
+      "start": 6.535,
+      "end": 7.824
+    }
+  ]
+}

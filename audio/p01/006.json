@@ -1,0 +1,83 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 6,
+  "audio": "audio/p01/006.mp3",
+  "duration": 5.856,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.015,
+      "end": 0.155
+    },
+    {
+      "text": "several",
+      "start": 0.155,
+      "end": 0.536
+    },
+    {
+      "text": "years,",
+      "start": 0.536,
+      "end": 1.164
+    },
+    {
+      "text": "the",
+      "start": 1.164,
+      "end": 1.244
+    },
+    {
+      "text": "company",
+      "start": 1.244,
+      "end": 1.655
+    },
+    {
+      "text": "had",
+      "start": 1.655,
+      "end": 1.825
+    },
+    {
+      "text": "struggled",
+      "start": 1.825,
+      "end": 2.269
+    },
+    {
+      "text": "with",
+      "start": 2.269,
+      "end": 2.396
+    },
+    {
+      "text": "high",
+      "start": 2.396,
+      "end": 2.611
+    },
+    {
+      "text": "staff",
+      "start": 2.611,
+      "end": 2.971
+    },
+    {
+      "text": "turnover",
+      "start": 2.971,
+      "end": 3.496
+    },
+    {
+      "text": "and",
+      "start": 3.496,
+      "end": 3.591
+    },
+    {
+      "text": "rising",
+      "start": 3.591,
+      "end": 4.016
+    },
+    {
+      "text": "recruitment",
+      "start": 4.016,
+      "end": 4.516
+    },
+    {
+      "text": "costs.",
+      "start": 4.516,
+      "end": 5.856
+    }
+  ]
+}

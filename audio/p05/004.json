@@ -1,0 +1,63 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 4,
+  "audio": "audio/p05/004.mp3",
+  "duration": 4.416,
+  "words": [
+    {
+      "text": "Instead,",
+      "start": 0.015,
+      "end": 0.76
+    },
+    {
+      "text": "they",
+      "start": 0.76,
+      "end": 0.898
+    },
+    {
+      "text": "read",
+      "start": 0.898,
+      "end": 1.168
+    },
+    {
+      "text": "in",
+      "start": 1.168,
+      "end": 1.283
+    },
+    {
+      "text": "several",
+      "start": 1.283,
+      "end": 1.639
+    },
+    {
+      "text": "passes,",
+      "start": 1.639,
+      "end": 2.38
+    },
+    {
+      "text": "each",
+      "start": 2.38,
+      "end": 2.6
+    },
+    {
+      "text": "with",
+      "start": 2.6,
+      "end": 2.725
+    },
+    {
+      "text": "a",
+      "start": 2.725,
+      "end": 2.77
+    },
+    {
+      "text": "different",
+      "start": 2.77,
+      "end": 3.11
+    },
+    {
+      "text": "purpose.",
+      "start": 3.11,
+      "end": 4.416
+    }
+  ]
+}

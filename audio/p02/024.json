@@ -1,0 +1,43 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 24,
+  "audio": "audio/p02/024.mp3",
+  "duration": 3.336,
+  "words": [
+    {
+      "text": "Experts",
+      "start": 0.015,
+      "end": 0.576
+    },
+    {
+      "text": "generally",
+      "start": 0.576,
+      "end": 1.06
+    },
+    {
+      "text": "recommend",
+      "start": 1.06,
+      "end": 1.617
+    },
+    {
+      "text": "a",
+      "start": 1.617,
+      "end": 1.682
+    },
+    {
+      "text": "few",
+      "start": 1.682,
+      "end": 1.932
+    },
+    {
+      "text": "simple",
+      "start": 1.932,
+      "end": 2.342
+    },
+    {
+      "text": "habits.",
+      "start": 2.342,
+      "end": 3.336
+    }
+  ]
+}

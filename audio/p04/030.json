@@ -1,0 +1,138 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 30,
+  "audio": "audio/p04/030.mp3",
+  "duration": 8.496,
+  "words": [
+    {
+      "text": "What",
+      "start": 0.015,
+      "end": 0.21
+    },
+    {
+      "text": "matters",
+      "start": 0.21,
+      "end": 0.6
+    },
+    {
+      "text": "for",
+      "start": 0.6,
+      "end": 0.755
+    },
+    {
+      "text": "an",
+      "start": 0.755,
+      "end": 0.81
+    },
+    {
+      "text": "engineer",
+      "start": 0.81,
+      "end": 1.376
+    },
+    {
+      "text": "is",
+      "start": 1.376,
+      "end": 1.476
+    },
+    {
+      "text": "to",
+      "start": 1.476,
+      "end": 1.556
+    },
+    {
+      "text": "understand",
+      "start": 1.556,
+      "end": 2.153
+    },
+    {
+      "text": "each",
+      "start": 2.153,
+      "end": 2.382
+    },
+    {
+      "text": "material's",
+      "start": 2.382,
+      "end": 2.927
+    },
+    {
+      "text": "behavior",
+      "start": 2.927,
+      "end": 3.447
+    },
+    {
+      "text": "in",
+      "start": 3.447,
+      "end": 3.564
+    },
+    {
+      "text": "detail,",
+      "start": 3.564,
+      "end": 4.256
+    },
+    {
+      "text": "including",
+      "start": 4.256,
+      "end": 4.685
+    },
+    {
+      "text": "how",
+      "start": 4.685,
+      "end": 4.885
+    },
+    {
+      "text": "it",
+      "start": 4.885,
+      "end": 4.98
+    },
+    {
+      "text": "ages,",
+      "start": 4.98,
+      "end": 5.643
+    },
+    {
+      "text": "how",
+      "start": 5.643,
+      "end": 5.803
+    },
+    {
+      "text": "it",
+      "start": 5.803,
+      "end": 5.864
+    },
+    {
+      "text": "fails,",
+      "start": 5.864,
+      "end": 6.54
+    },
+    {
+      "text": "and",
+      "start": 6.54,
+      "end": 6.651
+    },
+    {
+      "text": "how",
+      "start": 6.651,
+      "end": 6.841
+    },
+    {
+      "text": "it",
+      "start": 6.841,
+      "end": 6.911
+    },
+    {
+      "text": "can",
+      "start": 6.911,
+      "end": 7.065
+    },
+    {
+      "text": "be",
+      "start": 7.065,
+      "end": 7.185
+    },
+    {
+      "text": "repaired.",
+      "start": 7.185,
+      "end": 8.496
+    }
+  ]
+}

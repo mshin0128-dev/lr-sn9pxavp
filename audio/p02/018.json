@@ -1,0 +1,48 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 18,
+  "audio": "audio/p02/018.mp3",
+  "duration": 3.0,
+  "words": [
+    {
+      "text": "Part",
+      "start": 0.015,
+      "end": 0.26
+    },
+    {
+      "text": "of",
+      "start": 0.26,
+      "end": 0.355
+    },
+    {
+      "text": "the",
+      "start": 0.355,
+      "end": 0.496
+    },
+    {
+      "text": "answer",
+      "start": 0.496,
+      "end": 0.871
+    },
+    {
+      "text": "lies",
+      "start": 0.871,
+      "end": 1.284
+    },
+    {
+      "text": "in",
+      "start": 1.284,
+      "end": 1.389
+    },
+    {
+      "text": "modern",
+      "start": 1.389,
+      "end": 1.745
+    },
+    {
+      "text": "lifestyles.",
+      "start": 1.745,
+      "end": 3.0
+    }
+  ]
+}

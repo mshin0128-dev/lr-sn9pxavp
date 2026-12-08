@@ -1,0 +1,153 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 16,
+  "audio": "audio/p02/016.mp3",
+  "duration": 9.84,
+  "words": [
+    {
+      "text": "Over",
+      "start": 0.015,
+      "end": 0.24
+    },
+    {
+      "text": "the",
+      "start": 0.24,
+      "end": 0.31
+    },
+    {
+      "text": "long",
+      "start": 0.31,
+      "end": 0.665
+    },
+    {
+      "text": "term,",
+      "start": 0.665,
+      "end": 1.327
+    },
+    {
+      "text": "chronic",
+      "start": 1.327,
+      "end": 1.722
+    },
+    {
+      "text": "sleep",
+      "start": 1.722,
+      "end": 2.058
+    },
+    {
+      "text": "deprivation",
+      "start": 2.058,
+      "end": 2.676
+    },
+    {
+      "text": "has",
+      "start": 2.676,
+      "end": 2.851
+    },
+    {
+      "text": "also",
+      "start": 2.851,
+      "end": 3.146
+    },
+    {
+      "text": "been",
+      "start": 3.146,
+      "end": 3.316
+    },
+    {
+      "text": "linked",
+      "start": 3.316,
+      "end": 3.606
+    },
+    {
+      "text": "to",
+      "start": 3.606,
+      "end": 3.751
+    },
+    {
+      "text": "a",
+      "start": 3.751,
+      "end": 3.786
+    },
+    {
+      "text": "higher",
+      "start": 3.786,
+      "end": 4.117
+    },
+    {
+      "text": "risk",
+      "start": 4.117,
+      "end": 4.406
+    },
+    {
+      "text": "of",
+      "start": 4.406,
+      "end": 4.481
+    },
+    {
+      "text": "health",
+      "start": 4.481,
+      "end": 4.737
+    },
+    {
+      "text": "problems,",
+      "start": 4.737,
+      "end": 5.486
+    },
+    {
+      "text": "although",
+      "start": 5.486,
+      "end": 5.706
+    },
+    {
+      "text": "the",
+      "start": 5.706,
+      "end": 5.771
+    },
+    {
+      "text": "relationship",
+      "start": 5.771,
+      "end": 6.442
+    },
+    {
+      "text": "is",
+      "start": 6.442,
+      "end": 6.557
+    },
+    {
+      "text": "complex",
+      "start": 6.557,
+      "end": 7.184
+    },
+    {
+      "text": "and",
+      "start": 7.184,
+      "end": 7.259
+    },
+    {
+      "text": "influenced",
+      "start": 7.259,
+      "end": 7.79
+    },
+    {
+      "text": "by",
+      "start": 7.79,
+      "end": 7.94
+    },
+    {
+      "text": "many",
+      "start": 7.94,
+      "end": 8.255
+    },
+    {
+      "text": "other",
+      "start": 8.255,
+      "end": 8.46
+    },
+    {
+      "text": "factors.",
+      "start": 8.46,
+      "end": 9.84
+    }
+  ]
+}

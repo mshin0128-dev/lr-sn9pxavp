@@ -1,0 +1,83 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 24,
+  "audio": "audio/p04/024.mp3",
+  "duration": 6.12,
+  "words": [
+    {
+      "text": "Hybrid",
+      "start": 0.015,
+      "end": 0.415
+    },
+    {
+      "text": "construction,",
+      "start": 0.415,
+      "end": 1.336
+    },
+    {
+      "text": "which",
+      "start": 1.336,
+      "end": 1.526
+    },
+    {
+      "text": "uses",
+      "start": 1.526,
+      "end": 1.871
+    },
+    {
+      "text": "more",
+      "start": 1.871,
+      "end": 2.091
+    },
+    {
+      "text": "than",
+      "start": 2.091,
+      "end": 2.256
+    },
+    {
+      "text": "one",
+      "start": 2.256,
+      "end": 2.451
+    },
+    {
+      "text": "material",
+      "start": 2.451,
+      "end": 3.007
+    },
+    {
+      "text": "in",
+      "start": 3.007,
+      "end": 3.087
+    },
+    {
+      "text": "a",
+      "start": 3.087,
+      "end": 3.13
+    },
+    {
+      "text": "single",
+      "start": 3.13,
+      "end": 3.49
+    },
+    {
+      "text": "building,",
+      "start": 3.49,
+      "end": 4.044
+    },
+    {
+      "text": "is",
+      "start": 4.044,
+      "end": 4.164
+    },
+    {
+      "text": "increasingly",
+      "start": 4.164,
+      "end": 4.785
+    },
+    {
+      "text": "popular.",
+      "start": 4.785,
+      "end": 6.12
+    }
+  ]
+}

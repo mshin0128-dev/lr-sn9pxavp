@@ -1,0 +1,83 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 23,
+  "audio": "audio/p04/023.mp3",
+  "duration": 5.328,
+  "words": [
+    {
+      "text": "Codes",
+      "start": 0.015,
+      "end": 0.431
+    },
+    {
+      "text": "vary",
+      "start": 0.431,
+      "end": 0.81
+    },
+    {
+      "text": "from",
+      "start": 0.81,
+      "end": 1.005
+    },
+    {
+      "text": "country",
+      "start": 1.005,
+      "end": 1.4
+    },
+    {
+      "text": "to",
+      "start": 1.4,
+      "end": 1.5
+    },
+    {
+      "text": "country,",
+      "start": 1.5,
+      "end": 2.126
+    },
+    {
+      "text": "and",
+      "start": 2.126,
+      "end": 2.211
+    },
+    {
+      "text": "designers",
+      "start": 2.211,
+      "end": 2.763
+    },
+    {
+      "text": "must",
+      "start": 2.763,
+      "end": 3.028
+    },
+    {
+      "text": "follow",
+      "start": 3.028,
+      "end": 3.338
+    },
+    {
+      "text": "the",
+      "start": 3.338,
+      "end": 3.413
+    },
+    {
+      "text": "rules",
+      "start": 3.413,
+      "end": 3.895
+    },
+    {
+      "text": "where",
+      "start": 3.895,
+      "end": 4.065
+    },
+    {
+      "text": "they",
+      "start": 4.065,
+      "end": 4.185
+    },
+    {
+      "text": "build.",
+      "start": 4.185,
+      "end": 5.328
+    }
+  ]
+}

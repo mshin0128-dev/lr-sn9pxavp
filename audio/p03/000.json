@@ -1,0 +1,88 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 0,
+  "audio": "audio/p03/000.mp3",
+  "duration": 5.784,
+  "words": [
+    {
+      "text": "Japan",
+      "start": 0.015,
+      "end": 0.566
+    },
+    {
+      "text": "lies",
+      "start": 0.566,
+      "end": 0.971
+    },
+    {
+      "text": "on",
+      "start": 0.971,
+      "end": 1.076
+    },
+    {
+      "text": "the",
+      "start": 1.076,
+      "end": 1.131
+    },
+    {
+      "text": "boundary",
+      "start": 1.131,
+      "end": 1.632
+    },
+    {
+      "text": "of",
+      "start": 1.632,
+      "end": 1.702
+    },
+    {
+      "text": "several",
+      "start": 1.702,
+      "end": 2.088
+    },
+    {
+      "text": "tectonic",
+      "start": 2.088,
+      "end": 2.617
+    },
+    {
+      "text": "plates,",
+      "start": 2.617,
+      "end": 3.225
+    },
+    {
+      "text": "and",
+      "start": 3.225,
+      "end": 3.35
+    },
+    {
+      "text": "earthquakes",
+      "start": 3.35,
+      "end": 3.984
+    },
+    {
+      "text": "are",
+      "start": 3.984,
+      "end": 4.099
+    },
+    {
+      "text": "a",
+      "start": 4.099,
+      "end": 4.124
+    },
+    {
+      "text": "fact",
+      "start": 4.124,
+      "end": 4.475
+    },
+    {
+      "text": "of",
+      "start": 4.475,
+      "end": 4.575
+    },
+    {
+      "text": "life.",
+      "start": 4.575,
+      "end": 5.784
+    }
+  ]
+}

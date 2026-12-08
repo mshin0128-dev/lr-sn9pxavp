@@ -1,0 +1,58 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 33,
+  "audio": "audio/p05/033.mp3",
+  "duration": 3.312,
+  "words": [
+    {
+      "text": "Writing",
+      "start": 0.015,
+      "end": 0.375
+    },
+    {
+      "text": "forces",
+      "start": 0.375,
+      "end": 0.859
+    },
+    {
+      "text": "you",
+      "start": 0.859,
+      "end": 0.964
+    },
+    {
+      "text": "to",
+      "start": 0.964,
+      "end": 1.054
+    },
+    {
+      "text": "check",
+      "start": 1.054,
+      "end": 1.423
+    },
+    {
+      "text": "whether",
+      "start": 1.423,
+      "end": 1.65
+    },
+    {
+      "text": "you",
+      "start": 1.65,
+      "end": 1.79
+    },
+    {
+      "text": "have",
+      "start": 1.79,
+      "end": 1.966
+    },
+    {
+      "text": "really",
+      "start": 1.966,
+      "end": 2.281
+    },
+    {
+      "text": "understood.",
+      "start": 2.281,
+      "end": 3.312
+    }
+  ]
+}

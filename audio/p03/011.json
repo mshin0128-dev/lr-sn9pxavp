@@ -1,0 +1,208 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 11,
+  "audio": "audio/p03/011.mp3",
+  "duration": 12.936,
+  "words": [
+    {
+      "text": "Another",
+      "start": 0.015,
+      "end": 0.396
+    },
+    {
+      "text": "principle,",
+      "start": 0.396,
+      "end": 1.135
+    },
+    {
+      "text": "often",
+      "start": 1.135,
+      "end": 1.45
+    },
+    {
+      "text": "described",
+      "start": 1.45,
+      "end": 2.003
+    },
+    {
+      "text": "as",
+      "start": 2.003,
+      "end": 2.133
+    },
+    {
+      "text": "the",
+      "start": 2.133,
+      "end": 2.198
+    },
+    {
+      "text": "strong",
+      "start": 2.198,
+      "end": 2.614
+    },
+    {
+      "text": "column-weak",
+      "start": 2.614,
+      "end": 3.235
+    },
+    {
+      "text": "beam",
+      "start": 3.235,
+      "end": 3.495
+    },
+    {
+      "text": "concept,",
+      "start": 3.495,
+      "end": 4.251
+    },
+    {
+      "text": "intends",
+      "start": 4.251,
+      "end": 4.675
+    },
+    {
+      "text": "that",
+      "start": 4.675,
+      "end": 4.78
+    },
+    {
+      "text": "plastic",
+      "start": 4.78,
+      "end": 5.251
+    },
+    {
+      "text": "hinges",
+      "start": 5.251,
+      "end": 5.636
+    },
+    {
+      "text": "form",
+      "start": 5.636,
+      "end": 5.933
+    },
+    {
+      "text": "in",
+      "start": 5.933,
+      "end": 6.038
+    },
+    {
+      "text": "the",
+      "start": 6.038,
+      "end": 6.088
+    },
+    {
+      "text": "beams",
+      "start": 6.088,
+      "end": 6.558
+    },
+    {
+      "text": "before",
+      "start": 6.558,
+      "end": 6.841
+    },
+    {
+      "text": "the",
+      "start": 6.841,
+      "end": 6.921
+    },
+    {
+      "text": "columns,",
+      "start": 6.921,
+      "end": 7.738
+    },
+    {
+      "text": "because",
+      "start": 7.738,
+      "end": 8.008
+    },
+    {
+      "text": "the",
+      "start": 8.008,
+      "end": 8.078
+    },
+    {
+      "text": "failure",
+      "start": 8.078,
+      "end": 8.533
+    },
+    {
+      "text": "of",
+      "start": 8.533,
+      "end": 8.589
+    },
+    {
+      "text": "a",
+      "start": 8.589,
+      "end": 8.634
+    },
+    {
+      "text": "column",
+      "start": 8.634,
+      "end": 9.073
+    },
+    {
+      "text": "is",
+      "start": 9.073,
+      "end": 9.198
+    },
+    {
+      "text": "far",
+      "start": 9.198,
+      "end": 9.439
+    },
+    {
+      "text": "more",
+      "start": 9.439,
+      "end": 9.649
+    },
+    {
+      "text": "dangerous",
+      "start": 9.649,
+      "end": 10.176
+    },
+    {
+      "text": "to",
+      "start": 10.176,
+      "end": 10.261
+    },
+    {
+      "text": "the",
+      "start": 10.261,
+      "end": 10.346
+    },
+    {
+      "text": "whole",
+      "start": 10.346,
+      "end": 10.541
+    },
+    {
+      "text": "structure",
+      "start": 10.541,
+      "end": 11.061
+    },
+    {
+      "text": "than",
+      "start": 11.061,
+      "end": 11.201
+    },
+    {
+      "text": "damage",
+      "start": 11.201,
+      "end": 11.601
+    },
+    {
+      "text": "to",
+      "start": 11.601,
+      "end": 11.75
+    },
+    {
+      "text": "a",
+      "start": 11.75,
+      "end": 11.78
+    },
+    {
+      "text": "beam.",
+      "start": 11.78,
+      "end": 12.936
+    }
+  ]
+}

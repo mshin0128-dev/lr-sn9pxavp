@@ -1,0 +1,108 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 14,
+  "audio": "audio/p04/014.mp3",
+  "duration": 7.896,
+  "words": [
+    {
+      "text": "Wood",
+      "start": 0.015,
+      "end": 0.275
+    },
+    {
+      "text": "also",
+      "start": 0.275,
+      "end": 0.645
+    },
+    {
+      "text": "stores",
+      "start": 0.645,
+      "end": 1.085
+    },
+    {
+      "text": "carbon",
+      "start": 1.085,
+      "end": 1.445
+    },
+    {
+      "text": "absorbed",
+      "start": 1.445,
+      "end": 1.911
+    },
+    {
+      "text": "by",
+      "start": 1.911,
+      "end": 2.074
+    },
+    {
+      "text": "trees",
+      "start": 2.074,
+      "end": 2.5
+    },
+    {
+      "text": "during",
+      "start": 2.5,
+      "end": 2.746
+    },
+    {
+      "text": "growth,",
+      "start": 2.746,
+      "end": 3.287
+    },
+    {
+      "text": "and,",
+      "start": 3.287,
+      "end": 3.635
+    },
+    {
+      "text": "if",
+      "start": 3.635,
+      "end": 3.74
+    },
+    {
+      "text": "forests",
+      "start": 3.74,
+      "end": 4.226
+    },
+    {
+      "text": "are",
+      "start": 4.226,
+      "end": 4.289
+    },
+    {
+      "text": "managed",
+      "start": 4.289,
+      "end": 4.714
+    },
+    {
+      "text": "responsibly,",
+      "start": 4.714,
+      "end": 5.668
+    },
+    {
+      "text": "it",
+      "start": 5.668,
+      "end": 5.748
+    },
+    {
+      "text": "is",
+      "start": 5.748,
+      "end": 5.868
+    },
+    {
+      "text": "a",
+      "start": 5.868,
+      "end": 5.898
+    },
+    {
+      "text": "renewable",
+      "start": 5.898,
+      "end": 6.449
+    },
+    {
+      "text": "resource.",
+      "start": 6.449,
+      "end": 7.896
+    }
+  ]
+}

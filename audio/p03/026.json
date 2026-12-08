@@ -1,0 +1,48 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 26,
+  "audio": "audio/p03/026.mp3",
+  "duration": 4.032,
+  "words": [
+    {
+      "text": "Finally,",
+      "start": 0.015,
+      "end": 0.724
+    },
+    {
+      "text": "engineers",
+      "start": 0.724,
+      "end": 1.329
+    },
+    {
+      "text": "must",
+      "start": 1.329,
+      "end": 1.605
+    },
+    {
+      "text": "recognize",
+      "start": 1.605,
+      "end": 2.214
+    },
+    {
+      "text": "that",
+      "start": 2.214,
+      "end": 2.334
+    },
+    {
+      "text": "earthquakes",
+      "start": 2.334,
+      "end": 2.94
+    },
+    {
+      "text": "are",
+      "start": 2.94,
+      "end": 3.035
+    },
+    {
+      "text": "uncertain.",
+      "start": 3.035,
+      "end": 4.032
+    }
+  ]
+}

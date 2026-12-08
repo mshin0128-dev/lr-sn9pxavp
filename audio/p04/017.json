@@ -1,0 +1,158 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 17,
+  "audio": "audio/p04/017.mp3",
+  "duration": 10.896,
+  "words": [
+    {
+      "text": "Traditional",
+      "start": 0.015,
+      "end": 0.589
+    },
+    {
+      "text": "wooden",
+      "start": 0.589,
+      "end": 0.924
+    },
+    {
+      "text": "buildings",
+      "start": 0.924,
+      "end": 1.36
+    },
+    {
+      "text": "in",
+      "start": 1.36,
+      "end": 1.47
+    },
+    {
+      "text": "Japan,",
+      "start": 1.47,
+      "end": 2.225
+    },
+    {
+      "text": "such",
+      "start": 2.225,
+      "end": 2.475
+    },
+    {
+      "text": "as",
+      "start": 2.475,
+      "end": 2.605
+    },
+    {
+      "text": "old",
+      "start": 2.605,
+      "end": 2.81
+    },
+    {
+      "text": "temples,",
+      "start": 2.81,
+      "end": 3.511
+    },
+    {
+      "text": "have",
+      "start": 3.511,
+      "end": 3.611
+    },
+    {
+      "text": "survived",
+      "start": 3.611,
+      "end": 4.086
+    },
+    {
+      "text": "for",
+      "start": 4.086,
+      "end": 4.221
+    },
+    {
+      "text": "centuries",
+      "start": 4.221,
+      "end": 4.802
+    },
+    {
+      "text": "partly",
+      "start": 4.802,
+      "end": 5.197
+    },
+    {
+      "text": "because",
+      "start": 5.197,
+      "end": 5.538
+    },
+    {
+      "text": "of",
+      "start": 5.538,
+      "end": 5.613
+    },
+    {
+      "text": "careful",
+      "start": 5.613,
+      "end": 6.003
+    },
+    {
+      "text": "detailing,",
+      "start": 6.003,
+      "end": 6.774
+    },
+    {
+      "text": "which",
+      "start": 6.774,
+      "end": 6.944
+    },
+    {
+      "text": "keeps",
+      "start": 6.944,
+      "end": 7.249
+    },
+    {
+      "text": "the",
+      "start": 7.249,
+      "end": 7.319
+    },
+    {
+      "text": "timber",
+      "start": 7.319,
+      "end": 7.653
+    },
+    {
+      "text": "dry",
+      "start": 7.653,
+      "end": 8.048
+    },
+    {
+      "text": "and",
+      "start": 8.048,
+      "end": 8.113
+    },
+    {
+      "text": "allows",
+      "start": 8.113,
+      "end": 8.483
+    },
+    {
+      "text": "damaged",
+      "start": 8.483,
+      "end": 8.903
+    },
+    {
+      "text": "parts",
+      "start": 8.903,
+      "end": 9.307
+    },
+    {
+      "text": "to",
+      "start": 9.307,
+      "end": 9.393
+    },
+    {
+      "text": "be",
+      "start": 9.393,
+      "end": 9.508
+    },
+    {
+      "text": "replaced.",
+      "start": 9.508,
+      "end": 10.896
+    }
+  ]
+}

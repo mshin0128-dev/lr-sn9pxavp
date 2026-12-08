@@ -1,0 +1,83 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 24,
+  "audio": "audio/p05/024.mp3",
+  "duration": 5.328,
+  "words": [
+    {
+      "text": "Language",
+      "start": 0.015,
+      "end": 0.521
+    },
+    {
+      "text": "can",
+      "start": 0.521,
+      "end": 0.676
+    },
+    {
+      "text": "be",
+      "start": 0.676,
+      "end": 0.811
+    },
+    {
+      "text": "a",
+      "start": 0.811,
+      "end": 0.851
+    },
+    {
+      "text": "barrier,",
+      "start": 0.851,
+      "end": 1.598
+    },
+    {
+      "text": "especially",
+      "start": 1.598,
+      "end": 2.173
+    },
+    {
+      "text": "for",
+      "start": 2.173,
+      "end": 2.328
+    },
+    {
+      "text": "readers",
+      "start": 2.328,
+      "end": 2.775
+    },
+    {
+      "text": "who",
+      "start": 2.775,
+      "end": 2.88
+    },
+    {
+      "text": "are",
+      "start": 2.88,
+      "end": 2.94
+    },
+    {
+      "text": "not",
+      "start": 2.94,
+      "end": 3.185
+    },
+    {
+      "text": "native",
+      "start": 3.185,
+      "end": 3.5
+    },
+    {
+      "text": "speakers",
+      "start": 3.5,
+      "end": 3.97
+    },
+    {
+      "text": "of",
+      "start": 3.97,
+      "end": 4.045
+    },
+    {
+      "text": "English.",
+      "start": 4.045,
+      "end": 5.328
+    }
+  ]
+}

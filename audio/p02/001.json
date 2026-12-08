@@ -1,0 +1,83 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 1,
+  "audio": "audio/p02/001.mp3",
+  "duration": 5.16,
+  "words": [
+    {
+      "text": "Yet",
+      "start": 0.015,
+      "end": 0.22
+    },
+    {
+      "text": "research",
+      "start": 0.22,
+      "end": 0.741
+    },
+    {
+      "text": "in",
+      "start": 0.741,
+      "end": 0.851
+    },
+    {
+      "text": "sleep",
+      "start": 0.851,
+      "end": 1.181
+    },
+    {
+      "text": "science",
+      "start": 1.181,
+      "end": 1.642
+    },
+    {
+      "text": "suggests",
+      "start": 1.642,
+      "end": 2.277
+    },
+    {
+      "text": "that",
+      "start": 2.277,
+      "end": 2.422
+    },
+    {
+      "text": "this",
+      "start": 2.422,
+      "end": 2.627
+    },
+    {
+      "text": "habit",
+      "start": 2.627,
+      "end": 2.963
+    },
+    {
+      "text": "may",
+      "start": 2.963,
+      "end": 3.148
+    },
+    {
+      "text": "do",
+      "start": 3.148,
+      "end": 3.273
+    },
+    {
+      "text": "more",
+      "start": 3.273,
+      "end": 3.549
+    },
+    {
+      "text": "harm",
+      "start": 3.549,
+      "end": 3.91
+    },
+    {
+      "text": "than",
+      "start": 3.91,
+      "end": 4.065
+    },
+    {
+      "text": "good.",
+      "start": 4.065,
+      "end": 5.16
+    }
+  ]
+}

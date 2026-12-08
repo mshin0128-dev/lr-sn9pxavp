@@ -1,0 +1,133 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 18,
+  "audio": "audio/p01/018.mp3",
+  "duration": 8.376,
+  "words": [
+    {
+      "text": "To",
+      "start": 0.015,
+      "end": 0.19
+    },
+    {
+      "text": "address",
+      "start": 0.19,
+      "end": 0.586
+    },
+    {
+      "text": "this",
+      "start": 0.586,
+      "end": 0.776
+    },
+    {
+      "text": "problem,",
+      "start": 0.776,
+      "end": 1.502
+    },
+    {
+      "text": "the",
+      "start": 1.502,
+      "end": 1.593
+    },
+    {
+      "text": "committee",
+      "start": 1.593,
+      "end": 2.003
+    },
+    {
+      "text": "introduced",
+      "start": 2.003,
+      "end": 2.504
+    },
+    {
+      "text": "a",
+      "start": 2.504,
+      "end": 2.554
+    },
+    {
+      "text": "shared",
+      "start": 2.554,
+      "end": 2.929
+    },
+    {
+      "text": "inbox",
+      "start": 2.929,
+      "end": 3.494
+    },
+    {
+      "text": "and",
+      "start": 3.494,
+      "end": 3.594
+    },
+    {
+      "text": "a",
+      "start": 3.594,
+      "end": 3.634
+    },
+    {
+      "text": "clear",
+      "start": 3.634,
+      "end": 3.959
+    },
+    {
+      "text": "handover",
+      "start": 3.959,
+      "end": 4.399
+    },
+    {
+      "text": "procedure,",
+      "start": 4.399,
+      "end": 5.171
+    },
+    {
+      "text": "so",
+      "start": 5.171,
+      "end": 5.301
+    },
+    {
+      "text": "that",
+      "start": 5.301,
+      "end": 5.416
+    },
+    {
+      "text": "any",
+      "start": 5.416,
+      "end": 5.626
+    },
+    {
+      "text": "colleague",
+      "start": 5.626,
+      "end": 6.057
+    },
+    {
+      "text": "could",
+      "start": 6.057,
+      "end": 6.192
+    },
+    {
+      "text": "pick",
+      "start": 6.192,
+      "end": 6.396
+    },
+    {
+      "text": "up",
+      "start": 6.396,
+      "end": 6.576
+    },
+    {
+      "text": "an",
+      "start": 6.576,
+      "end": 6.649
+    },
+    {
+      "text": "urgent",
+      "start": 6.649,
+      "end": 7.009
+    },
+    {
+      "text": "request.",
+      "start": 7.009,
+      "end": 8.376
+    }
+  ]
+}

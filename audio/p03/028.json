@@ -1,0 +1,128 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 28,
+  "audio": "audio/p03/028.mp3",
+  "duration": 10.968,
+  "words": [
+    {
+      "text": "Research",
+      "start": 0.015,
+      "end": 0.49
+    },
+    {
+      "text": "on",
+      "start": 0.49,
+      "end": 0.625
+    },
+    {
+      "text": "structural",
+      "start": 0.625,
+      "end": 1.14
+    },
+    {
+      "text": "behavior",
+      "start": 1.14,
+      "end": 1.686
+    },
+    {
+      "text": "therefore",
+      "start": 1.686,
+      "end": 2.138
+    },
+    {
+      "text": "relies",
+      "start": 2.138,
+      "end": 2.615
+    },
+    {
+      "text": "on",
+      "start": 2.615,
+      "end": 2.705
+    },
+    {
+      "text": "a",
+      "start": 2.705,
+      "end": 2.752
+    },
+    {
+      "text": "combination",
+      "start": 2.752,
+      "end": 3.347
+    },
+    {
+      "text": "of",
+      "start": 3.347,
+      "end": 3.457
+    },
+    {
+      "text": "laboratory",
+      "start": 3.457,
+      "end": 4.028
+    },
+    {
+      "text": "experiments,",
+      "start": 4.028,
+      "end": 4.932
+    },
+    {
+      "text": "such",
+      "start": 4.932,
+      "end": 5.167
+    },
+    {
+      "text": "as",
+      "start": 5.167,
+      "end": 5.267
+    },
+    {
+      "text": "shaking-table",
+      "start": 5.267,
+      "end": 5.945
+    },
+    {
+      "text": "tests,",
+      "start": 5.945,
+      "end": 6.56
+    },
+    {
+      "text": "numerical",
+      "start": 6.56,
+      "end": 7.01
+    },
+    {
+      "text": "simulations,",
+      "start": 7.01,
+      "end": 8.039
+    },
+    {
+      "text": "and",
+      "start": 8.039,
+      "end": 8.169
+    },
+    {
+      "text": "careful",
+      "start": 8.169,
+      "end": 8.569
+    },
+    {
+      "text": "investigation",
+      "start": 8.569,
+      "end": 9.328
+    },
+    {
+      "text": "of",
+      "start": 9.328,
+      "end": 9.406
+    },
+    {
+      "text": "past",
+      "start": 9.406,
+      "end": 9.746
+    },
+    {
+      "text": "damage.",
+      "start": 9.746,
+      "end": 10.968
+    }
+  ]
+}

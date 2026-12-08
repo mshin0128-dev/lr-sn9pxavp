@@ -1,0 +1,123 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 3,
+  "audio": "audio/p02/003.mp3",
+  "duration": 7.56,
+  "words": [
+    {
+      "text": "Instead,",
+      "start": 0.015,
+      "end": 0.765
+    },
+    {
+      "text": "it",
+      "start": 0.765,
+      "end": 0.845
+    },
+    {
+      "text": "is",
+      "start": 0.845,
+      "end": 0.97
+    },
+    {
+      "text": "an",
+      "start": 0.97,
+      "end": 1.05
+    },
+    {
+      "text": "active",
+      "start": 1.05,
+      "end": 1.405
+    },
+    {
+      "text": "process",
+      "start": 1.405,
+      "end": 2.037
+    },
+    {
+      "text": "during",
+      "start": 2.037,
+      "end": 2.287
+    },
+    {
+      "text": "which",
+      "start": 2.287,
+      "end": 2.512
+    },
+    {
+      "text": "the",
+      "start": 2.512,
+      "end": 2.572
+    },
+    {
+      "text": "body",
+      "start": 2.572,
+      "end": 2.908
+    },
+    {
+      "text": "repairs",
+      "start": 2.908,
+      "end": 3.348
+    },
+    {
+      "text": "itself",
+      "start": 3.348,
+      "end": 3.812
+    },
+    {
+      "text": "and",
+      "start": 3.812,
+      "end": 3.907
+    },
+    {
+      "text": "the",
+      "start": 3.907,
+      "end": 3.957
+    },
+    {
+      "text": "brain",
+      "start": 3.957,
+      "end": 4.308
+    },
+    {
+      "text": "organizes",
+      "start": 4.308,
+      "end": 5.016
+    },
+    {
+      "text": "what",
+      "start": 5.016,
+      "end": 5.157
+    },
+    {
+      "text": "it",
+      "start": 5.157,
+      "end": 5.227
+    },
+    {
+      "text": "has",
+      "start": 5.227,
+      "end": 5.437
+    },
+    {
+      "text": "experienced",
+      "start": 5.437,
+      "end": 6.133
+    },
+    {
+      "text": "during",
+      "start": 6.133,
+      "end": 6.37
+    },
+    {
+      "text": "the",
+      "start": 6.37,
+      "end": 6.435
+    },
+    {
+      "text": "day.",
+      "start": 6.435,
+      "end": 7.56
+    }
+  ]
+}

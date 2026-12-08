@@ -1,0 +1,148 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 31,
+  "audio": "audio/p04/031.mp3",
+  "duration": 9.672,
+  "words": [
+    {
+      "text": "As",
+      "start": 0.015,
+      "end": 0.19
+    },
+    {
+      "text": "concern",
+      "start": 0.19,
+      "end": 0.688
+    },
+    {
+      "text": "over",
+      "start": 0.688,
+      "end": 0.924
+    },
+    {
+      "text": "climate",
+      "start": 0.924,
+      "end": 1.324
+    },
+    {
+      "text": "change",
+      "start": 1.324,
+      "end": 1.671
+    },
+    {
+      "text": "grows,",
+      "start": 1.671,
+      "end": 2.429
+    },
+    {
+      "text": "designers",
+      "start": 2.429,
+      "end": 2.979
+    },
+    {
+      "text": "are",
+      "start": 2.979,
+      "end": 3.089
+    },
+    {
+      "text": "also",
+      "start": 3.089,
+      "end": 3.42
+    },
+    {
+      "text": "asked",
+      "start": 3.42,
+      "end": 3.73
+    },
+    {
+      "text": "to",
+      "start": 3.73,
+      "end": 3.81
+    },
+    {
+      "text": "consider",
+      "start": 3.81,
+      "end": 4.209
+    },
+    {
+      "text": "the",
+      "start": 4.209,
+      "end": 4.301
+    },
+    {
+      "text": "whole",
+      "start": 4.301,
+      "end": 4.521
+    },
+    {
+      "text": "life",
+      "start": 4.521,
+      "end": 4.821
+    },
+    {
+      "text": "of",
+      "start": 4.821,
+      "end": 4.886
+    },
+    {
+      "text": "a",
+      "start": 4.886,
+      "end": 4.926
+    },
+    {
+      "text": "building,",
+      "start": 4.926,
+      "end": 5.545
+    },
+    {
+      "text": "from",
+      "start": 5.545,
+      "end": 5.7
+    },
+    {
+      "text": "the",
+      "start": 5.7,
+      "end": 5.755
+    },
+    {
+      "text": "production",
+      "start": 5.755,
+      "end": 6.215
+    },
+    {
+      "text": "of",
+      "start": 6.215,
+      "end": 6.311
+    },
+    {
+      "text": "materials",
+      "start": 6.311,
+      "end": 6.917
+    },
+    {
+      "text": "to",
+      "start": 6.917,
+      "end": 7.057
+    },
+    {
+      "text": "eventual",
+      "start": 7.057,
+      "end": 7.552
+    },
+    {
+      "text": "demolition",
+      "start": 7.552,
+      "end": 8.178
+    },
+    {
+      "text": "and",
+      "start": 8.178,
+      "end": 8.283
+    },
+    {
+      "text": "reuse.",
+      "start": 8.283,
+      "end": 9.672
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 22,
+  "audio": "audio/p05/022.mp3",
+  "duration": 5.136,
+  "words": [
+    {
+      "text": "No",
+      "start": 0.015,
+      "end": 0.24
+    },
+    {
+      "text": "study",
+      "start": 0.24,
+      "end": 0.657
+    },
+    {
+      "text": "is",
+      "start": 0.657,
+      "end": 0.782
+    },
+    {
+      "text": "perfect,",
+      "start": 0.782,
+      "end": 1.477
+    },
+    {
+      "text": "and",
+      "start": 1.477,
+      "end": 1.613
+    },
+    {
+      "text": "honest",
+      "start": 1.613,
+      "end": 1.98
+    },
+    {
+      "text": "authors",
+      "start": 1.98,
+      "end": 2.38
+    },
+    {
+      "text": "state",
+      "start": 2.38,
+      "end": 2.774
+    },
+    {
+      "text": "what",
+      "start": 2.774,
+      "end": 2.949
+    },
+    {
+      "text": "their",
+      "start": 2.949,
+      "end": 3.059
+    },
+    {
+      "text": "results",
+      "start": 3.059,
+      "end": 3.571
+    },
+    {
+      "text": "cannot",
+      "start": 3.571,
+      "end": 3.959
+    },
+    {
+      "text": "show.",
+      "start": 3.959,
+      "end": 5.136
+    }
+  ]
+}

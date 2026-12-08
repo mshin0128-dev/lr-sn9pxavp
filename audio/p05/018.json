@@ -1,0 +1,33 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 18,
+  "audio": "audio/p05/018.mp3",
+  "duration": 1.896,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.15
+    },
+    {
+      "text": "third",
+      "start": 0.15,
+      "end": 0.481
+    },
+    {
+      "text": "pass",
+      "start": 0.481,
+      "end": 0.894
+    },
+    {
+      "text": "is",
+      "start": 0.894,
+      "end": 1.019
+    },
+    {
+      "text": "critical.",
+      "start": 1.019,
+      "end": 1.896
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 20,
+  "audio": "audio/p02/020.mp3",
+  "duration": 7.608,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.135
+    },
+    {
+      "text": "addition,",
+      "start": 0.135,
+      "end": 0.831
+    },
+    {
+      "text": "the",
+      "start": 0.831,
+      "end": 0.906
+    },
+    {
+      "text": "light",
+      "start": 0.906,
+      "end": 1.206
+    },
+    {
+      "text": "from",
+      "start": 1.206,
+      "end": 1.391
+    },
+    {
+      "text": "screens,",
+      "start": 1.391,
+      "end": 2.135
+    },
+    {
+      "text": "particularly",
+      "start": 2.135,
+      "end": 2.827
+    },
+    {
+      "text": "in",
+      "start": 2.827,
+      "end": 2.932
+    },
+    {
+      "text": "the",
+      "start": 2.932,
+      "end": 3.042
+    },
+    {
+      "text": "evening,",
+      "start": 3.042,
+      "end": 3.606
+    },
+    {
+      "text": "may",
+      "start": 3.606,
+      "end": 3.781
+    },
+    {
+      "text": "delay",
+      "start": 3.781,
+      "end": 4.096
+    },
+    {
+      "text": "the",
+      "start": 4.096,
+      "end": 4.166
+    },
+    {
+      "text": "body's",
+      "start": 4.166,
+      "end": 4.552
+    },
+    {
+      "text": "internal",
+      "start": 4.552,
+      "end": 4.897
+    },
+    {
+      "text": "clock",
+      "start": 4.897,
+      "end": 5.312
+    },
+    {
+      "text": "and",
+      "start": 5.312,
+      "end": 5.392
+    },
+    {
+      "text": "make",
+      "start": 5.392,
+      "end": 5.604
+    },
+    {
+      "text": "it",
+      "start": 5.604,
+      "end": 5.669
+    },
+    {
+      "text": "harder",
+      "start": 5.669,
+      "end": 6.009
+    },
+    {
+      "text": "to",
+      "start": 6.009,
+      "end": 6.104
+    },
+    {
+      "text": "fall",
+      "start": 6.104,
+      "end": 6.39
+    },
+    {
+      "text": "asleep.",
+      "start": 6.39,
+      "end": 7.608
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 16,
+  "audio": "audio/p03/016.mp3",
+  "duration": 2.784,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.145
+    },
+    {
+      "text": "third",
+      "start": 0.145,
+      "end": 0.476
+    },
+    {
+      "text": "strategy",
+      "start": 0.476,
+      "end": 1.096
+    },
+    {
+      "text": "is",
+      "start": 1.096,
+      "end": 1.229
+    },
+    {
+      "text": "base",
+      "start": 1.229,
+      "end": 1.577
+    },
+    {
+      "text": "isolation.",
+      "start": 1.577,
+      "end": 2.784
+    }
+  ]
+}

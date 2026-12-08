@@ -1,0 +1,118 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 31,
+  "audio": "audio/p01/031.mp3",
+  "duration": 7.128,
+  "words": [
+    {
+      "text": "Ms.",
+      "start": 0.015,
+      "end": 0.305
+    },
+    {
+      "text": "Delgado",
+      "start": 0.305,
+      "end": 0.892
+    },
+    {
+      "text": "believes",
+      "start": 0.892,
+      "end": 1.402
+    },
+    {
+      "text": "that",
+      "start": 1.402,
+      "end": 1.517
+    },
+    {
+      "text": "the",
+      "start": 1.517,
+      "end": 1.588
+    },
+    {
+      "text": "greatest",
+      "start": 1.588,
+      "end": 2.001
+    },
+    {
+      "text": "benefit",
+      "start": 2.001,
+      "end": 2.486
+    },
+    {
+      "text": "may",
+      "start": 2.486,
+      "end": 2.671
+    },
+    {
+      "text": "not",
+      "start": 2.671,
+      "end": 2.836
+    },
+    {
+      "text": "be",
+      "start": 2.836,
+      "end": 3.006
+    },
+    {
+      "text": "the",
+      "start": 3.006,
+      "end": 3.138
+    },
+    {
+      "text": "extra",
+      "start": 3.138,
+      "end": 3.443
+    },
+    {
+      "text": "day",
+      "start": 3.443,
+      "end": 3.674
+    },
+    {
+      "text": "off",
+      "start": 3.674,
+      "end": 3.894
+    },
+    {
+      "text": "itself,",
+      "start": 3.894,
+      "end": 4.582
+    },
+    {
+      "text": "but",
+      "start": 4.582,
+      "end": 4.713
+    },
+    {
+      "text": "the",
+      "start": 4.713,
+      "end": 4.823
+    },
+    {
+      "text": "honest",
+      "start": 4.823,
+      "end": 5.172
+    },
+    {
+      "text": "discussion",
+      "start": 5.172,
+      "end": 5.722
+    },
+    {
+      "text": "that",
+      "start": 5.722,
+      "end": 5.807
+    },
+    {
+      "text": "it",
+      "start": 5.807,
+      "end": 5.901
+    },
+    {
+      "text": "started.",
+      "start": 5.901,
+      "end": 7.128
+    }
+  ]
+}

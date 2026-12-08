@@ -1,0 +1,23 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 38,
+  "audio": "audio/p05/038.mp3",
+  "duration": 1.152,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.015,
+      "end": 0.295
+    },
+    {
+      "text": "is",
+      "start": 0.295,
+      "end": 0.437
+    },
+    {
+      "text": "normal.",
+      "start": 0.437,
+      "end": 1.152
+    }
+  ]
+}

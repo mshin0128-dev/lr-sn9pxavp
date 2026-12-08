@@ -1,0 +1,83 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 27,
+  "audio": "audio/p05/027.mp3",
+  "duration": 7.2,
+  "words": [
+    {
+      "text": "Linking",
+      "start": 0.015,
+      "end": 0.465
+    },
+    {
+      "text": "words",
+      "start": 0.465,
+      "end": 0.826
+    },
+    {
+      "text": "like",
+      "start": 0.826,
+      "end": 1.081
+    },
+    {
+      "text": "\"however,\"",
+      "start": 1.081,
+      "end": 1.826
+    },
+    {
+      "text": "\"therefore,\"",
+      "start": 1.826,
+      "end": 2.682
+    },
+    {
+      "text": "and",
+      "start": 2.682,
+      "end": 2.888
+    },
+    {
+      "text": "\"in",
+      "start": 2.888,
+      "end": 3.234
+    },
+    {
+      "text": "contrast\"",
+      "start": 3.234,
+      "end": 4.273
+    },
+    {
+      "text": "indicate",
+      "start": 4.273,
+      "end": 4.698
+    },
+    {
+      "text": "the",
+      "start": 4.698,
+      "end": 4.738
+    },
+    {
+      "text": "logical",
+      "start": 4.738,
+      "end": 5.234
+    },
+    {
+      "text": "structure",
+      "start": 5.234,
+      "end": 5.764
+    },
+    {
+      "text": "of",
+      "start": 5.764,
+      "end": 5.836
+    },
+    {
+      "text": "an",
+      "start": 5.836,
+      "end": 5.911
+    },
+    {
+      "text": "argument.",
+      "start": 5.911,
+      "end": 7.2
+    }
+  ]
+}

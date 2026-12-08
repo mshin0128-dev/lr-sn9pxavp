@@ -1,0 +1,178 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 21,
+  "audio": "audio/p03/021.mp3",
+  "duration": 12.288,
+  "words": [
+    {
+      "text": "Base",
+      "start": 0.015,
+      "end": 0.365
+    },
+    {
+      "text": "isolation",
+      "start": 0.365,
+      "end": 1.03
+    },
+    {
+      "text": "is",
+      "start": 1.03,
+      "end": 1.155
+    },
+    {
+      "text": "especially",
+      "start": 1.155,
+      "end": 1.721
+    },
+    {
+      "text": "attractive",
+      "start": 1.721,
+      "end": 2.226
+    },
+    {
+      "text": "for",
+      "start": 2.226,
+      "end": 2.366
+    },
+    {
+      "text": "hospitals,",
+      "start": 2.366,
+      "end": 3.097
+    },
+    {
+      "text": "data",
+      "start": 3.097,
+      "end": 3.357
+    },
+    {
+      "text": "centers,",
+      "start": 3.357,
+      "end": 3.985
+    },
+    {
+      "text": "and",
+      "start": 3.985,
+      "end": 4.1
+    },
+    {
+      "text": "other",
+      "start": 4.1,
+      "end": 4.305
+    },
+    {
+      "text": "facilities",
+      "start": 4.305,
+      "end": 4.891
+    },
+    {
+      "text": "that",
+      "start": 4.891,
+      "end": 4.991
+    },
+    {
+      "text": "must",
+      "start": 4.991,
+      "end": 5.256
+    },
+    {
+      "text": "remain",
+      "start": 5.256,
+      "end": 5.556
+    },
+    {
+      "text": "functional",
+      "start": 5.556,
+      "end": 6.101
+    },
+    {
+      "text": "after",
+      "start": 6.101,
+      "end": 6.383
+    },
+    {
+      "text": "an",
+      "start": 6.383,
+      "end": 6.438
+    },
+    {
+      "text": "earthquake,",
+      "start": 6.438,
+      "end": 7.243
+    },
+    {
+      "text": "although",
+      "start": 7.243,
+      "end": 7.473
+    },
+    {
+      "text": "it",
+      "start": 7.473,
+      "end": 7.533
+    },
+    {
+      "text": "generally",
+      "start": 7.533,
+      "end": 7.973
+    },
+    {
+      "text": "requires",
+      "start": 7.973,
+      "end": 8.518
+    },
+    {
+      "text": "extra",
+      "start": 8.518,
+      "end": 8.868
+    },
+    {
+      "text": "cost",
+      "start": 8.868,
+      "end": 9.298
+    },
+    {
+      "text": "and",
+      "start": 9.298,
+      "end": 9.379
+    },
+    {
+      "text": "space",
+      "start": 9.379,
+      "end": 9.782
+    },
+    {
+      "text": "around",
+      "start": 9.782,
+      "end": 10.042
+    },
+    {
+      "text": "the",
+      "start": 10.042,
+      "end": 10.097
+    },
+    {
+      "text": "building",
+      "start": 10.097,
+      "end": 10.472
+    },
+    {
+      "text": "to",
+      "start": 10.472,
+      "end": 10.57
+    },
+    {
+      "text": "allow",
+      "start": 10.57,
+      "end": 10.905
+    },
+    {
+      "text": "for",
+      "start": 10.905,
+      "end": 11.039
+    },
+    {
+      "text": "movement.",
+      "start": 11.039,
+      "end": 12.288
+    }
+  ]
+}

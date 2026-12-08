@@ -1,0 +1,143 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 9,
+  "audio": "audio/p03/009.mp3",
+  "duration": 10.128,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.015,
+      "end": 0.21
+    },
+    {
+      "text": "example,",
+      "start": 0.21,
+      "end": 1.058
+    },
+    {
+      "text": "if",
+      "start": 1.058,
+      "end": 1.181
+    },
+    {
+      "text": "the",
+      "start": 1.181,
+      "end": 1.261
+    },
+    {
+      "text": "ground-floor",
+      "start": 1.261,
+      "end": 1.958
+    },
+    {
+      "text": "columns",
+      "start": 1.958,
+      "end": 2.401
+    },
+    {
+      "text": "of",
+      "start": 2.401,
+      "end": 2.471
+    },
+    {
+      "text": "a",
+      "start": 2.471,
+      "end": 2.516
+    },
+    {
+      "text": "building",
+      "start": 2.516,
+      "end": 2.937
+    },
+    {
+      "text": "are",
+      "start": 2.937,
+      "end": 3.017
+    },
+    {
+      "text": "much",
+      "start": 3.017,
+      "end": 3.312
+    },
+    {
+      "text": "weaker",
+      "start": 3.312,
+      "end": 3.647
+    },
+    {
+      "text": "than",
+      "start": 3.647,
+      "end": 3.777
+    },
+    {
+      "text": "the",
+      "start": 3.777,
+      "end": 3.822
+    },
+    {
+      "text": "floors",
+      "start": 3.822,
+      "end": 4.219
+    },
+    {
+      "text": "above,",
+      "start": 4.219,
+      "end": 4.823
+    },
+    {
+      "text": "deformation",
+      "start": 4.823,
+      "end": 5.56
+    },
+    {
+      "text": "tends",
+      "start": 5.56,
+      "end": 5.815
+    },
+    {
+      "text": "to",
+      "start": 5.815,
+      "end": 5.91
+    },
+    {
+      "text": "concentrate",
+      "start": 5.91,
+      "end": 6.559
+    },
+    {
+      "text": "there,",
+      "start": 6.559,
+      "end": 7.012
+    },
+    {
+      "text": "and",
+      "start": 7.012,
+      "end": 7.101
+    },
+    {
+      "text": "the",
+      "start": 7.101,
+      "end": 7.176
+    },
+    {
+      "text": "\"soft",
+      "start": 7.176,
+      "end": 7.731
+    },
+    {
+      "text": "story\"",
+      "start": 7.731,
+      "end": 8.492
+    },
+    {
+      "text": "may",
+      "start": 8.492,
+      "end": 8.677
+    },
+    {
+      "text": "collapse.",
+      "start": 8.677,
+      "end": 10.128
+    }
+  ]
+}

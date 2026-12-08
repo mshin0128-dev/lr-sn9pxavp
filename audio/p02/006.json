@@ -1,0 +1,118 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 6,
+  "audio": "audio/p02/006.mp3",
+  "duration": 8.256,
+  "words": [
+    {
+      "text": "Over",
+      "start": 0.015,
+      "end": 0.25
+    },
+    {
+      "text": "the",
+      "start": 0.25,
+      "end": 0.345
+    },
+    {
+      "text": "following",
+      "start": 0.345,
+      "end": 0.808
+    },
+    {
+      "text": "hours",
+      "start": 0.808,
+      "end": 1.173
+    },
+    {
+      "text": "and",
+      "start": 1.173,
+      "end": 1.284
+    },
+    {
+      "text": "days,",
+      "start": 1.284,
+      "end": 1.936
+    },
+    {
+      "text": "the",
+      "start": 1.936,
+      "end": 2.011
+    },
+    {
+      "text": "brain",
+      "start": 2.011,
+      "end": 2.436
+    },
+    {
+      "text": "gradually",
+      "start": 2.436,
+      "end": 2.998
+    },
+    {
+      "text": "strengthens",
+      "start": 2.998,
+      "end": 3.523
+    },
+    {
+      "text": "some",
+      "start": 3.523,
+      "end": 3.683
+    },
+    {
+      "text": "of",
+      "start": 3.683,
+      "end": 3.773
+    },
+    {
+      "text": "these",
+      "start": 3.773,
+      "end": 3.976
+    },
+    {
+      "text": "memories",
+      "start": 3.976,
+      "end": 4.445
+    },
+    {
+      "text": "and",
+      "start": 4.445,
+      "end": 4.53
+    },
+    {
+      "text": "lets",
+      "start": 4.53,
+      "end": 4.78
+    },
+    {
+      "text": "others",
+      "start": 4.78,
+      "end": 5.045
+    },
+    {
+      "text": "fade,",
+      "start": 5.045,
+      "end": 5.722
+    },
+    {
+      "text": "a",
+      "start": 5.722,
+      "end": 5.767
+    },
+    {
+      "text": "process",
+      "start": 5.767,
+      "end": 6.312
+    },
+    {
+      "text": "called",
+      "start": 6.312,
+      "end": 6.562
+    },
+    {
+      "text": "consolidation.",
+      "start": 6.562,
+      "end": 8.256
+    }
+  ]
+}

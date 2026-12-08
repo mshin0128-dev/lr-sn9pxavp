@@ -1,0 +1,1314 @@
+<!DOCTYPE html>
+<!-- 長文リーディング  APP_VERSION: v2026.12.08a -->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#101719">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="長文リーディング">
+<meta name="format-detection" content="telephone=no">
+<title>長文リーディング</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<style>
+:root{
+  --bg:#101719; --surface:#182225; --surface2:#20302f; --line:#2f4341; --text:#eaf3f1; --sub:#9bb1ad;
+  --accent:#6fd0c4; --accent-ink:#0b2320; --accent-soft:#1d3a37;
+  --warn:#e8b46f; --warn-soft:#3a3122;
+  --shadow:0 6px 24px rgba(0,0,0,.45); --shadow-card:0 8px 24px rgba(0,0,0,.3); --shadow-tab:0 10px 28px rgba(0,0,0,.4);
+  --hdr:4.35rem; --st:env(safe-area-inset-top,0px); --sb:env(safe-area-inset-bottom,0px);
+  --sl:env(safe-area-inset-left,0px); --sr:env(safe-area-inset-right,0px);
+  color-scheme:dark;
+}
+html[data-theme="light"]{
+  --bg:#f3f8f7; --surface:#ffffff; --surface2:#eaf2f0; --line:#d8e6e3; --text:#13201f; --sub:#5b7873;
+  --accent:#1f9c8c; --accent-ink:#ffffff; --accent-soft:#dff1ee;
+  --warn:#a8631c; --warn-soft:#f6e6cf;
+  --shadow:0 6px 24px rgba(20,40,38,.14); --shadow-card:0 8px 24px rgba(20,40,38,.08); --shadow-tab:0 10px 28px rgba(20,40,38,.14);
+  color-scheme:light;
+}
+html{font-size:16px;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html[data-fs="s"]{font-size:14.5px} html[data-fs="l"]{font-size:18px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;height:100%;background:var(--bg);color:var(--text);overflow:hidden}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Hiragino Kaku Gothic ProN","Segoe UI",sans-serif;
+  line-height:1.6;touch-action:manipulation;overflow-wrap:anywhere;word-break:normal;-webkit-user-select:none;user-select:none;position:fixed;inset:0}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;touch-action:manipulation}
+a{color:var(--accent)}
+svg.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+svg.i.sm{width:17px;height:17px}
+/* ---------- header (appbar) ---------- */
+#hdr{position:fixed;top:0;left:0;right:0;height:calc(var(--hdr) + var(--st));padding:calc(.875rem + var(--st)) 12px .875rem;
+  display:flex;align-items:center;gap:8px;background:linear-gradient(180deg,var(--surface) 0%,var(--bg) 100%);border-bottom:1px solid var(--line);z-index:20}
+#hText{flex:1 1 auto;min-width:0;text-align:left}
+#hdr h1{margin:0;font-size:1.125rem;font-weight:600;letter-spacing:.14em;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hSub{display:block;margin:3px 0 0;font-size:.6875rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--sub);line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#hdr.withback h1{font-size:min(1.125rem,calc((100vw - 128px) / 11))}
+#hdr.withback #hSub{font-size:min(.6875rem,calc((100vw - 128px) / 16.5))}
+#hGear[aria-pressed="true"]{color:var(--accent);background:var(--accent-soft)}
+.hbtn{width:44px;height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;color:var(--sub);flex:none}
+.hbtn:active{background:var(--surface2)}
+.hbtn.gone{visibility:hidden}
+#hGear{color:var(--sub)}
+/* ---------- layout ---------- */
+#main{position:fixed;left:0;right:0;top:calc(var(--hdr) + var(--st));bottom:0;overflow:hidden}
+.scroll{position:absolute;inset:0;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:14px 16px calc(104px + var(--sb))}
+.scroll.notab{padding-bottom:calc(30px + var(--sb))}
+.scroll.hasplayer{padding-bottom:calc(230px + var(--sb))}
+#tabs{position:fixed;left:calc(12px + var(--sl));right:calc(12px + var(--sr));bottom:calc(8px + var(--sb));max-width:456px;margin:0 auto;display:flex;gap:2px;background:var(--surface);
+  border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow-tab);z-index:20;padding:6px}
+#tabs.off{display:none}
+#tabs button{flex:1 1 0;min-width:0;min-height:44px;padding:4px 2px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:.6875rem;color:var(--sub);border-radius:20px}
+#tabs svg.i{stroke-width:2.4}
+#tabs button.on{color:var(--accent);background:var(--accent-soft);font-weight:700}
+/* ---------- common blocks ---------- */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px;margin:0 0 16px;box-shadow:var(--shadow-card)}
+.view-title{margin:0 0 12px;font-size:1.125rem;font-weight:700}
+.card h2{font-size:.95rem;margin:0 0 8px;display:flex;align-items:center;gap:6px;min-width:0}
+.card h2 span{min-width:0}
+.sub{color:var(--sub);font-size:.82rem}
+.row{display:flex;align-items:center;gap:10px;min-width:0}
+.row>*{min-width:0}
+.grow{flex:1 1 auto;min-width:0}
+.btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:8px 14px;border-radius:14px;background:var(--surface);border:1px solid var(--line);color:var(--text);font-weight:600;text-align:center;min-width:0}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border:0;font-weight:700}
+.btn.ghost{background:var(--surface);border:1px solid var(--line);color:var(--text);font-weight:600}
+.btn.line{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.danger{background:#c0493a;border-color:#c0493a;color:#fff}
+.btn:disabled{opacity:.45}
+.btn:active{filter:brightness(.93)}
+.btn,.seg button,#tabs button{transition:background-color .2s ease,color .2s ease,border-color .2s ease,transform .2s ease}
+.btn:active,.seg button:active,#tabs button:active{transform:scale(.97)}
+@media (prefers-reduced-motion: reduce){
+  .btn,.seg button,#tabs button{transition:none}
+  .btn:active,.seg button:active,#tabs button:active{transform:none}
+}
+.btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pill{display:inline-flex;align-items:center;gap:4px;font-size:.74rem;padding:2px 8px;border-radius:999px;background:var(--surface2);color:var(--sub);white-space:nowrap}
+.pill.acc{background:var(--accent-soft);color:var(--accent)}
+.bar{height:10px;border-radius:8px;background:var(--surface2);overflow:hidden;margin-top:4px}
+.bar>i{display:block;height:100%;background:var(--accent);border-radius:8px;transition:width .3s}
+.bar.over>i{background:var(--warn)}
+.stat{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:2px 8px;font-size:.86rem;margin-top:10px;min-width:0}
+.stat>span:first-child{flex:1 1 auto;min-width:0}
+.stat>span:last-child{flex:none;white-space:nowrap}
+.stat+.stat{border-top:1px solid var(--line);padding-top:8px}
+.empty{color:var(--sub);font-size:.88rem;text-align:center;padding:10px 0}
+/* ---------- settings ---------- */
+.set{padding:12px 0;border-bottom:1px solid var(--line)}
+.set:last-child{border-bottom:0}
+.set .lbl{font-weight:600;margin-bottom:8px}
+.seg{display:flex;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px;gap:4px}
+.seg button{flex:1 1 0;min-width:0;min-height:40px;padding:8px 4px;border-radius:10px;font-size:.88rem;font-weight:600;color:var(--text)}
+.seg button.on{background:var(--accent-soft);color:var(--accent)}
+.stepper{display:flex;align-items:center;gap:14px;justify-content:center}
+.stepper .sbtn{width:44px;height:44px;border-radius:50%;background:var(--surface2);display:flex;align-items:center;justify-content:center;flex:none}
+.stepper .sval{font-size:1.4rem;font-weight:800;color:var(--accent);min-width:5.5em;text-align:center;font-variant-numeric:tabular-nums}
+.rates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.rate{min-height:42px;border-radius:10px;background:var(--surface2);font-weight:600;font-variant-numeric:tabular-nums;color:var(--text)}
+.rate.on{background:var(--accent);color:var(--accent-ink)}
+.ver{text-align:center;color:var(--sub);font-size:.76rem;margin-top:4px}
+/* ---------- passage list ---------- */
+.plist{display:flex;flex-direction:column;gap:10px}
+.pcard{display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;border-radius:18px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow-card);text-align:left;min-width:0}
+.pcard .grow{display:flex;flex-direction:column;gap:4px;min-width:0}
+.pcard .t{font-size:1.05rem;font-weight:700;line-height:1.4}
+.pcard .meta{display:flex;flex-wrap:wrap;gap:6px 10px;font-size:.78rem;color:var(--sub);align-items:center}
+.pcard .chev{color:var(--sub);flex:none}
+.pcard:active{transform:scale(.98)}
+@media (prefers-reduced-motion: reduce){.pcard:active{transform:none}}
+.donepill{background:var(--accent-soft);color:var(--accent);font-weight:700}
+/* ---------- segmented read/shadow switch ---------- */
+.modeseg{position:sticky;top:0;z-index:5;background:var(--bg);padding:2px 0 10px}
+/* ---------- reading ---------- */
+.timerrow{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:12px 14px;margin-bottom:14px}
+.timerrow .tline{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.84rem;color:var(--sub);flex-wrap:wrap}
+.timerrow .tval{font-weight:800;color:var(--text);font-variant-numeric:tabular-nums}
+.timerrow .ctrls{display:flex;gap:8px;margin-top:10px}
+.jabar{display:flex;justify-content:flex-end;margin-bottom:10px}
+.jabar .btn{min-height:40px;font-size:.84rem;padding:0 12px}
+.para{margin:0 0 1.5em;font-size:1.2rem;line-height:1.9}
+.para .en{margin:0}
+.para .sent{display:inline}
+.para .jabtn{display:inline-flex;align-items:center;gap:4px;margin-left:6px;font-size:.78rem;color:var(--accent);font-weight:700;vertical-align:middle;min-height:32px;padding:2px 8px;border-radius:8px;background:var(--accent-soft)}
+.para .ja{display:block;margin-top:.6em;color:var(--sub);font-size:.86em;line-height:1.8;-webkit-user-select:text;user-select:text}
+.para .ja[hidden]{display:none}
+.w{border-radius:4px;cursor:pointer;padding:0 .04em;margin:0 -.04em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.w,.sp{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.w.gl,.sp.gl{border-bottom:1px dotted var(--sub)}
+.w.noted,.sp.noted{border-bottom:2px dotted var(--accent)}
+.w.ph,.sp.ph{background:var(--accent-soft);border-radius:0}
+.w.sel{box-shadow:inset 0 0 0 2px var(--accent);background:var(--accent-soft)}
+.w.hl{background:#ffe79a;color:#1e1a1c;border-radius:4px}
+.flashsent{animation:flashbg 1.6s ease}
+@keyframes flashbg{0%{background:var(--accent-soft)}100%{background:transparent}}
+.finishrow{display:flex;justify-content:center;margin:18px 0 6px}
+.finishrow .btn{min-width:200px}
+.vcountbtn{display:flex;align-items:center;gap:8px;width:100%;min-height:44px;padding:8px 12px;border-radius:14px;background:var(--surface2);border:1px solid var(--line);margin-bottom:14px;color:var(--text)}
+.vcountbtn b{color:var(--accent)}
+/* ---------- shadowing ---------- */
+.srow{display:flex;gap:10px;padding:10px 4px;border-radius:12px;align-items:flex-start}
+.srow.cur{background:var(--surface2);box-shadow:inset 0 0 0 1.5px var(--accent)}
+.srow .no{flex:none;width:2.2em;font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums;padding-top:2px}
+.srow .playrow{flex:none;width:36px;height:36px;border-radius:50%;background:var(--surface2);display:flex;align-items:center;justify-content:center;color:var(--accent)}
+.srow .body{flex:1 1 auto;min-width:0}
+.srow .en{font-size:1.08rem;line-height:1.85}
+.srow .ja{margin-top:.5em;color:var(--sub);font-size:.86em;line-height:1.75;-webkit-user-select:text;user-select:text}
+.splayer{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);
+  padding:8px max(16px,var(--sr)) calc(10px + var(--sb)) max(16px,var(--sl))}
+.splayer .status{min-height:20px;font-size:.78rem;text-align:center;color:var(--sub);margin-bottom:6px}
+.splayer .status.warn{color:#e0836f;font-weight:600}
+.squick{display:flex;gap:8px;margin-bottom:10px}
+.schip{flex:1 1 0;min-width:0;min-height:40px;border-radius:999px;background:var(--surface2);display:flex;align-items:center;justify-content:center;gap:6px;font-size:.82rem;font-weight:600;color:var(--text)}
+.schip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+.stransport{display:flex;align-items:center;justify-content:center;gap:24px}
+.stbtn{width:52px;height:52px;border-radius:50%;background:var(--surface2);display:flex;align-items:center;justify-content:center;color:var(--text)}
+.stbtn:disabled{opacity:.35}
+.splay{width:68px;height:68px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:flex;align-items:center;justify-content:center}
+.splay:disabled{background:var(--surface2);color:var(--sub)}
+.saverow{margin:4px 0 14px}
+.saverow .pbar{margin-top:8px}
+/* ---------- vocab list ---------- */
+.vfilt{margin-bottom:12px}
+.vfilt select{width:100%;min-height:44px;padding:8px 12px;border-radius:12px;background:var(--surface);border:1px solid var(--line);color:var(--text);font-size:.92rem}
+.vdate{font-weight:700;font-size:.86rem;margin:14px 0 6px;color:var(--sub)}
+.vitem+.vitem{border-top:1px solid var(--line)}
+.vrow{display:flex;align-items:center;gap:10px;width:100%;text-align:left;padding:10px 2px;min-width:0}
+.vrow .grow{display:flex;flex-direction:column;gap:2px}
+.vrow .t{font-weight:700}
+.vrow .chev{color:var(--sub);transition:transform .2s ease;flex:none}
+.vrow[aria-expanded="true"] .chev{transform:rotate(90deg)}
+.vdet{padding:0 2px 14px}
+.vdet .ctx{font-weight:600;margin:4px 0;line-height:1.7;-webkit-user-select:text;user-select:text}
+.vdet .ctx mark{background:#ffe79a;color:#1e1a1c;border-radius:3px;padding:0 2px}
+.vdet .btns{margin-top:10px}
+/* ---------- dict card ---------- */
+#card{position:fixed;left:10px;right:10px;z-index:40;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+  padding:12px 44px 14px 14px;max-height:50vh;overflow-y:auto;overflow-x:hidden;bottom:calc(84px + var(--sb))}
+#card[hidden]{display:none}
+#card .x{position:absolute;top:6px;right:6px;width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:var(--sub);border-radius:10px}
+#card .hw{font-weight:800;font-size:1.1rem;display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;min-width:0}
+#card .ipa{font-weight:400;color:var(--sub);font-size:.86rem}
+#card .ctx{font-size:.96rem;margin-top:4px;line-height:1.7;-webkit-user-select:text;user-select:text}
+#card .ja{font-size:.9rem;color:var(--text);margin-top:4px;font-weight:600}
+#card .nt{font-size:.8rem;color:var(--sub);margin-top:4px}
+#card .blk+.blk{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+#card .tag{font-size:.7rem;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:6px;padding:1px 6px}
+#card .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+#card .acts .btn{min-height:40px;padding:0 12px;font-size:.84rem}
+#card .ext{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font-weight:600;font-size:.84rem;text-decoration:underline;text-underline-offset:3px}
+/* ---------- bottom sheet / modal ---------- */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheetbox{width:100%;max-width:560px;max-height:82vh;max-height:82dvh;overflow-y:auto;background:var(--surface);border-radius:18px 18px 0 0;
+  padding:8px max(18px,var(--sr)) calc(20px + var(--sb)) max(18px,var(--sl));-webkit-overflow-scrolling:touch}
+.sheet-h{display:grid;grid-template-columns:44px 1fr 44px;align-items:center}
+.sheet-h h2{margin:0;font-size:1.05rem;text-align:center}
+#modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:20px}
+#modal[hidden]{display:none}
+#modal .box{background:var(--surface);border-radius:18px;padding:18px;width:100%;max-width:360px;box-shadow:var(--shadow)}
+#modal .mq{font-weight:700;font-size:1.05rem;margin:0 0 10px}
+#modal .mn{font-size:.86rem;color:var(--sub);margin:0 0 6px}
+#modal .btns{margin-top:16px}
+#toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(90px + var(--sb));z-index:70;background:var(--text);color:var(--bg);padding:9px 16px;border-radius:12px;font-size:.86rem;max-width:calc(100% - 40px);text-align:center}
+#toast[hidden]{display:none}
+#boot{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--sub);padding:20px;text-align:center}
+.errnote{text-align:center;color:var(--sub);padding:30px 10px}
+/* ---------- mac / wide layout ---------- */
+@media (min-width:900px){
+  #tabs{top:calc(var(--hdr) + var(--st));left:0;right:auto;bottom:0;width:96px;max-width:none;margin:0;flex-direction:column;justify-content:flex-start;gap:6px;padding:12px 8px;border-radius:0;border:0;border-right:1px solid var(--line);box-shadow:none;background:var(--surface)}
+  #tabs button{flex:none;min-height:64px}
+  body.hastabs #main{left:96px}
+  .scroll{padding-top:24px;padding-bottom:40px;max-width:46rem;margin:0 auto;left:0;right:0}
+  .scroll.notab{padding-bottom:40px}
+  body[data-screen="passages"] .plist,body[data-screen="vocab"] .scroll{max-width:56rem}
+  body[data-screen="passages"] .plist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  body[data-screen="passage"] .scroll{max-width:42rem}
+  .splayer{left:96px}
+  .splayer .splayer-in{max-width:42rem;margin:0 auto}
+  #card{left:50%;right:auto;width:min(680px,calc(100vw - 48px));transform:translateX(-50%)}
+  #modal .box{max-width:420px}
+  body.hastabs #toast{bottom:32px}
+}
+</style>
+</head>
+<body>
+<header id="hdr">
+  <button class="hbtn" id="hBack" data-act="back" aria-label="戻る"></button>
+  <div id="hText"><h1 id="hTitle">長文リーディング</h1><p id="hSub">LONG READING</p></div>
+  <button class="hbtn" id="hGear" data-act="settings" aria-label="設定"></button>
+</header>
+<main id="main"><div id="boot">読み込み中…</div></main>
+<nav id="tabs"></nav>
+<div id="card" hidden></div>
+<div id="sheet" hidden></div>
+<div id="modal" hidden></div>
+<div id="toast" hidden></div>
+<audio id="audio" preload="auto" playsinline></audio>
+<script>
+'use strict';
+const APP_VERSION='v2026.12.08a';
+const LS_KEY='longread.v1';
+const WEBLIO='https://www.weblio.jp/content/';
+const RATES=[0.6,0.7,0.8,0.9,1.0,1.2];
+const DEF_SETTINGS={wpm:150,fs:'m',theme:'auto',rate:1.0,repeat:false,cont:false};
+const GAP_MS=700;
+
+/* ---------- icons (line SVG, stroke 1.8, round) ---------- */
+const IP={
+  back:'<path d="M15 5l-7 7 7 7"/>',
+  gear:'<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
+  doc:'<path d="M6 3h8.5L19 7.5V21H6z"/><path d="M14 3v5h5"/><path d="M9 12h7M9 15.5h7"/>',
+  book:'<path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H11v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M20 5.5A1.5 1.5 0 0 0 18.5 4H13v16h5.5a1.5 1.5 0 0 0 1.5-1.5z"/>',
+  chev:'<path d="M9.5 5.5L16 12l-6.5 6.5"/>',
+  check:'<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  clock:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+  x:'<path d="M6 6l12 12M18 6L6 18"/>',
+  play:'<path d="M8 5.5v13l10.5-6.5z"/>',
+  pause:'<path d="M9 5v14M15 5v14"/>',
+  prev:'<path d="M19 20L9 12l10-8z"/><path d="M5 5v14"/>',
+  next:'<path d="M5 4l10 8-10 8z"/><path d="M19 5v14"/>',
+  repeat:'<path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>',
+  cont:'<path d="M13 17l5-5-5-5"/><path d="M6 17l5-5-5-5"/>',
+  sound:'<path d="M11 5L6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/>',
+  stop:'<rect x="6" y="6" width="12" height="12" rx="2"/>',
+  ext:'<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6"/><path d="M10 14L21 3"/>',
+  download:'<path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/>',
+  trash:'<path d="M4 7h16"/><path d="M9 7V4h6v3"/><path d="M6 7l1 14h10l1-14"/>',
+  plus:'<path d="M12 5v14M5 12h14"/>',
+  minus:'<path d="M5 12h14"/>',
+  translate:'<path d="M4 5h9"/><path d="M8 3v2c0 5-3 8-6 9"/><path d="M4 12c2 1 4 1 7-1"/><path d="M14 21l4.5-11L23 21"/><path d="M15.5 17.5h6"/>'
+};
+function ic(n,c){return '<svg class="i'+(c?' '+c:'')+'" viewBox="0 0 24 24" aria-hidden="true">'+(IP[n]||'')+'</svg>';}
+
+/* ---------- storage ---------- */
+function defStore(){return {v:1,settings:Object.assign({},DEF_SETTINGS),vocab:{},del:{},progress:{},upd:Date.now()};}
+const isObj=x=>!!x&&typeof x==='object'&&!Array.isArray(x);
+function loadStore(){
+  let s=null;
+  try{const raw=localStorage.getItem(LS_KEY);if(raw)s=JSON.parse(raw);}catch(e){s=null;}
+  if(!isObj(s))s=defStore();
+  s.settings=Object.assign({},DEF_SETTINGS,isObj(s.settings)?s.settings:{});
+  s.vocab=isObj(s.vocab)?s.vocab:{};
+  s.del=isObj(s.del)?s.del:{};
+  s.progress=isObj(s.progress)?s.progress:{};
+  return s;
+}
+let STORE=loadStore();
+function saveStore(){
+  STORE.upd=Date.now();
+  try{localStorage.setItem(LS_KEY,JSON.stringify(STORE));}catch(e){/* 保存できない環境でも動作は続ける */}
+  window.dispatchEvent(new Event('longread:changed'));
+}
+function saveSettings(){saveStore();}
+function upsertVocab(id,data){
+  const existing=STORE.vocab[id];
+  const tomb=STORE.del[id];
+  const tombAt=tomb&&typeof tomb==='object'&&tomb.at?tomb.at:null;
+  const at=existing&&existing.at?existing.at:(tombAt||new Date().toISOString());
+  STORE.vocab[id]=Object.assign({},data,{id:id,at:at,upd:Date.now()});
+  delete STORE.del[id];
+  saveStore();
+}
+function removeVocab(id){
+  const v=STORE.vocab[id];
+  delete STORE.vocab[id];
+  /* 墓石に最初に記録した日時(at)も残し、記録し直したときに元の日付を引き継ぐ */
+  STORE.del[id]={t:Date.now(),at:(v&&v.at)||null};
+  saveStore();
+}
+function vocabList(){return Object.keys(STORE.vocab).map(k=>STORE.vocab[k]).filter(x=>isObj(x)&&x.id&&x.text);}
+
+/* ---------- utils ---------- */
+function $(s){return document.querySelector(s);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function pad3(n){return String(n).padStart(3,'0');}
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,6);}
+function fmtClock(sec){sec=Math.max(0,Math.round(sec));const m=Math.floor(sec/60),s=sec%60;return m+':'+String(s).padStart(2,'0');}
+const JST_WD='日月火水木金土';
+function jstParts(iso){
+  const t=Date.parse(iso);if(isNaN(t))return null;
+  const d=new Date(t+9*3600000);
+  const y=d.getUTCFullYear(),mo=d.getUTCMonth()+1,da=d.getUTCDate(),wd=d.getUTCDay();
+  return {ymd:y+'-'+String(mo).padStart(2,'0')+'-'+String(da).padStart(2,'0'),
+    label:mo+'月'+da+'日（'+JST_WD[wd]+'）',
+    hm:String(d.getUTCHours()).padStart(2,'0')+':'+String(d.getUTCMinutes()).padStart(2,'0')};
+}
+function tokens(en){return String(en||'').trim().split(/\s+/).filter(Boolean);}
+function stripEdgePunct(s){return String(s||'').replace(/^[^A-Za-z0-9]+/,'').replace(/[^A-Za-z0-9]+$/,'');}
+function normText(s){return String(s||'').toLowerCase().replace(/\s+/g,' ').trim();}
+function debounce(fn,ms){let t=null;return function(...a){clearTimeout(t);t=setTimeout(()=>fn.apply(this,a),ms);};}
+
+/* ---------- data loading ---------- */
+let PASSAGES=[];const PB={};/* id -> passage (indexed) */
+let COMMON={lemmas:{}};
+let DATA_STATE='loading';/* loading | ok | empty | error */
+let COMMON_STATE='loading';
+
+async function fetchJSON(url){
+  const r=await fetch(url,{cache:'no-cache'});
+  if(!r.ok)throw new Error('HTTP '+r.status);
+  return r.json();
+}
+function indexPassage(p){
+  /* 文を通し番号(si)でフラット化し、段落・語トークンをキャッシュする */
+  p.sentBySi={};p.paraOfSi={};p.firstSiOfPara=[];
+  (p.paragraphs||[]).forEach((para,pi)=>{
+    let first=null;
+    (para.s||[]).forEach(s=>{
+      s.toks=tokens(s.en);
+      p.sentBySi[s.i]=s;p.paraOfSi[s.i]=pi;
+      if(first===null)first=s.i;
+    });
+    p.firstSiOfPara[pi]=first;
+  });
+  return p;
+}
+async function loadData(){
+  try{
+    const d=await fetchJSON('data/passages.json');
+    const list=Array.isArray(d&&d.passages)?d.passages:[];
+    PASSAGES=list.map(indexPassage);
+    PASSAGES.forEach(p=>{PB[p.id]=p;});
+    DATA_STATE=PASSAGES.length?'ok':'empty';
+  }catch(e){
+    DATA_STATE='error';
+  }
+  try{
+    const d=await fetchJSON('data/common.json');
+    COMMON={lemmas:isObj(d&&d.lemmas)?d.lemmas:{}};
+    COMMON_STATE='ok';
+  }catch(e){
+    COMMON={lemmas:{}};COMMON_STATE='error';
+  }
+}
+
+/* ---------- 辞書引き ---------- */
+function glExact(s,f,t){return (s.gl||[]).find(e=>e.f===f&&e.t===t)||null;}
+function glOverlaps(s,f,t){
+  return (s.gl||[]).filter(e=>e.t>e.f&&!(e.f===f&&e.t===t)&&e.f<=t&&e.t>=f);
+}
+function stemCandidates(w){
+  const out=[w];
+  if(/ies$/.test(w)&&w.length>4)out.push(w.slice(0,-3)+'y');
+  if(/es$/.test(w)){out.push(w.slice(0,-2));out.push(w.slice(0,-1));}
+  if(/s$/.test(w)&&!/ss$/.test(w))out.push(w.slice(0,-1));
+  if(/ing$/.test(w)){
+    const base=w.slice(0,-3);out.push(base);out.push(base+'e');
+    if(base.length>2&&/([bcdfgklmnprtvz])\1$/.test(base))out.push(base.slice(0,-1));
+  }
+  if(/ed$/.test(w)){
+    const base=w.slice(0,-2);out.push(base);out.push(w.slice(0,-1));out.push(base+'e');
+    if(base.length>2&&/([bcdfgklmnprtvz])\1$/.test(base))out.push(base.slice(0,-1));
+  }
+  return [...new Set(out)];
+}
+function commonLookup(word){
+  const w=word.toLowerCase();
+  for(const cand of stemCandidates(w)){
+    if(COMMON.lemmas[cand])return Object.assign({term:cand},COMMON.lemmas[cand]);
+  }
+  return null;
+}
+/* 選択範囲 [f,t]（文 s）の辞書エントリを探す。優先順: 長文辞書(完全一致)＞長文辞書(文字一致)＞common.json(単語のみ) */
+function findEntry(p,s,f,t){
+  const exact=glExact(s,f,t);
+  if(exact){const g=p.glossary[exact.g]||{};return {source:'passage',term:g.term||'',pos:g.pos||'',ja:g.ja||'',ipa:''};}
+  const text=normText(s.toks.slice(f,t+1).join(' '));
+  const byText=(p.glossary||[]).find(g=>normText(g.term)===text);
+  if(byText)return {source:'passage',term:byText.term,pos:byText.pos||'',ja:byText.ja||'',ipa:''};
+  if(f===t){
+    const head=stripEdgePunct(s.toks[f]);
+    const c=commonLookup(head);
+    if(c)return {source:'common',term:c.term,pos:c.pos||'',ja:c.ja||'',ipa:c.ipa||''};
+  }
+  return null;
+}
+
+/* ---------- theme ---------- */
+const mq=window.matchMedia?matchMedia('(prefers-color-scheme: dark)'):null;
+function applyTheme(){
+  const t=STORE.settings.theme;
+  const dark=t==='dark'||(t==='auto'&&(!mq||mq.matches));
+  document.documentElement.dataset.theme=dark?'dark':'light';
+  document.documentElement.dataset.fs=STORE.settings.fs;
+  const m=document.querySelector('meta[name="theme-color"]');if(m)m.content=dark?'#101719':'#f3f8f7';
+}
+if(mq&&mq.addEventListener)mq.addEventListener('change',applyTheme);
+
+/* ---------- toast / ask modal ---------- */
+let toastT=null;
+function toast(s){const t=$('#toast');t.textContent=s;t.hidden=false;clearTimeout(toastT);toastT=setTimeout(()=>{t.hidden=true;},2200);}
+function ask(msg,okLabel,danger,notes){
+  return new Promise(res=>{
+    const m=$('#modal');
+    m.innerHTML='<div class="box"><p class="mq">'+esc(msg)+'</p>'+(notes||[]).map(x=>'<p class="mn">'+esc(x)+'</p>').join('')+
+      '<div class="btns btns"><button class="btn ghost" id="mNo">やめる</button><button class="btn'+(danger?' danger':' primary')+'" id="mOk">'+esc(okLabel||'OK')+'</button></div></div>';
+    m.hidden=false;
+    const done=v=>{m.hidden=true;m.innerHTML='';const sel=window.getSelection&&window.getSelection();if(sel)sel.removeAllRanges();res(v);};
+    m.querySelector('#mNo').onclick=ev=>{ev.stopPropagation();done(false);};
+    m.querySelector('#mOk').onclick=ev=>{ev.stopPropagation();done(true);};
+  });
+}
+
+/* ---------- navigation ---------- */
+const TABS=[['passages','長文','doc'],['vocab','記録した語','book']];
+let stack=[{name:'passages'}];
+const cur=()=>stack[stack.length-1];
+function pauseIfLeavingPassage(){
+  const cv=cur();if(cv.name!=='passage')return;
+  if((cv.mode||'read')==='read')pauseReadTimer();else shadowPauseIfAny();
+}
+function go(v){pauseIfLeavingPassage();closeCard();stack.push(v);render();}
+function replaceTop(v){pauseIfLeavingPassage();closeCard();stack[stack.length-1]=v;render();}
+function back(){pauseIfLeavingPassage();closeCard();if(stack.length>1){stack.pop();render();}else{render();}}
+function tab(name){pauseIfLeavingPassage();closeCard();stack=[{name:name}];render();}
+function rerenderKeep(nv){const y=$('#scr')?$('#scr').scrollTop:0;if(nv)stack[stack.length-1]=nv;closeCard();render();const z=$('#scr');if(z)z.scrollTop=y;}
+
+function setHeader(title,canBack){
+  $('#hTitle').textContent=title;
+  const b=$('#hBack');b.innerHTML=ic('back');b.classList.toggle('gone',!canBack);
+  const g=$('#hGear');g.innerHTML=ic('gear');
+  const v=cur();g.setAttribute('aria-pressed',v.name==='settings'?'true':'false');
+  $('#hdr').classList.toggle('withback',canBack);
+}
+function setTabs(show,active){
+  const t=$('#tabs');t.classList.toggle('off',!show);
+  document.body.classList.toggle('hastabs',!!show);
+  t.innerHTML=TABS.map(x=>'<button data-act="navtab" data-tab="'+x[0]+'" class="'+(x[0]===active?'on':'')+'"'+(x[0]===active?' aria-current="page"':'')+'>'+ic(x[2])+'<span>'+x[1]+'</span></button>').join('');
+}
+
+function render(){
+  const v=cur();const main=$('#main');document.body.dataset.screen=v.name;
+  let title='長文リーディング',canBack=stack.length>1,tabsOn=false,active=null,html='',extra='';
+  switch(v.name){
+    case 'passages':title='長文リーディング';tabsOn=true;active='passages';html=passagesHTML();break;
+    case 'vocab':title='記録した語';tabsOn=true;active='vocab';html=vocabHTML(v);break;
+    case 'passage':{
+      const p=PB[v.id];
+      if(!p){stack=[{name:'passages'}];render();return;}
+      title=p.title;html=passageHTML(v,p);extra=playerBarHTML(v,p);break;
+    }
+    case 'settings':title='設定';html=settingsHTML();break;
+    default:stack=[{name:'passages'}];render();return;
+  }
+  setHeader(title,canBack);
+  setTabs(tabsOn,active);
+  main.innerHTML='<div class="scroll'+(tabsOn?'':' notab')+(extra?' hasplayer':'')+'" id="scr">'+html+'</div>'+extra;
+  if(v.name==='passage')afterRenderPassage(v,PB[v.id]);
+  if(v.name==='settings')refreshAudioStatusList();
+  if(v._scrollTo){const t=v._scrollTo;delete v._scrollTo;requestAnimationFrame(()=>scrollToSentence(t.si));}
+}
+
+/* ---------- 長文一覧 ---------- */
+function estimateMinutes(words){return Math.max(1,Math.ceil(words/(STORE.settings.wpm||150)));}
+function passagesHTML(){
+  if(DATA_STATE==='error')return '<div class="card"><div class="empty">長文を読み込めませんでした。通信を確認してもう一度開いてください。</div></div>';
+  if(DATA_STATE==='loading')return '<div class="card"><div class="empty">読み込み中…</div></div>';
+  if(DATA_STATE==='empty'||!PASSAGES.length)return '<div class="card"><div class="empty">長文はまだありません</div></div>';
+  let h='<div class="plist">';
+  PASSAGES.forEach(p=>{
+    const pr=STORE.progress[p.id];
+    const mins=estimateMinutes(p.words);
+    let status='<span class="pill">未読</span>';
+    if(pr&&pr.done){
+      const reads=Array.isArray(pr.reads)?pr.reads:[];
+      const last=reads.length?reads[reads.length-1]:null;
+      let extra='';
+      if(last&&last.sec!=null&&last.wpm!=null)extra=' ・ 前回 '+fmtClock(last.sec)+'（'+last.wpm+'語/分）';
+      status='<span class="pill donepill">'+ic('check','sm')+'読了</span><span class="sub">'+(reads.length>1?reads.length+'回':'')+esc(extra)+'</span>';
+    }
+    h+='<button class="pcard" data-act="open-passage" data-id="'+esc(p.id)+'"><span class="grow">'+
+      '<span class="t">'+esc(p.title)+'</span>'+
+      '<span class="meta"><span class="pill">'+esc(p.level||'')+'</span><span>'+p.words+'語</span><span>目安 '+mins+'分（'+(STORE.settings.wpm||150)+'語/分）</span></span>'+
+      '<span class="meta">'+status+'</span>'+
+      '</span><span class="chev">'+ic('chev')+'</span></button>';
+  });
+  return h+'</div>';
+}
+
+/* ---------- 記録した語 ---------- */
+function vocabPassageTitle(pid){const p=PB[pid];return p?p.title:'';}
+function vocabHTML(v){
+  const all=vocabList().sort((a,b)=>String(b.at||'').localeCompare(String(a.at||'')));
+  const filterPid=v.filter||'';
+  const vs=filterPid?all.filter(x=>x.pid===filterPid):all;
+  const pidsPresent=[...new Set(all.map(x=>x.pid))].filter(pid=>PB[pid]);
+  let h='';
+  if(pidsPresent.length){
+    h+='<div class="vfilt"><select id="vocabFilterSel">'+
+      '<option value=""'+(filterPid?'':' selected')+'>すべての長文</option>'+
+      pidsPresent.map(pid=>'<option value="'+esc(pid)+'"'+(filterPid===pid?' selected':'')+'>'+esc(vocabPassageTitle(pid))+'</option>').join('')+
+      '</select></div>';
+  }
+  if(!vs.length)return h+'<div class="card"><div class="empty">記録した語はありません</div></div>';
+  const groups=[];const gi={};
+  vs.forEach(x=>{const jp=jstParts(x.at);const gk=jp?jp.ymd:'';
+    if(!(gk in gi)){gi[gk]=groups.length;groups.push({ymd:gk,label:jp?jp.label:'日付なし（以前の記録）',items:[]});}
+    groups[gi[gk]].items.push(x);
+  });
+  h+='<div class="card">';
+  groups.forEach(g=>{
+    h+='<div class="vdate">'+esc(g.label)+'・'+g.items.length+'語</div>';
+    g.items.forEach(x=>{
+      const open=v.open===x.id;const jp=jstParts(x.at);
+      h+='<div class="vitem"><button class="vrow" data-act="vopen" data-id="'+esc(x.id)+'" aria-expanded="'+open+'"><span class="grow">'+
+        '<span class="t">'+esc(x.text)+'</span>'+
+        '<span class="sub">'+(x.kind==='phrase'?'<span class="pill acc">熟語</span>':(x.pos?'<span class="pill">'+esc(x.pos)+'</span>':''))+' '+esc(vocabPassageTitle(x.pid))+(jp?' ・ '+esc(jp.hm):'')+'</span>'+
+        '</span><span class="chev">'+ic('chev','sm')+'</span></button>';
+      if(open){
+        h+='<div class="vdet">';
+        h+='<div class="ja">'+esc(x.ja||'辞書に載っていません')+'</div>';
+        if(x.ctx)h+='<div class="ctx">'+highlightCtx(x.ctx,x.text)+'</div>';
+        h+='<div class="btns"><button class="btn ghost" data-act="vgoto" data-id="'+esc(x.id)+'">長文の該当箇所を開く</button><button class="btn line" data-act="vdel" data-id="'+esc(x.id)+'">'+ic('trash','sm')+'削除</button></div>';
+        h+='</div>';
+      }
+      h+='</div>';
+    });
+  });
+  return h+'</div>';
+}
+function highlightCtx(ctx,text){
+  const i=ctx.toLowerCase().indexOf(String(text).toLowerCase());
+  if(i<0)return esc(ctx);
+  return esc(ctx.slice(0,i))+'<mark>'+esc(ctx.slice(i,i+text.length))+'</mark>'+esc(ctx.slice(i+text.length));
+}
+
+/* ---------- 長文画面（読む / シャドーイング） ---------- */
+let PV=null;
+function ensurePV(pid){
+  if(!PV||PV.pid!==pid){
+    PV={pid:pid,openPara:new Set(),
+      timer:{running:false,startedAt:0,elapsedMs:0,everStarted:false},
+      shadow:{idx:0,info:null,loadToken:0,active:false,hlIndex:-1,gapTimer:0,raf:0,checking:false,showJa:false}};
+  }
+  return PV;
+}
+function passageHTML(v,p){
+  const pv=ensurePV(p.id);
+  const mode=v.mode||'read';
+  let h='<div class="modeseg"><div class="seg">'+
+    '<button data-act="pmode" data-m="read" class="'+(mode==='read'?'on':'')+'">読む</button>'+
+    '<button data-act="pmode" data-m="shadow" class="'+(mode==='shadow'?'on':'')+'">シャドーイング</button>'+
+    '</div></div>';
+  h+= mode==='shadow' ? shadowHTML(p,pv) : readHTML(p,pv);
+  return h;
+}
+function afterRenderPassage(v,p){
+  const mode=v.mode||'read';
+  if(mode==='shadow')shadowOnEnter(p,PV);
+  else shadowPauseIfAny();
+}
+
+/* ----- 読むタイマー ----- */
+function targetSecOf(p){return p.words/(STORE.settings.wpm||150)*60;}
+function startReadTimer(){
+  if(!PV)return;
+  PV.timer.running=true;PV.timer.everStarted=true;PV.timer.startedAt=Date.now()-PV.timer.elapsedMs;
+  rerenderKeep();
+}
+function pauseReadTimer(){
+  if(!PV||!PV.timer.running)return;
+  PV.timer.elapsedMs=Date.now()-PV.timer.startedAt;PV.timer.running=false;
+}
+function toggleReadTimer(){if(!PV)return;if(PV.timer.running){pauseReadTimer();rerenderKeep();}else startReadTimer();}
+function timerRowHTML(p,pv){
+  const t=pv.timer;
+  const elapsedMs=t.running?(Date.now()-t.startedAt):t.elapsedMs;
+  const elapsedSec=elapsedMs/1000;
+  const targetSec=targetSecOf(p);
+  const over=elapsedSec>targetSec;
+  let h='<div class="timerrow" id="timerRow">';
+  if(!t.everStarted){
+    h+='<div class="tline"><span>読書タイマー</span></div>';
+    h+='<div class="ctrls"><button class="btn primary" style="flex:1" data-act="read-start">'+ic('play','sm')+'読み始める</button>'+
+       '<button class="btn ghost" style="flex:1" data-act="read-finish">'+ic('check','sm')+'読み終えた</button></div>';
+  }else{
+    h+='<div class="tline"><span>経過 <span class="tval" id="timerVal">'+fmtClock(elapsedSec)+'</span> / 目安 '+fmtClock(targetSec)+'</span></div>';
+    h+='<div class="bar'+(over?' over':'')+'" id="timerBar"><i style="width:'+Math.min(100,elapsedSec/targetSec*100)+'%"></i></div>';
+    h+='<div class="ctrls"><button class="btn ghost" style="flex:1" data-act="read-toggle">'+(t.running?ic('pause','sm')+'一時停止':ic('play','sm')+'再開')+'</button>'+
+       '<button class="btn primary" style="flex:1" data-act="read-finish">'+ic('check','sm')+'読み終えた</button></div>';
+  }
+  return h+'</div>';
+}
+function updateTimerRow(){
+  const v=cur();if(v.name!=='passage'||(v.mode||'read')!=='read'||!PV)return;
+  const p=PB[v.id];if(!p)return;
+  const t=PV.timer;if(!t.everStarted)return;
+  const elapsedSec=(t.running?(Date.now()-t.startedAt):t.elapsedMs)/1000;
+  const targetSec=targetSecOf(p);
+  const val=$('#timerVal');if(val)val.textContent=fmtClock(elapsedSec);
+  const bar=$('#timerBar');
+  if(bar){bar.classList.toggle('over',elapsedSec>targetSec);const i=bar.querySelector('i');if(i)i.style.width=Math.min(100,elapsedSec/targetSec*100)+'%';}
+}
+async function handleReadFinish(){
+  const v=cur();const p=PB[v.id];if(!p||!PV)return;
+  if(!PV.timer.everStarted){
+    const ok=await ask('時間を計らずに読み終えたことにしますか？','読み終える',false,['経過時間とあなたの速さは記録されません。']);
+    if(!ok)return;
+    openFinishSheet(p,null);
+    return;
+  }
+  pauseReadTimer();
+  openFinishSheet(p,PV.timer.elapsedMs/1000);
+  rerenderKeep();
+}
+function openFinishSheet(p,elapsedSec){
+  const wpm=(elapsedSec&&elapsedSec>0)?Math.round(p.words/(elapsedSec/60)):null;
+  let body='';
+  if(elapsedSec==null){
+    body='<p class="sub">時間を記録しませんでした。</p>';
+  }else{
+    const diff=wpm-(STORE.settings.wpm||150);
+    body='<div class="stat"><span>経過時間</span><span>'+fmtClock(elapsedSec)+'</span></div>'+
+      '<div class="stat"><span>あなたの速さ</span><span>'+wpm+' 語/分</span></div>'+
+      '<div class="stat"><span>目安との差</span><span>'+(diff>=0?'+':'')+diff+' 語/分</span></div>';
+  }
+  showSheet('読み終えました',body+'<div class="btns" style="margin-top:14px"><button class="btn primary" style="grid-column:1/-1" data-act="read-commit" data-sec="'+(elapsedSec==null?'':elapsedSec)+'">記録して閉じる</button></div>');
+}
+function commitRead(sec){
+  const v=cur();const p=PB[v.id];if(!p)return;
+  const wpm=(sec!=null&&sec>0)?Math.round(p.words/(sec/60)):null;
+  const pr=STORE.progress[p.id]||(STORE.progress[p.id]={reads:[],done:false});
+  if(!Array.isArray(pr.reads))pr.reads=[];
+  pr.reads.push({at:new Date().toISOString(),sec:sec==null?null:Math.round(sec),wpm:wpm});
+  pr.done=true;
+  saveStore();
+  if(PV)PV.timer={running:false,startedAt:0,elapsedMs:0,everStarted:false};
+  closeSheet();
+  toast('読了を記録しました');
+  render();
+}
+
+/* ----- 読む本文 ----- */
+function readHTML(p,pv){
+  const vcount=vocabList().filter(x=>x.pid===p.id&&!STORE.del[x.id]).length;
+  let h=timerRowHTML(p,pv);
+  h+='<button class="vcountbtn" data-act="open-passage-vocab"><span class="grow">この長文の記録</span><b>'+vcount+'</b>'+ic('chev','sm')+'</button>';
+  const allOpenNow=p.paragraphs.length>0&&p.paragraphs.every((_,pi)=>pv.openPara.has(pi));
+  h+='<div class="jabar"><button class="btn ghost" data-act="toggle-all-ja">'+ic('translate','sm')+(allOpenNow?'訳をすべて閉じる':'訳をすべて開く')+'</button></div>';
+  p.paragraphs.forEach((para,pi)=>{
+    const open=pv.openPara.has(pi);
+    h+='<div class="para" data-pi="'+pi+'"><p class="en">'+(para.s||[]).map(s=>sentenceHTML(p,s)).join(' ')+
+      ' <button class="jabtn" data-act="toggle-ja" data-pi="'+pi+'">'+ic('translate','sm')+'訳</button></p>';
+    h+='<div class="ja"'+(open?'':' hidden')+'>'+esc(para.ja||'')+'</div></div>';
+  });
+  h+='<div class="finishrow"><button class="btn primary" data-act="read-finish">'+ic('check','sm')+'読み終えた</button></div>';
+  return h;
+}
+function sentenceHTML(p,s){
+  const toks=s.toks;
+  const noted=vocabList().filter(x=>!STORE.del[x.id]&&x.pid===p.id&&x.si===s.i&&x.wf!=null&&x.wt!=null);
+  const gl=s.gl||[];
+  const glAt=k=>gl.some(e=>k>=e.f&&k<=e.t);
+  const glGap=k=>gl.some(e=>k>e.f&&k<=e.t);
+  const notedAt=k=>noted.some(e=>k>=e.wf&&k<=e.wt);
+  const notedGap=k=>noted.some(e=>k>e.wf&&k<=e.wt);
+  let h='<span class="sent" data-si="'+s.i+'">';
+  toks.forEach((t,k)=>{
+    if(k>0){
+      let cls='sp';
+      if(notedGap(k))cls+=' noted';else if(glGap(k))cls+=' gl';
+      h+='<span class="'+cls+'" data-si="'+s.i+'"> </span>';
+    }
+    let cls='w';
+    if(notedAt(k))cls+=' noted';else if(glAt(k))cls+=' gl';
+    h+='<span class="'+cls+'" data-s="'+s.i+'" data-k="'+k+'">'+esc(t)+'</span>';
+  });
+  return h+'</span>';
+}
+function scrollToSentence(si){
+  const el=document.querySelector('.sent[data-si="'+si+'"]');
+  if(!el)return;
+  el.scrollIntoView({block:'center'});
+  el.classList.add('flashsent');
+  setTimeout(()=>el.classList.remove('flashsent'),1600);
+}
+function openPassageVocabSheet(pid){
+  const items=vocabList().filter(x=>!STORE.del[x.id]&&x.pid===pid).sort((a,b)=>a.si-b.si);
+  let body='';
+  if(!items.length)body='<div class="empty">記録した語はありません</div>';
+  else body='<div>'+items.map(x=>'<div class="vitem"><div class="vrow"><span class="grow"><span class="t">'+esc(x.text)+'</span><span class="sub">'+(x.kind==='phrase'?'熟語':esc(x.pos||''))+' ・ '+esc(x.ja||'辞書に載っていません')+'</span></span></div></div>').join('')+'</div>';
+  showSheet('この長文の記録',body);
+}
+
+/* ---------- 汎用ボトムシート ---------- */
+function showSheet(title,bodyHtml){
+  const el=$('#sheet');
+  el.innerHTML='<div class="overlay" id="sheetOverlay"><div class="sheetbox"><div class="sheet-h"><span></span><h2>'+esc(title)+'</h2>'+
+    '<button class="hbtn" data-act="sheet-close" aria-label="閉じる">'+ic('x')+'</button></div><div class="sheetbody">'+bodyHtml+'</div></div></div>';
+  el.hidden=false;
+}
+function closeSheet(){
+  const el=$('#sheet');if(el.hidden)return;
+  el.hidden=true;el.innerHTML='';
+  const sel=window.getSelection&&window.getSelection();if(sel)sel.removeAllRanges();
+}
+
+/* ---------- 辞書カード・語の選択 ---------- */
+let SEL=null;/* {pid,si,f,t} */
+function vocabId(pid,text){return pid+'|'+normText(text);}
+function applySelMarks(){
+  document.querySelectorAll('.w.sel,.sp.ph,.w.ph').forEach(el=>el.classList.remove('sel','ph'));
+  if(!SEL)return;
+  document.querySelectorAll('.w[data-s="'+SEL.si+'"],.sp[data-si="'+SEL.si+'"]').forEach(el=>{
+    const isWord=el.classList.contains('w');
+    const k=isWord?Number(el.dataset.k):null;
+    if(isWord){
+      if(k===SEL.f&&k===SEL.t)el.classList.add('sel');
+      else if(k>=SEL.f&&k<=SEL.t)el.classList.add('ph');
+    }
+  });
+}
+function closeCard(){
+  const c=$('#card');if(c){c.hidden=true;c.innerHTML='';}
+  SEL=null;applySelMarks();
+}
+/* タップでの選択: 隣接語で拡張、端の語の再タップで縮小。範囲は同じ文の中だけ */
+function wordTapSelect(pid,si,k){
+  if(SEL&&SEL.pid===pid&&SEL.si===si){
+    if(k===SEL.f&&k===SEL.t){SEL=null;closeCard();return;}
+    if(k===SEL.f-1){SEL.f=k;}
+    else if(k===SEL.t+1){SEL.t=k;}
+    else if(k===SEL.f){if(SEL.f<SEL.t)SEL.f++;else{SEL=null;closeCard();return;}}
+    else if(k===SEL.t){if(SEL.t>SEL.f)SEL.t--;else{SEL=null;closeCard();return;}}
+    else{SEL={pid:pid,si:si,f:k,t:k};}
+  }else{
+    SEL={pid:pid,si:si,f:k,t:k};
+  }
+  applySelMarks();
+  openDictCard();
+}
+function openDictCard(){
+  if(!SEL)return;
+  const p=PB[SEL.pid];if(!p)return;
+  const s=p.sentBySi[SEL.si];if(!s)return;
+  const toks=s.toks.slice(SEL.f,SEL.t+1);
+  const rawJoin=toks.join(' ');
+  const text=stripEdgePunct(rawJoin)||rawJoin;
+  const kind=SEL.f===SEL.t?'word':'phrase';
+  const entry=findEntry(p,s,SEL.f,SEL.t);
+  const id=vocabId(p.id,text);
+  const recorded=!!STORE.vocab[id];
+  const pos=entry?entry.pos:'';
+  const ja=entry?entry.ja:'';
+  const ipa=entry?entry.ipa:'';
+  let h='<button class="x" data-act="close-card" aria-label="閉じる">'+ic('x','sm')+'</button>';
+  h+='<div class="blk"><div class="hw"><span>'+esc(text)+'</span>'+(pos?'<span class="pill">'+esc(pos)+'</span>':'')+(ipa?'<span class="ipa">'+esc(ipa)+'</span>':'')+'</div>';
+  h+='<div class="ctx">'+esc(s.en)+'</div>';
+  if(ja)h+='<div class="ja">'+esc(ja)+'</div>';
+  else h+='<div class="nt">辞書に載っていません</div>';
+  h+='<div class="acts">';
+  if(!ja)h+='<a class="ext" href="'+WEBLIO+encodeURIComponent(text)+'" target="_blank" rel="noopener">'+ic('ext','sm')+'Weblioで調べる</a>';
+  h+='<button class="btn'+(recorded?' primary':' ghost')+'" data-act="toggle-vocab" data-id="'+esc(id)+'">'+ic(recorded?'check':'book','sm')+(recorded?'記録済み／取り消す':'分からなかった')+'</button>';
+  h+='<button class="btn ghost" data-act="dict-listen">'+ic('sound','sm')+'聞く</button>';
+  h+='</div></div>';
+  const phrases=glOverlaps(s,SEL.f,SEL.t);
+  phrases.forEach(ph=>{
+    const g=p.glossary[ph.g]||{};
+    h+='<div class="blk"><div class="hw"><span class="tag">熟語</span><span>'+esc(g.term||'')+'</span></div>'+
+      '<div class="ja">'+esc(g.ja||'')+'</div>'+
+      '<div class="acts"><button class="btn ghost" data-act="extend-phrase" data-f="'+ph.f+'" data-t="'+ph.t+'">この熟語として選ぶ</button></div></div>';
+  });
+  const c=$('#card');c.innerHTML=h;c.hidden=false;
+  c._ctx={pid:p.id,si:s.i,f:SEL.f,t:SEL.t,text:text,kind:kind,pos:pos,ja:ja,ctx:s.en};
+  ensureSelVisible();
+}
+/* 選択した語（と前後の語）が辞書カードに隠れないように、本文をスクロールして見える位置へ動かす */
+function ensureSelVisible(){
+  if(!SEL)return;
+  const c=$('#card');const scr=$('#scr');
+  if(!c||c.hidden||!scr)return;
+  const w=document.querySelector('.w[data-s="'+SEL.si+'"][data-k="'+SEL.t+'"]')||document.querySelector('.w[data-s="'+SEL.si+'"][data-k="'+SEL.f+'"]');
+  if(!w)return;
+  const wr=w.getBoundingClientRect(),cr=c.getBoundingClientRect(),sr=scr.getBoundingClientRect();
+  const safeBottom=cr.top-14, safeTop=sr.top+14;
+  if(wr.bottom>safeBottom){
+    scr.scrollTop+=(wr.bottom-safeBottom);
+  }else if(wr.top<safeTop){
+    scr.scrollTop-=(safeTop-wr.top);
+  }
+}
+
+/* ---------- シャドーイング画面 ---------- */
+function playerBarHTML(v,p){
+  if(v.name!=='passage'||(v.mode||'read')!=='shadow')return '';
+  const rate=STORE.settings.rate||1.0;
+  let h='<div class="splayer" id="splayer"><div class="splayer-in">';
+  h+='<div class="status" id="shStatus" role="status"></div>';
+  h+='<div class="squick">'+
+    '<button class="schip" id="shSpeedChip" data-act="shadow-speed-menu">'+ic('clock','sm')+'<span id="shSpeedLabel">'+rate.toFixed(1)+'倍</span></button>'+
+    '<button class="schip" id="shRepeatChip" data-act="shadow-toggle-repeat" aria-pressed="'+(!!STORE.settings.repeat)+'">'+ic('repeat','sm')+'<span>リピート</span></button>'+
+    '<button class="schip" id="shContChip" data-act="shadow-toggle-cont" aria-pressed="'+(!!STORE.settings.cont)+'">'+ic('cont','sm')+'<span>連続</span></button>'+
+    '</div>';
+  h+='<div class="stransport">'+
+    '<button class="stbtn" id="shPrev" data-act="shadow-prev" aria-label="前の文">'+ic('prev')+'</button>'+
+    '<button class="splay" id="shPlay" data-act="shadow-playpause" aria-label="再生" disabled>'+ic('play')+'</button>'+
+    '<button class="stbtn" id="shNext" data-act="shadow-next" aria-label="次の文">'+ic('next')+'</button>'+
+    '</div></div></div>';
+  return h;
+}
+function shadowHTML(p,pv){
+  const sh=pv.shadow;
+  let h='<div class="row" style="justify-content:space-between;margin-bottom:10px;gap:8px">'+
+    '<button class="btn ghost" data-act="toggle-shadow-ja" aria-pressed="'+(!!sh.showJa)+'">'+ic('translate','sm')+(sh.showJa?'訳を隠す':'訳を表示')+'</button>'+
+    '<button class="btn ghost" id="saveAudioBtn" data-act="save-audio">'+ic('download','sm')+'音声を端末に保存</button>'+
+    '</div><div id="saveAudioRow" class="saverow" hidden></div>';
+  p.paragraphs.forEach((para,pi)=>{
+    (para.s||[]).forEach(s=>{h+=shadowRowHTML(p,s,pi,sh);});
+  });
+  return h;
+}
+function shadowRowHTML(p,s,pi,sh){
+  const isFirst=p.firstSiOfPara[pi]===s.i;
+  const isCur=sh.idx===s.i;
+  let h='<div class="srow'+(isCur?' cur':'')+'" data-si="'+s.i+'">';
+  h+='<span class="no">'+(s.i+1)+'</span>';
+  h+='<button class="playrow" data-act="shadow-row-play" data-si="'+s.i+'" aria-label="この文を再生">'+ic((isCur&&sh.active)?'pause':'play','sm')+'</button>';
+  h+='<div class="body"><p class="en">'+sentenceHTML(p,s)+'</p>';
+  if(sh.showJa&&isFirst)h+='<div class="ja">'+esc((p.paragraphs[pi]&&p.paragraphs[pi].ja)||'')+'</div>';
+  h+='</div></div>';
+  return h;
+}
+function syncShadowRows(sh){
+  document.querySelectorAll('.srow').forEach(el=>{
+    const si=Number(el.dataset.si);
+    const isCur=si===sh.idx;
+    el.classList.toggle('cur',isCur);
+    const btn=el.querySelector('.playrow');
+    if(btn)btn.innerHTML=ic((isCur&&sh.active)?'pause':'play','sm');
+  });
+}
+function renderShadowPlayerState(p,sh){
+  if(!p||!sh)return;
+  syncShadowRows(sh);
+  const playBtn=$('#shPlay');
+  if(playBtn){playBtn.disabled=!sh.info;playBtn.innerHTML=ic(sh.active?'pause':'play');playBtn.setAttribute('aria-label',sh.active?'一時停止':'再生');}
+  const prevBtn=$('#shPrev');if(prevBtn)prevBtn.disabled=sh.idx<=0;
+  const nextBtn=$('#shNext');if(nextBtn)nextBtn.disabled=sh.idx>=p.sentences-1;
+  const label=$('#shSpeedLabel');if(label)label.textContent=(STORE.settings.rate||1.0).toFixed(1)+'倍';
+  const rep=$('#shRepeatChip');if(rep)rep.setAttribute('aria-pressed',String(!!STORE.settings.repeat));
+  const cont=$('#shContChip');if(cont)cont.setAttribute('aria-pressed',String(!!STORE.settings.cont));
+}
+function setShStatus(msg,warn){
+  const el=$('#shStatus');if(!el)return;
+  el.textContent=msg||'';el.classList.toggle('warn',!!warn);
+}
+function shadowOnEnter(p,pv){
+  const sh=pv.shadow;
+  renderShadowPlayerState(p,sh);
+  if(!sh._loadedOnce){sh._loadedOnce=true;shadowLoadSentence(p,sh.idx,false);}
+  refreshSaveAudioButton(p);
+}
+function shadowPauseIfAny(){
+  if(PV&&PV.shadow&&PV.shadow.active)shadowPause();
+}
+
+/* ---------- 音声エンジン ---------- */
+const AUD=$('#audio');
+const audioInfoCache=new Map();
+let CLIP_PLAYING=false,CLIP_TIMER=0;
+function checkAudio(pid,si){
+  const key=pid+'|'+si;
+  if(audioInfoCache.has(key))return audioInfoCache.get(key);
+  const base='audio/'+encodeURIComponent(pid)+'/'+pad3(si);
+  const p=fetch(base+'.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(data=>{
+    if(!data||!Array.isArray(data.words))return null;
+    const words=data.words.map(w=>({text:String(w&&w.text==null?'':w.text),start:Number(w&&w.start)||0,end:Number(w&&w.end)||0}));
+    return {src:base+'.mp3',duration:Number(data.duration)||0,words:words};
+  }).catch(()=>null);
+  audioInfoCache.set(key,p);
+  return p;
+}
+function detachAudioSrc(){if(AUD.getAttribute('src')){AUD.removeAttribute('src');try{AUD.load();}catch(e){}}}
+function applyShadowRate(){try{AUD.defaultPlaybackRate=STORE.settings.rate||1;AUD.playbackRate=STORE.settings.rate||1;}catch(e){}}
+function clearGap(){if(PV&&PV.shadow&&PV.shadow.gapTimer){clearTimeout(PV.shadow.gapTimer);PV.shadow.gapTimer=0;}}
+function stopRaf(){if(PV&&PV.shadow&&PV.shadow.raf){cancelAnimationFrame(PV.shadow.raf);PV.shadow.raf=0;}}
+function currentWordIndex(words,t){
+  if(!words||!words.length||t<words[0].start)return -1;
+  let lo=0,hi=words.length-1,ans=-1;
+  while(lo<=hi){const mid=(lo+hi)>>1;if(words[mid].start<=t){ans=mid;lo=mid+1;}else hi=mid-1;}
+  return ans;
+}
+function setShadowHighlight(i){
+  const sh=PV&&PV.shadow;if(!sh||i===sh.hlIndex)return;
+  document.querySelectorAll('.w.hl').forEach(e=>e.classList.remove('hl'));
+  if(i>=0){const el=document.querySelector('.srow[data-si="'+sh.idx+'"] .w[data-k="'+i+'"]');if(el)el.classList.add('hl');}
+  sh.hlIndex=i;
+}
+function tickShadow(){
+  const sh=PV&&PV.shadow;if(!sh||!sh.info){return;}
+  if(!CLIP_PLAYING){if(AUD.ended)setShadowHighlight(-1);else setShadowHighlight(currentWordIndex(sh.info.words,AUD.currentTime));}
+  sh.raf=requestAnimationFrame(tickShadow);
+}
+function startShadowRaf(){const sh=PV&&PV.shadow;if(sh&&!sh.raf)sh.raf=requestAnimationFrame(tickShadow);}
+function shadowLoadSentence(p,idx,autoplay){
+  if(!PV||idx<0||idx>=p.sentences)return;
+  const sh=PV.shadow;
+  clearGap();stopRaf();
+  try{AUD.pause();}catch(e){}
+  sh.idx=idx;sh.info=null;sh.hlIndex=-1;sh.checking=true;
+  renderShadowPlayerState(p,sh);
+  setShStatus('音声を確認しています',false);
+  const token=++sh.loadToken;
+  detachAudioSrc();
+  checkAudio(p.id,idx).then(info=>{
+    if(token!==sh.loadToken)return;
+    sh.checking=false;
+    if(!info){
+      sh.active=false;
+      setShStatus('音声が読み込めません。通信を確認してください',true);
+      renderShadowPlayerState(p,sh);
+      return;
+    }
+    sh.info=info;
+    AUD.src=info.src;
+    applyShadowRate();
+    setShStatus('',false);
+    renderShadowPlayerState(p,sh);
+    scrollCurrentShadowRowIntoView();
+    if(autoplay)shadowPlayAudio();else{sh.active=false;renderShadowPlayerState(p,sh);}
+  });
+  if(idx+1<p.sentences)checkAudio(p.id,idx+1);
+}
+function scrollCurrentShadowRowIntoView(){
+  const sh=PV&&PV.shadow;if(!sh)return;
+  const el=document.querySelector('.srow[data-si="'+sh.idx+'"]');
+  if(el)el.scrollIntoView({block:'center'});
+}
+function shadowPlayAudio(){
+  const sh=PV&&PV.shadow;const p=PV&&PB[PV.pid];if(!sh||!sh.info||!p)return;
+  clearGap();applyShadowRate();
+  if(AUD.ended||(AUD.duration&&AUD.currentTime>=AUD.duration-0.02)){try{AUD.currentTime=0;}catch(e){}}
+  sh.active=true;renderShadowPlayerState(p,sh);
+  let pr;try{pr=AUD.play();}catch(e){shadowPlayFail(e);return;}
+  if(pr&&typeof pr.catch==='function')pr.catch(shadowPlayFail);
+}
+function shadowPlayFail(err){
+  if(err&&err.name==='AbortError')return;
+  const sh=PV&&PV.shadow;const p=PV&&PB[PV.pid];if(!sh)return;
+  sh.active=false;renderShadowPlayerState(p,sh);
+  setShStatus(err&&err.name==='NotAllowedError'?'もう一度再生ボタンを押してください':'音声を再生できませんでした',true);
+}
+function shadowPause(){
+  const sh=PV&&PV.shadow;if(!sh)return;
+  sh.active=false;clearGap();try{AUD.pause();}catch(e){}
+  renderShadowPlayerState(PB[PV.pid],sh);
+}
+function shadowPlayPause(){
+  const sh=PV&&PV.shadow;if(!sh||!sh.info)return;
+  if(sh.active)shadowPause();else shadowPlayAudio();
+}
+function shadowPrev(){const p=PB[PV.pid];const sh=PV.shadow;if(p&&sh.idx>0)shadowLoadSentence(p,sh.idx-1,sh.active);}
+function shadowNext(){const p=PB[PV.pid];const sh=PV.shadow;if(p&&sh.idx<p.sentences-1)shadowLoadSentence(p,sh.idx+1,sh.active);}
+function shadowRowPlay(si){const p=PB[PV.pid];if(p)shadowLoadSentence(p,si,true);}
+AUD.addEventListener('play',()=>{if(!CLIP_PLAYING)startShadowRaf();});
+AUD.addEventListener('pause',()=>{if(!CLIP_PLAYING)stopRaf();});
+AUD.addEventListener('ended',()=>{
+  if(CLIP_PLAYING)return;
+  stopRaf();setShadowHighlight(-1);
+  const sh=PV&&PV.shadow;const p=PV&&PB[PV.pid];
+  if(!sh||!sh.active||!p)return;
+  if(STORE.settings.repeat){
+    sh.gapTimer=setTimeout(()=>{sh.gapTimer=0;if(!sh.active)return;try{AUD.currentTime=0;}catch(e){}shadowPlayAudio();},GAP_MS);
+  }else if(STORE.settings.cont&&sh.idx<p.sentences-1){
+    sh.gapTimer=setTimeout(()=>{sh.gapTimer=0;if(!sh.active)return;shadowLoadSentence(p,sh.idx+1,true);},GAP_MS);
+  }else{
+    sh.active=false;renderShadowPlayerState(p,sh);
+  }
+});
+AUD.addEventListener('error',()=>{
+  if(CLIP_PLAYING)return;
+  const sh=PV&&PV.shadow;if(!sh||!AUD.getAttribute('src')||!sh.info)return;
+  const p=PB[PV.pid];
+  audioInfoCache.set(PV.pid+'|'+sh.idx,Promise.resolve(null));
+  sh.info=null;sh.active=false;
+  setShStatus('音声が読み込めません。通信を確認してください',true);
+  renderShadowPlayerState(p,sh);
+});
+
+/* ---------- 辞書カードの「聞く」(クリップ再生) ---------- */
+function playClip(pid,si,wf,wt){
+  checkAudio(pid,si).then(info=>{
+    if(!info||!info.words[wf]||!info.words[wt]){toast('音声が見つかりません');return;}
+    const start=info.words[wf].start;let end=info.words[wt].end;if(!(end>start))end=start+0.3;
+    if(PV&&PV.shadow&&PV.shadow.active)shadowPause();
+    clearTimeout(CLIP_TIMER);CLIP_PLAYING=true;stopRaf();
+    try{AUD.pause();}catch(e){}
+    if(!AUD.src||AUD.src.indexOf(info.src)<0)AUD.src=info.src;
+    try{AUD.playbackRate=1;}catch(e){}
+    const onReady=()=>{
+      AUD.removeEventListener('loadedmetadata',onReady);
+      try{AUD.currentTime=start;}catch(e){}
+      const pr=AUD.play();if(pr&&typeof pr.catch==='function')pr.catch(()=>{stopClip();});
+    };
+    if(AUD.readyState>=1)onReady();else AUD.addEventListener('loadedmetadata',onReady);
+    CLIP_TIMER=setTimeout(stopClip,((end-start))*1000+800);
+    const checker=()=>{
+      if(!CLIP_PLAYING)return;
+      if(AUD.currentTime>=end-0.02){stopClip();return;}
+      requestAnimationFrame(checker);
+    };
+    requestAnimationFrame(checker);
+  });
+}
+function stopClip(){
+  if(!CLIP_PLAYING)return;
+  CLIP_PLAYING=false;clearTimeout(CLIP_TIMER);
+  try{AUD.pause();}catch(e){}
+}
+
+/* ---------- 音声を端末に保存 ---------- */
+async function audioSavedCount(pid){
+  if(!window.caches)return 0;
+  try{
+    const cache=await caches.open('longread-audio-v1');
+    const keys=await cache.keys();
+    return keys.filter(r=>r.url.indexOf('/audio/'+encodeURIComponent(pid)+'/')>=0).length;
+  }catch(e){return 0;}
+}
+async function refreshSaveAudioButton(p){
+  const n=await audioSavedCount(p.id);
+  const btn=$('#saveAudioBtn');if(!btn)return;
+  if(n>=p.sentences*2){btn.disabled=true;btn.innerHTML=ic('check','sm')+'保存済み';}
+}
+async function saveAudioForPassage(pid){
+  const p=PB[pid];if(!p)return;
+  if(!window.caches){toast('この端末では保存できません');return;}
+  const btn=$('#saveAudioBtn');const row=$('#saveAudioRow');
+  if(btn)btn.disabled=true;
+  if(row){row.hidden=false;row.innerHTML='<div class="sub">保存しています… 0 / '+p.sentences+'</div><div class="bar pbar"><i style="width:0%"></i></div>';}
+  const cache=await caches.open('longread-audio-v1');
+  for(let i=0;i<p.sentences;i++){
+    const base='audio/'+encodeURIComponent(pid)+'/'+pad3(i);
+    for(const ext of ['.json','.mp3']){
+      try{
+        const url=base+ext;
+        const has=await cache.match(url);
+        if(!has){const res=await fetch(url,{cache:'no-cache'});if(res.ok)await cache.put(url,res);}
+      }catch(e){/* このファイルは飛ばして続ける */}
+    }
+    if(row){const pct=Math.round((i+1)/p.sentences*100);row.innerHTML='<div class="sub">保存しています… '+(i+1)+' / '+p.sentences+'</div><div class="bar pbar"><i style="width:'+pct+'%"></i></div>';}
+  }
+  if(row)row.innerHTML='<div class="sub">保存済み</div>';
+  if(btn){btn.disabled=false;btn.innerHTML=ic('check','sm')+'保存済み';}
+  toast('音声を端末に保存しました');
+}
+
+/* ---------- 設定画面 ---------- */
+function segHTML(k,opts){
+  return '<div class="seg">'+opts.map(o=>'<button data-act="settings-set" data-k="'+k+'" data-v="'+o[0]+'" class="'+(STORE.settings[k]===o[0]?'on':'')+'">'+o[1]+'</button>').join('')+'</div>';
+}
+function settingsHTML(){
+  const s=STORE.settings;
+  let h='<div class="card">';
+  h+='<div class="set"><div class="lbl">読む速さ（目安の基準）</div><div class="stepper">'+
+    '<button class="sbtn" data-act="wpm-step" data-d="-10" aria-label="遅くする">'+ic('minus')+'</button>'+
+    '<span class="sval">'+s.wpm+' 語/分</span>'+
+    '<button class="sbtn" data-act="wpm-step" data-d="10" aria-label="速くする">'+ic('plus')+'</button>'+
+    '</div></div>';
+  h+='<div class="set"><div class="lbl">文字サイズ</div>'+segHTML('fs',[['s','小'],['m','中'],['l','大']])+'</div>';
+  h+='<div class="set"><div class="lbl">テーマ</div>'+segHTML('theme',[['auto','自動'],['light','ライト'],['dark','ダーク']])+'</div>';
+  h+='</div><div class="card"><div class="set"><div class="lbl">シャドーイング既定の速度</div><div class="rates">'+
+    RATES.map(r=>'<button class="rate'+(s.rate===r?' on':'')+'" data-act="settings-rate" data-r="'+r+'">'+r.toFixed(1)+'</button>').join('')+
+    '</div></div></div>';
+  h+='<div class="card"><h2>'+ic('download','sm')+'<span>音声の端末保存</span></h2><div id="audioStatusList"><div class="sub">確認中…</div></div></div>';
+  h+='<div class="ver">'+APP_VERSION+'</div>';
+  return h;
+}
+async function refreshAudioStatusList(){
+  if(!$('#audioStatusList'))return;
+  if(!PASSAGES.length){const el=$('#audioStatusList');if(el)el.innerHTML='<div class="sub">長文がありません</div>';return;}
+  const rows=await Promise.all(PASSAGES.map(async p=>{
+    const n=await audioSavedCount(p.id);
+    const label=n>=p.sentences*2?'保存済み':(n>0?'一部保存済み':'未保存');
+    return '<div class="stat"><span>'+esc(p.title)+'</span><span>'+label+'</span></div>';
+  }));
+  const el=$('#audioStatusList');if(el)el.innerHTML=rows.join('');
+}
+
+/* ---------- 長押し＋ドラッグでの熟語範囲選択 ---------- */
+let LP={timer:null,armed:false,pid:null,si:null,anchorK:null,startX:0,startY:0,fired:false};
+let LP_SUPPRESS=false,LP_SUPPRESS_T=null;
+document.addEventListener('pointerdown',e=>{
+  if(LP.timer){clearTimeout(LP.timer);LP.timer=null;}
+  LP.armed=false;
+  const w=e.target&&e.target.closest?e.target.closest('.w'):null;
+  if(!w)return;
+  const v=cur();if(v.name!=='passage')return;
+  LP.startX=e.clientX;LP.startY=e.clientY;
+  LP.pid=v.id;LP.si=Number(w.dataset.s);LP.anchorK=Number(w.dataset.k);
+  LP.timer=setTimeout(()=>{
+    LP.timer=null;LP.armed=true;LP.fired=true;
+    SEL={pid:LP.pid,si:LP.si,f:LP.anchorK,t:LP.anchorK};
+    applySelMarks();
+  },350);
+});
+document.addEventListener('pointermove',e=>{
+  if(LP.timer&&!LP.armed){
+    if(Math.hypot(e.clientX-LP.startX,e.clientY-LP.startY)>10){clearTimeout(LP.timer);LP.timer=null;}
+    return;
+  }
+  if(!LP.armed)return;
+  const el=document.elementFromPoint?document.elementFromPoint(e.clientX,e.clientY):null;
+  const w=el&&el.closest?el.closest('.w'):null;
+  if(!w||Number(w.dataset.s)!==LP.si)return;
+  const k=Number(w.dataset.k);
+  SEL={pid:LP.pid,si:LP.si,f:Math.min(LP.anchorK,k),t:Math.max(LP.anchorK,k)};
+  applySelMarks();
+});
+document.addEventListener('pointerup',()=>{
+  if(LP.timer){clearTimeout(LP.timer);LP.timer=null;}
+  if(LP.armed){
+    LP.armed=false;
+    openDictCard();
+    LP_SUPPRESS=true;clearTimeout(LP_SUPPRESS_T);LP_SUPPRESS_T=setTimeout(()=>{LP_SUPPRESS=false;},400);
+  }
+  LP.fired=false;
+});
+document.addEventListener('pointercancel',()=>{
+  if(LP.timer){clearTimeout(LP.timer);LP.timer=null;}
+  LP.armed=false;LP.fired=false;
+});
+/* 長押し成立後のみ touchmove を抑止してスクロールを止める（通常のスクロールは妨げない） */
+document.addEventListener('touchmove',e=>{if(LP.armed)e.preventDefault();},{passive:false});
+
+/* ---------- イベントディスパッチャ ---------- */
+document.addEventListener('change',e=>{
+  if(e.target&&e.target.id==='vocabFilterSel'){const v=cur();rerenderKeep(Object.assign({},v,{filter:e.target.value}));}
+});
+document.addEventListener('click',async e=>{
+  if(LP_SUPPRESS){LP_SUPPRESS=false;return;}
+  const w=e.target.closest&&e.target.closest('.w');
+  if(w&&!e.target.closest('#card')){
+    const v=cur();
+    if(v.name==='passage'){wordTapSelect(v.id,Number(w.dataset.s),Number(w.dataset.k));return;}
+  }
+  if(e.target.id==='sheetOverlay'){closeSheet();return;}
+  const card=$('#card');
+  if(!card.hidden&&!e.target.closest('#card')&&!w){closeCard();}
+  const a=e.target.closest('[data-act]');
+  if(!a)return;
+  const act=a.dataset.act;
+  const v=cur();
+  switch(act){
+    case 'back':back();break;
+    case 'settings':if(v.name!=='settings')go({name:'settings'});break;
+    case 'navtab':tab(a.dataset.tab);break;
+    case 'open-passage':go({name:'passage',id:a.dataset.id,mode:'read'});break;
+    case 'open-passage-vocab':openPassageVocabSheet(v.id);break;
+    case 'pmode':{
+      const m=a.dataset.m;if(v.name!=='passage'||(v.mode||'read')===m)break;
+      if((v.mode||'read')==='read')pauseReadTimer();else shadowPauseIfAny();
+      closeCard();stack[stack.length-1]=Object.assign({},v,{mode:m});render();break;}
+    case 'toggle-all-ja':{
+      const p=PB[v.id];if(!p||!PV)break;
+      const allOpen=p.paragraphs.length>0&&p.paragraphs.every((_,pi)=>PV.openPara.has(pi));
+      if(allOpen)PV.openPara.clear();else p.paragraphs.forEach((_,pi)=>PV.openPara.add(pi));
+      rerenderKeep();break;}
+    case 'toggle-ja':{const pi=Number(a.dataset.pi);if(!PV)break;if(PV.openPara.has(pi))PV.openPara.delete(pi);else PV.openPara.add(pi);rerenderKeep();break;}
+    case 'read-start':startReadTimer();break;
+    case 'read-toggle':toggleReadTimer();break;
+    case 'read-finish':handleReadFinish();break;
+    case 'read-commit':{const sa=a.dataset.sec;commitRead(sa===''?null:Number(sa));break;}
+    case 'sheet-close':closeSheet();break;
+    case 'close-card':closeCard();break;
+    case 'toggle-vocab':{
+      const id=a.dataset.id;const ctx=card._ctx;
+      if(STORE.vocab[id]){removeVocab(id);toast('記録を取り消しました');}
+      else if(ctx){upsertVocab(id,{text:ctx.text,kind:ctx.kind,pos:ctx.pos,ja:ctx.ja,pid:ctx.pid,si:ctx.si,ctx:ctx.ctx,wf:ctx.f,wt:ctx.t});toast('記録しました');}
+      const y=$('#scr')?$('#scr').scrollTop:0;
+      render();
+      const z=$('#scr');if(z)z.scrollTop=y;
+      if(ctx){SEL={pid:ctx.pid,si:ctx.si,f:ctx.f,t:ctx.t};applySelMarks();openDictCard();}
+      break;}
+    case 'dict-listen':{const ctx=card._ctx;if(ctx)playClip(ctx.pid,ctx.si,ctx.f,ctx.t);break;}
+    case 'extend-phrase':{if(!SEL)break;SEL.f=Number(a.dataset.f);SEL.t=Number(a.dataset.t);applySelMarks();openDictCard();break;}
+    case 'vopen':rerenderKeep(Object.assign({},v,{open:v.open===a.dataset.id?null:a.dataset.id}));break;
+    case 'vgoto':{const x=STORE.vocab[a.dataset.id];if(!x)break;go({name:'passage',id:x.pid,mode:'read',_scrollTo:{si:x.si}});break;}
+    case 'vdel':{
+      const id=a.dataset.id;
+      const ok=await ask('この記録を削除しますか？','削除する',true);
+      if(!ok)break;
+      removeVocab(id);toast('削除しました');
+      rerenderKeep(Object.assign({},v,{open:null}));break;}
+    case 'toggle-shadow-ja':{if(!PV)break;PV.shadow.showJa=!PV.shadow.showJa;rerenderKeep();break;}
+    case 'save-audio':saveAudioForPassage(v.id);break;
+    case 'shadow-speed-menu':showSheet('速度','<div class="rates">'+RATES.map(r=>'<button class="rate'+(STORE.settings.rate===r?' on':'')+'" data-act="shadow-set-rate" data-r="'+r+'">'+r.toFixed(1)+'</button>').join('')+'</div>');break;
+    case 'shadow-set-rate':STORE.settings.rate=Number(a.dataset.r);saveStore();applyShadowRate();closeSheet();renderShadowPlayerState(PB[v.id],PV&&PV.shadow);break;
+    case 'shadow-toggle-repeat':STORE.settings.repeat=!STORE.settings.repeat;saveStore();renderShadowPlayerState(PB[v.id],PV&&PV.shadow);break;
+    case 'shadow-toggle-cont':STORE.settings.cont=!STORE.settings.cont;saveStore();renderShadowPlayerState(PB[v.id],PV&&PV.shadow);break;
+    case 'shadow-prev':shadowPrev();break;
+    case 'shadow-playpause':shadowPlayPause();break;
+    case 'shadow-next':shadowNext();break;
+    case 'shadow-row-play':shadowRowPlay(Number(a.dataset.si));break;
+    case 'wpm-step':{let wv=(STORE.settings.wpm||150)+Number(a.dataset.d);wv=Math.max(100,Math.min(300,wv));STORE.settings.wpm=wv;saveStore();rerenderKeep();break;}
+    case 'settings-set':STORE.settings[a.dataset.k]=a.dataset.v;saveStore();applyTheme();rerenderKeep();break;
+    case 'settings-rate':STORE.settings.rate=Number(a.dataset.r);saveStore();rerenderKeep();break;
+  }
+});
+
+/* ---------- ダブルタップズームガード ---------- */
+let touchStart=null,lastTap=null;
+document.addEventListener('touchstart',e=>{
+  if(e.touches.length!==1){touchStart=null;return;}
+  const t=e.touches[0];touchStart={x:t.clientX,y:t.clientY,t:Date.now(),moved:false};
+},{passive:true});
+document.addEventListener('touchmove',e=>{
+  if(!touchStart||!e.touches.length)return;const t=e.touches[0];
+  if(Math.hypot(t.clientX-touchStart.x,t.clientY-touchStart.y)>10)touchStart.moved=true;
+},{passive:true});
+document.addEventListener('touchcancel',()=>{touchStart=null;});
+document.addEventListener('touchend',e=>{
+  if(e.target.closest&&e.target.closest('input,textarea,select,[contenteditable="true"]')){touchStart=null;return;}
+  const ts=touchStart;touchStart=null;
+  if(!ts||ts.moved||Date.now()-ts.t>=500)return;
+  const now=Date.now();
+  if(lastTap&&now-lastTap.t<=300&&Math.hypot(ts.x-lastTap.x,ts.y-lastTap.y)<=40)e.preventDefault();
+  lastTap={x:ts.x,y:ts.y,t:now};
+},{passive:false});
+document.addEventListener('dblclick',e=>{if(e.target.closest&&e.target.closest('input,textarea,select'))return;e.preventDefault();},{passive:false});
+document.addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});
+
+/* ---------- キーボード（900px以上のみ） ---------- */
+document.addEventListener('keydown',e=>{
+  if(e.defaultPrevented||e.repeat||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(window.innerWidth<900)return;
+  const ae=document.activeElement;
+  if(ae&&(/^(INPUT|TEXTAREA|SELECT)$/.test(ae.tagName)||ae.isContentEditable))return;
+  if(e.key==='Escape'){
+    if(!$('#sheet').hidden){closeSheet();e.preventDefault();}
+    else if(!$('#card').hidden){closeCard();e.preventDefault();}
+    return;
+  }
+  const v=cur();if(v.name!=='passage'||(v.mode||'read')!=='shadow')return;
+  if(e.key===' '){e.preventDefault();shadowPlayPause();}
+  else if(e.key==='ArrowLeft'){e.preventDefault();shadowPrev();}
+  else if(e.key==='ArrowRight'){e.preventDefault();shadowNext();}
+  else if(e.key==='r'||e.key==='R'){e.preventDefault();STORE.settings.repeat=!STORE.settings.repeat;saveStore();renderShadowPlayerState(PB[v.id],PV&&PV.shadow);}
+});
+
+/* ---------- 画面を隠したときは読書タイマーを一時停止 ---------- */
+document.addEventListener('visibilitychange',()=>{
+  if(!document.hidden)return;
+  const v=cur();
+  if(v.name==='passage'&&(v.mode||'read')==='read')pauseReadTimer();
+});
+setInterval(updateTimerRow,1000);
+
+/* ---------- 起動 ---------- */
+async function boot(){
+  applyTheme();
+  await loadData();
+  render();
+}
+boot();
+if('serviceWorker' in navigator && /^https?:$/.test(location.protocol)){
+  window.addEventListener('load',()=>{navigator.serviceWorker.register('sw.js').catch(()=>{});});
+}
+</script>
+</body>
+</html>

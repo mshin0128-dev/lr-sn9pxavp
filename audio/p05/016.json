@@ -1,0 +1,88 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 16,
+  "audio": "audio/p05/016.mp3",
+  "duration": 5.472,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.155
+    },
+    {
+      "text": "many",
+      "start": 0.155,
+      "end": 0.421
+    },
+    {
+      "text": "papers,",
+      "start": 0.421,
+      "end": 1.058
+    },
+    {
+      "text": "the",
+      "start": 1.058,
+      "end": 1.143
+    },
+    {
+      "text": "figures",
+      "start": 1.143,
+      "end": 1.601
+    },
+    {
+      "text": "contain",
+      "start": 1.601,
+      "end": 2.021
+    },
+    {
+      "text": "the",
+      "start": 2.021,
+      "end": 2.066
+    },
+    {
+      "text": "real",
+      "start": 2.066,
+      "end": 2.401
+    },
+    {
+      "text": "evidence,",
+      "start": 2.401,
+      "end": 3.037
+    },
+    {
+      "text": "and",
+      "start": 3.037,
+      "end": 3.117
+    },
+    {
+      "text": "the",
+      "start": 3.117,
+      "end": 3.178
+    },
+    {
+      "text": "text",
+      "start": 3.178,
+      "end": 3.582
+    },
+    {
+      "text": "merely",
+      "start": 3.582,
+      "end": 3.946
+    },
+    {
+      "text": "points",
+      "start": 3.946,
+      "end": 4.321
+    },
+    {
+      "text": "to",
+      "start": 4.321,
+      "end": 4.431
+    },
+    {
+      "text": "them.",
+      "start": 4.431,
+      "end": 5.472
+    }
+  ]
+}

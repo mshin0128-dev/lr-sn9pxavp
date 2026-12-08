@@ -1,0 +1,58 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 3,
+  "audio": "audio/p04/003.mp3",
+  "duration": 4.704,
+  "words": [
+    {
+      "text": "Reinforced",
+      "start": 0.015,
+      "end": 0.709
+    },
+    {
+      "text": "concrete",
+      "start": 0.709,
+      "end": 1.285
+    },
+    {
+      "text": "combines",
+      "start": 1.285,
+      "end": 1.8
+    },
+    {
+      "text": "two",
+      "start": 1.8,
+      "end": 2.02
+    },
+    {
+      "text": "materials",
+      "start": 2.02,
+      "end": 2.65
+    },
+    {
+      "text": "whose",
+      "start": 2.65,
+      "end": 2.792
+    },
+    {
+      "text": "strengths",
+      "start": 2.792,
+      "end": 3.276
+    },
+    {
+      "text": "complement",
+      "start": 3.276,
+      "end": 3.796
+    },
+    {
+      "text": "each",
+      "start": 3.796,
+      "end": 3.967
+    },
+    {
+      "text": "other.",
+      "start": 3.967,
+      "end": 4.704
+    }
+  ]
+}

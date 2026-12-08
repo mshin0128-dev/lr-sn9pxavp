@@ -1,0 +1,113 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 30,
+  "audio": "audio/p05/030.mp3",
+  "duration": 7.68,
+  "words": [
+    {
+      "text": "Reading",
+      "start": 0.015,
+      "end": 0.38
+    },
+    {
+      "text": "a",
+      "start": 0.38,
+      "end": 0.455
+    },
+    {
+      "text": "difficult",
+      "start": 0.455,
+      "end": 0.957
+    },
+    {
+      "text": "sentence",
+      "start": 0.957,
+      "end": 1.368
+    },
+    {
+      "text": "aloud,",
+      "start": 1.368,
+      "end": 1.934
+    },
+    {
+      "text": "or",
+      "start": 1.934,
+      "end": 2.023
+    },
+    {
+      "text": "rewriting",
+      "start": 2.023,
+      "end": 2.543
+    },
+    {
+      "text": "it",
+      "start": 2.543,
+      "end": 2.653
+    },
+    {
+      "text": "in",
+      "start": 2.653,
+      "end": 2.764
+    },
+    {
+      "text": "simpler",
+      "start": 2.764,
+      "end": 3.146
+    },
+    {
+      "text": "words,",
+      "start": 3.146,
+      "end": 3.815
+    },
+    {
+      "text": "can",
+      "start": 3.815,
+      "end": 3.935
+    },
+    {
+      "text": "also",
+      "start": 3.935,
+      "end": 4.245
+    },
+    {
+      "text": "show",
+      "start": 4.245,
+      "end": 4.464
+    },
+    {
+      "text": "you",
+      "start": 4.464,
+      "end": 4.629
+    },
+    {
+      "text": "exactly",
+      "start": 4.629,
+      "end": 5.171
+    },
+    {
+      "text": "where",
+      "start": 5.171,
+      "end": 5.411
+    },
+    {
+      "text": "your",
+      "start": 5.411,
+      "end": 5.558
+    },
+    {
+      "text": "understanding",
+      "start": 5.558,
+      "end": 6.167
+    },
+    {
+      "text": "breaks",
+      "start": 6.167,
+      "end": 6.497
+    },
+    {
+      "text": "down.",
+      "start": 6.497,
+      "end": 7.68
+    }
+  ]
+}

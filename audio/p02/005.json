@@ -1,0 +1,78 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 5,
+  "audio": "audio/p02/005.mp3",
+  "duration": 5.016,
+  "words": [
+    {
+      "text": "When",
+      "start": 0.015,
+      "end": 0.19
+    },
+    {
+      "text": "we",
+      "start": 0.19,
+      "end": 0.325
+    },
+    {
+      "text": "learn",
+      "start": 0.325,
+      "end": 0.61
+    },
+    {
+      "text": "something",
+      "start": 0.61,
+      "end": 1.015
+    },
+    {
+      "text": "new,",
+      "start": 1.015,
+      "end": 1.597
+    },
+    {
+      "text": "the",
+      "start": 1.597,
+      "end": 1.732
+    },
+    {
+      "text": "information",
+      "start": 1.732,
+      "end": 2.312
+    },
+    {
+      "text": "is",
+      "start": 2.312,
+      "end": 2.453
+    },
+    {
+      "text": "first",
+      "start": 2.453,
+      "end": 2.774
+    },
+    {
+      "text": "stored",
+      "start": 2.774,
+      "end": 3.201
+    },
+    {
+      "text": "in",
+      "start": 3.201,
+      "end": 3.281
+    },
+    {
+      "text": "a",
+      "start": 3.281,
+      "end": 3.331
+    },
+    {
+      "text": "fragile",
+      "start": 3.331,
+      "end": 3.786
+    },
+    {
+      "text": "form.",
+      "start": 3.786,
+      "end": 5.016
+    }
+  ]
+}

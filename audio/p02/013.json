@@ -1,0 +1,98 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 13,
+  "audio": "audio/p02/013.mp3",
+  "duration": 6.792,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.09
+    },
+    {
+      "text": "tired",
+      "start": 0.09,
+      "end": 0.515
+    },
+    {
+      "text": "person",
+      "start": 0.515,
+      "end": 0.945
+    },
+    {
+      "text": "typically",
+      "start": 0.945,
+      "end": 1.392
+    },
+    {
+      "text": "finds",
+      "start": 1.392,
+      "end": 1.752
+    },
+    {
+      "text": "it",
+      "start": 1.752,
+      "end": 1.832
+    },
+    {
+      "text": "harder",
+      "start": 1.832,
+      "end": 2.147
+    },
+    {
+      "text": "to",
+      "start": 2.147,
+      "end": 2.232
+    },
+    {
+      "text": "concentrate,",
+      "start": 2.232,
+      "end": 3.069
+    },
+    {
+      "text": "reacts",
+      "start": 3.069,
+      "end": 3.484
+    },
+    {
+      "text": "more",
+      "start": 3.484,
+      "end": 3.679
+    },
+    {
+      "text": "slowly,",
+      "start": 3.679,
+      "end": 4.345
+    },
+    {
+      "text": "and",
+      "start": 4.345,
+      "end": 4.425
+    },
+    {
+      "text": "makes",
+      "start": 4.425,
+      "end": 4.705
+    },
+    {
+      "text": "more",
+      "start": 4.705,
+      "end": 4.975
+    },
+    {
+      "text": "errors",
+      "start": 4.975,
+      "end": 5.36
+    },
+    {
+      "text": "in",
+      "start": 5.36,
+      "end": 5.487
+    },
+    {
+      "text": "judgment.",
+      "start": 5.487,
+      "end": 6.792
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 8,
+  "audio": "audio/p03/008.mp3",
+  "duration": 3.792,
+  "words": [
+    {
+      "text": "Designers",
+      "start": 0.015,
+      "end": 0.655
+    },
+    {
+      "text": "pay",
+      "start": 0.655,
+      "end": 0.895
+    },
+    {
+      "text": "attention",
+      "start": 0.895,
+      "end": 1.399
+    },
+    {
+      "text": "to",
+      "start": 1.399,
+      "end": 1.489
+    },
+    {
+      "text": "how",
+      "start": 1.489,
+      "end": 1.686
+    },
+    {
+      "text": "a",
+      "start": 1.686,
+      "end": 1.716
+    },
+    {
+      "text": "building's",
+      "start": 1.716,
+      "end": 2.147
+    },
+    {
+      "text": "strength",
+      "start": 2.147,
+      "end": 2.602
+    },
+    {
+      "text": "is",
+      "start": 2.602,
+      "end": 2.732
+    },
+    {
+      "text": "distributed.",
+      "start": 2.732,
+      "end": 3.792
+    }
+  ]
+}

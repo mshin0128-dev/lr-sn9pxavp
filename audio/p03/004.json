@@ -1,0 +1,38 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 4,
+  "audio": "audio/p03/004.mp3",
+  "duration": 3.048,
+  "words": [
+    {
+      "text": "Strength",
+      "start": 0.015,
+      "end": 0.496
+    },
+    {
+      "text": "alone,",
+      "start": 0.496,
+      "end": 1.051
+    },
+    {
+      "text": "however,",
+      "start": 1.051,
+      "end": 1.64
+    },
+    {
+      "text": "is",
+      "start": 1.64,
+      "end": 1.79
+    },
+    {
+      "text": "not",
+      "start": 1.79,
+      "end": 2.055
+    },
+    {
+      "text": "sufficient.",
+      "start": 2.055,
+      "end": 3.048
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 17,
+  "audio": "audio/p02/017.mp3",
+  "duration": 3.48,
+  "words": [
+    {
+      "text": "Why,",
+      "start": 0.015,
+      "end": 0.65
+    },
+    {
+      "text": "then,",
+      "start": 0.65,
+      "end": 1.202
+    },
+    {
+      "text": "do",
+      "start": 1.202,
+      "end": 1.337
+    },
+    {
+      "text": "so",
+      "start": 1.337,
+      "end": 1.577
+    },
+    {
+      "text": "many",
+      "start": 1.577,
+      "end": 1.837
+    },
+    {
+      "text": "people",
+      "start": 1.837,
+      "end": 2.147
+    },
+    {
+      "text": "sleep",
+      "start": 2.147,
+      "end": 2.532
+    },
+    {
+      "text": "too",
+      "start": 2.532,
+      "end": 2.743
+    },
+    {
+      "text": "little?",
+      "start": 2.743,
+      "end": 3.48
+    }
+  ]
+}

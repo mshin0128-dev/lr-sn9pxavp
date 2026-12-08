@@ -1,0 +1,78 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 37,
+  "audio": "audio/p05/037.mp3",
+  "duration": 4.44,
+  "words": [
+    {
+      "text": "Your",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "first",
+      "start": 0.17,
+      "end": 0.481
+    },
+    {
+      "text": "papers",
+      "start": 0.481,
+      "end": 0.903
+    },
+    {
+      "text": "may",
+      "start": 0.903,
+      "end": 1.068
+    },
+    {
+      "text": "take",
+      "start": 1.068,
+      "end": 1.314
+    },
+    {
+      "text": "hours,",
+      "start": 1.314,
+      "end": 1.874
+    },
+    {
+      "text": "and",
+      "start": 1.874,
+      "end": 1.988
+    },
+    {
+      "text": "you",
+      "start": 1.988,
+      "end": 2.083
+    },
+    {
+      "text": "may",
+      "start": 2.083,
+      "end": 2.278
+    },
+    {
+      "text": "feel",
+      "start": 2.278,
+      "end": 2.557
+    },
+    {
+      "text": "that",
+      "start": 2.557,
+      "end": 2.667
+    },
+    {
+      "text": "you",
+      "start": 2.667,
+      "end": 2.808
+    },
+    {
+      "text": "understand",
+      "start": 2.808,
+      "end": 3.358
+    },
+    {
+      "text": "little.",
+      "start": 3.358,
+      "end": 4.44
+    }
+  ]
+}

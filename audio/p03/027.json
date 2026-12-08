@@ -1,0 +1,103 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 27,
+  "audio": "audio/p03/027.mp3",
+  "duration": 7.272,
+  "words": [
+    {
+      "text": "Each",
+      "start": 0.015,
+      "end": 0.245
+    },
+    {
+      "text": "event",
+      "start": 0.245,
+      "end": 0.662
+    },
+    {
+      "text": "differs",
+      "start": 0.662,
+      "end": 1.067
+    },
+    {
+      "text": "in",
+      "start": 1.067,
+      "end": 1.182
+    },
+    {
+      "text": "magnitude,",
+      "start": 1.182,
+      "end": 1.967
+    },
+    {
+      "text": "duration,",
+      "start": 1.967,
+      "end": 2.671
+    },
+    {
+      "text": "and",
+      "start": 2.671,
+      "end": 2.8
+    },
+    {
+      "text": "frequency",
+      "start": 2.8,
+      "end": 3.315
+    },
+    {
+      "text": "content,",
+      "start": 3.315,
+      "end": 4.012
+    },
+    {
+      "text": "and",
+      "start": 4.012,
+      "end": 4.092
+    },
+    {
+      "text": "the",
+      "start": 4.092,
+      "end": 4.137
+    },
+    {
+      "text": "soil",
+      "start": 4.137,
+      "end": 4.577
+    },
+    {
+      "text": "under",
+      "start": 4.577,
+      "end": 4.814
+    },
+    {
+      "text": "a",
+      "start": 4.814,
+      "end": 4.834
+    },
+    {
+      "text": "building",
+      "start": 4.834,
+      "end": 5.249
+    },
+    {
+      "text": "can",
+      "start": 5.249,
+      "end": 5.394
+    },
+    {
+      "text": "amplify",
+      "start": 5.394,
+      "end": 5.929
+    },
+    {
+      "text": "the",
+      "start": 5.929,
+      "end": 6.009
+    },
+    {
+      "text": "shaking.",
+      "start": 6.009,
+      "end": 7.272
+    }
+  ]
+}

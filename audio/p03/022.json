@@ -1,0 +1,53 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 22,
+  "audio": "audio/p03/022.mp3",
+  "duration": 3.144,
+  "words": [
+    {
+      "text": "None",
+      "start": 0.015,
+      "end": 0.26
+    },
+    {
+      "text": "of",
+      "start": 0.26,
+      "end": 0.37
+    },
+    {
+      "text": "these",
+      "start": 0.37,
+      "end": 0.577
+    },
+    {
+      "text": "approaches",
+      "start": 0.577,
+      "end": 1.136
+    },
+    {
+      "text": "is",
+      "start": 1.136,
+      "end": 1.228
+    },
+    {
+      "text": "superior",
+      "start": 1.228,
+      "end": 1.878
+    },
+    {
+      "text": "in",
+      "start": 1.878,
+      "end": 1.964
+    },
+    {
+      "text": "every",
+      "start": 1.964,
+      "end": 2.229
+    },
+    {
+      "text": "case.",
+      "start": 2.229,
+      "end": 3.144
+    }
+  ]
+}

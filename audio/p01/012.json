@@ -1,0 +1,63 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 12,
+  "audio": "audio/p01/012.mp3",
+  "duration": 4.128,
+  "words": [
+    {
+      "text": "Long",
+      "start": 0.015,
+      "end": 0.375
+    },
+    {
+      "text": "weekly",
+      "start": 0.375,
+      "end": 0.715
+    },
+    {
+      "text": "meetings",
+      "start": 0.715,
+      "end": 1.175
+    },
+    {
+      "text": "were",
+      "start": 1.175,
+      "end": 1.29
+    },
+    {
+      "text": "shortened",
+      "start": 1.29,
+      "end": 1.74
+    },
+    {
+      "text": "or",
+      "start": 1.74,
+      "end": 1.845
+    },
+    {
+      "text": "replaced",
+      "start": 1.845,
+      "end": 2.396
+    },
+    {
+      "text": "with",
+      "start": 2.396,
+      "end": 2.536
+    },
+    {
+      "text": "brief",
+      "start": 2.536,
+      "end": 2.916
+    },
+    {
+      "text": "written",
+      "start": 2.916,
+      "end": 3.111
+    },
+    {
+      "text": "updates.",
+      "start": 3.111,
+      "end": 4.128
+    }
+  ]
+}

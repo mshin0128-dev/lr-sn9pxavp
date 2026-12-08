@@ -1,0 +1,158 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 10,
+  "audio": "audio/p04/010.mp3",
+  "duration": 10.44,
+  "words": [
+    {
+      "text": "Production",
+      "start": 0.015,
+      "end": 0.533
+    },
+    {
+      "text": "of",
+      "start": 0.533,
+      "end": 0.618
+    },
+    {
+      "text": "cement,",
+      "start": 0.618,
+      "end": 1.278
+    },
+    {
+      "text": "the",
+      "start": 1.278,
+      "end": 1.368
+    },
+    {
+      "text": "key",
+      "start": 1.368,
+      "end": 1.624
+    },
+    {
+      "text": "ingredient,",
+      "start": 1.624,
+      "end": 2.367
+    },
+    {
+      "text": "releases",
+      "start": 2.367,
+      "end": 2.842
+    },
+    {
+      "text": "a",
+      "start": 2.842,
+      "end": 2.862
+    },
+    {
+      "text": "large",
+      "start": 2.862,
+      "end": 3.257
+    },
+    {
+      "text": "amount",
+      "start": 3.257,
+      "end": 3.535
+    },
+    {
+      "text": "of",
+      "start": 3.535,
+      "end": 3.605
+    },
+    {
+      "text": "carbon",
+      "start": 3.605,
+      "end": 3.985
+    },
+    {
+      "text": "dioxide,",
+      "start": 3.985,
+      "end": 4.945
+    },
+    {
+      "text": "and",
+      "start": 4.945,
+      "end": 5.055
+    },
+    {
+      "text": "this",
+      "start": 5.055,
+      "end": 5.231
+    },
+    {
+      "text": "has",
+      "start": 5.231,
+      "end": 5.421
+    },
+    {
+      "text": "led",
+      "start": 5.421,
+      "end": 5.617
+    },
+    {
+      "text": "to",
+      "start": 5.617,
+      "end": 5.702
+    },
+    {
+      "text": "research",
+      "start": 5.702,
+      "end": 6.192
+    },
+    {
+      "text": "on",
+      "start": 6.192,
+      "end": 6.29
+    },
+    {
+      "text": "alternative",
+      "start": 6.29,
+      "end": 6.785
+    },
+    {
+      "text": "binders",
+      "start": 6.785,
+      "end": 7.31
+    },
+    {
+      "text": "and",
+      "start": 7.31,
+      "end": 7.39
+    },
+    {
+      "text": "on",
+      "start": 7.39,
+      "end": 7.541
+    },
+    {
+      "text": "reducing",
+      "start": 7.541,
+      "end": 8.026
+    },
+    {
+      "text": "the",
+      "start": 8.026,
+      "end": 8.086
+    },
+    {
+      "text": "quantity",
+      "start": 8.086,
+      "end": 8.602
+    },
+    {
+      "text": "of",
+      "start": 8.602,
+      "end": 8.677
+    },
+    {
+      "text": "concrete",
+      "start": 8.677,
+      "end": 9.192
+    },
+    {
+      "text": "used.",
+      "start": 9.192,
+      "end": 10.44
+    }
+  ]
+}

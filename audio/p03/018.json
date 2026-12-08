@@ -1,0 +1,63 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 18,
+  "audio": "audio/p03/018.mp3",
+  "duration": 3.336,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.21
+    },
+    {
+      "text": "idea",
+      "start": 0.21,
+      "end": 0.651
+    },
+    {
+      "text": "is",
+      "start": 0.651,
+      "end": 0.791
+    },
+    {
+      "text": "to",
+      "start": 0.791,
+      "end": 0.881
+    },
+    {
+      "text": "separate",
+      "start": 0.881,
+      "end": 1.381
+    },
+    {
+      "text": "the",
+      "start": 1.381,
+      "end": 1.436
+    },
+    {
+      "text": "building",
+      "start": 1.436,
+      "end": 1.851
+    },
+    {
+      "text": "from",
+      "start": 1.851,
+      "end": 2.025
+    },
+    {
+      "text": "the",
+      "start": 2.025,
+      "end": 2.09
+    },
+    {
+      "text": "ground",
+      "start": 2.09,
+      "end": 2.435
+    },
+    {
+      "text": "motion.",
+      "start": 2.435,
+      "end": 3.336
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 5,
+  "audio": "audio/p01/005.mp3",
+  "duration": 2.424,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.2
+    },
+    {
+      "text": "idea",
+      "start": 0.2,
+      "end": 0.62
+    },
+    {
+      "text": "did",
+      "start": 0.62,
+      "end": 0.765
+    },
+    {
+      "text": "not",
+      "start": 0.765,
+      "end": 1.012
+    },
+    {
+      "text": "come",
+      "start": 1.012,
+      "end": 1.231
+    },
+    {
+      "text": "out",
+      "start": 1.231,
+      "end": 1.356
+    },
+    {
+      "text": "of",
+      "start": 1.356,
+      "end": 1.461
+    },
+    {
+      "text": "nowhere.",
+      "start": 1.461,
+      "end": 2.424
+    }
+  ]
+}

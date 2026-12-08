@@ -1,0 +1,28 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 23,
+  "audio": "audio/p02/023.mp3",
+  "duration": 1.632,
+  "words": [
+    {
+      "text": "What",
+      "start": 0.015,
+      "end": 0.195
+    },
+    {
+      "text": "can",
+      "start": 0.195,
+      "end": 0.365
+    },
+    {
+      "text": "individuals",
+      "start": 0.365,
+      "end": 1.051
+    },
+    {
+      "text": "do?",
+      "start": 1.051,
+      "end": 1.632
+    }
+  ]
+}

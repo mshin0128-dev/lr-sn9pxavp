@@ -1,0 +1,118 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 9,
+  "audio": "audio/p04/009.mp3",
+  "duration": 6.696,
+  "words": [
+    {
+      "text": "On",
+      "start": 0.015,
+      "end": 0.165
+    },
+    {
+      "text": "the",
+      "start": 0.165,
+      "end": 0.3
+    },
+    {
+      "text": "other",
+      "start": 0.3,
+      "end": 0.531
+    },
+    {
+      "text": "hand,",
+      "start": 0.531,
+      "end": 1.006
+    },
+    {
+      "text": "it",
+      "start": 1.006,
+      "end": 1.091
+    },
+    {
+      "text": "is",
+      "start": 1.091,
+      "end": 1.241
+    },
+    {
+      "text": "heavy,",
+      "start": 1.241,
+      "end": 1.821
+    },
+    {
+      "text": "which",
+      "start": 1.821,
+      "end": 1.999
+    },
+    {
+      "text": "increases",
+      "start": 1.999,
+      "end": 2.543
+    },
+    {
+      "text": "the",
+      "start": 2.543,
+      "end": 2.603
+    },
+    {
+      "text": "seismic",
+      "start": 2.603,
+      "end": 3.093
+    },
+    {
+      "text": "forces",
+      "start": 3.093,
+      "end": 3.528
+    },
+    {
+      "text": "acting",
+      "start": 3.528,
+      "end": 3.883
+    },
+    {
+      "text": "on",
+      "start": 3.883,
+      "end": 4.003
+    },
+    {
+      "text": "a",
+      "start": 4.003,
+      "end": 4.048
+    },
+    {
+      "text": "building",
+      "start": 4.048,
+      "end": 4.484
+    },
+    {
+      "text": "and",
+      "start": 4.484,
+      "end": 4.584
+    },
+    {
+      "text": "the",
+      "start": 4.584,
+      "end": 4.624
+    },
+    {
+      "text": "load",
+      "start": 4.624,
+      "end": 4.959
+    },
+    {
+      "text": "on",
+      "start": 4.959,
+      "end": 5.075
+    },
+    {
+      "text": "the",
+      "start": 5.075,
+      "end": 5.125
+    },
+    {
+      "text": "foundations.",
+      "start": 5.125,
+      "end": 6.696
+    }
+  ]
+}

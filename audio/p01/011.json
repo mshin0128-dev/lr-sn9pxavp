@@ -1,0 +1,78 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 11,
+  "audio": "audio/p01/011.mp3",
+  "duration": 4.992,
+  "words": [
+    {
+      "text": "Their",
+      "start": 0.015,
+      "end": 0.215
+    },
+    {
+      "text": "main",
+      "start": 0.215,
+      "end": 0.521
+    },
+    {
+      "text": "task",
+      "start": 0.521,
+      "end": 1.002
+    },
+    {
+      "text": "was",
+      "start": 1.002,
+      "end": 1.142
+    },
+    {
+      "text": "to",
+      "start": 1.142,
+      "end": 1.243
+    },
+    {
+      "text": "identify",
+      "start": 1.243,
+      "end": 1.879
+    },
+    {
+      "text": "which",
+      "start": 1.879,
+      "end": 2.12
+    },
+    {
+      "text": "activities",
+      "start": 2.12,
+      "end": 2.743
+    },
+    {
+      "text": "were",
+      "start": 2.743,
+      "end": 2.878
+    },
+    {
+      "text": "essential",
+      "start": 2.878,
+      "end": 3.443
+    },
+    {
+      "text": "and",
+      "start": 3.443,
+      "end": 3.529
+    },
+    {
+      "text": "which",
+      "start": 3.529,
+      "end": 3.749
+    },
+    {
+      "text": "were",
+      "start": 3.749,
+      "end": 3.864
+    },
+    {
+      "text": "not.",
+      "start": 3.864,
+      "end": 4.992
+    }
+  ]
+}

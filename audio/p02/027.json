@@ -1,0 +1,148 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 27,
+  "audio": "audio/p02/027.mp3",
+  "duration": 9.384,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.08
+    },
+    {
+      "text": "short",
+      "start": 0.08,
+      "end": 0.446
+    },
+    {
+      "text": "nap",
+      "start": 0.446,
+      "end": 0.756
+    },
+    {
+      "text": "of",
+      "start": 0.756,
+      "end": 0.838
+    },
+    {
+      "text": "about",
+      "start": 0.838,
+      "end": 1.118
+    },
+    {
+      "text": "twenty",
+      "start": 1.118,
+      "end": 1.425
+    },
+    {
+      "text": "minutes",
+      "start": 1.425,
+      "end": 1.805
+    },
+    {
+      "text": "can",
+      "start": 1.805,
+      "end": 1.92
+    },
+    {
+      "text": "improve",
+      "start": 1.92,
+      "end": 2.29
+    },
+    {
+      "text": "alertness",
+      "start": 2.29,
+      "end": 2.84
+    },
+    {
+      "text": "without",
+      "start": 2.84,
+      "end": 3.08
+    },
+    {
+      "text": "disturbing",
+      "start": 3.08,
+      "end": 3.58
+    },
+    {
+      "text": "nighttime",
+      "start": 3.58,
+      "end": 4.042
+    },
+    {
+      "text": "sleep,",
+      "start": 4.042,
+      "end": 4.839
+    },
+    {
+      "text": "whereas",
+      "start": 4.839,
+      "end": 5.179
+    },
+    {
+      "text": "a",
+      "start": 5.179,
+      "end": 5.199
+    },
+    {
+      "text": "long",
+      "start": 5.199,
+      "end": 5.574
+    },
+    {
+      "text": "nap",
+      "start": 5.574,
+      "end": 5.898
+    },
+    {
+      "text": "late",
+      "start": 5.898,
+      "end": 6.183
+    },
+    {
+      "text": "in",
+      "start": 6.183,
+      "end": 6.284
+    },
+    {
+      "text": "the",
+      "start": 6.284,
+      "end": 6.344
+    },
+    {
+      "text": "day",
+      "start": 6.344,
+      "end": 6.659
+    },
+    {
+      "text": "may",
+      "start": 6.659,
+      "end": 6.864
+    },
+    {
+      "text": "make",
+      "start": 6.864,
+      "end": 7.069
+    },
+    {
+      "text": "falling",
+      "start": 7.069,
+      "end": 7.423
+    },
+    {
+      "text": "asleep",
+      "start": 7.423,
+      "end": 7.92
+    },
+    {
+      "text": "more",
+      "start": 7.92,
+      "end": 8.095
+    },
+    {
+      "text": "difficult.",
+      "start": 8.095,
+      "end": 9.384
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 1,
+  "audio": "audio/p01/001.mp3",
+  "duration": 6.12,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.015,
+      "end": 0.16
+    },
+    {
+      "text": "six",
+      "start": 0.16,
+      "end": 0.505
+    },
+    {
+      "text": "months,",
+      "start": 0.505,
+      "end": 1.059
+    },
+    {
+      "text": "employees",
+      "start": 1.059,
+      "end": 1.617
+    },
+    {
+      "text": "would",
+      "start": 1.617,
+      "end": 1.737
+    },
+    {
+      "text": "work",
+      "start": 1.737,
+      "end": 2.002
+    },
+    {
+      "text": "four",
+      "start": 2.002,
+      "end": 2.292
+    },
+    {
+      "text": "days",
+      "start": 2.292,
+      "end": 2.573
+    },
+    {
+      "text": "a",
+      "start": 2.573,
+      "end": 2.598
+    },
+    {
+      "text": "week",
+      "start": 2.598,
+      "end": 2.923
+    },
+    {
+      "text": "instead",
+      "start": 2.923,
+      "end": 3.271
+    },
+    {
+      "text": "of",
+      "start": 3.271,
+      "end": 3.351
+    },
+    {
+      "text": "five,",
+      "start": 3.351,
+      "end": 3.977
+    },
+    {
+      "text": "with",
+      "start": 3.977,
+      "end": 4.132
+    },
+    {
+      "text": "no",
+      "start": 4.132,
+      "end": 4.337
+    },
+    {
+      "text": "reduction",
+      "start": 4.337,
+      "end": 4.858
+    },
+    {
+      "text": "in",
+      "start": 4.858,
+      "end": 4.993
+    },
+    {
+      "text": "pay.",
+      "start": 4.993,
+      "end": 6.12
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 8,
+  "audio": "audio/p04/008.mp3",
+  "duration": 9.336,
+  "words": [
+    {
+      "text": "It",
+      "start": 0.015,
+      "end": 0.125
+    },
+    {
+      "text": "can",
+      "start": 0.125,
+      "end": 0.295
+    },
+    {
+      "text": "be",
+      "start": 0.295,
+      "end": 0.415
+    },
+    {
+      "text": "cast",
+      "start": 0.415,
+      "end": 0.831
+    },
+    {
+      "text": "into",
+      "start": 0.831,
+      "end": 1.006
+    },
+    {
+      "text": "almost",
+      "start": 1.006,
+      "end": 1.456
+    },
+    {
+      "text": "any",
+      "start": 1.456,
+      "end": 1.676
+    },
+    {
+      "text": "shape,",
+      "start": 1.676,
+      "end": 2.297
+    },
+    {
+      "text": "resists",
+      "start": 2.297,
+      "end": 2.756
+    },
+    {
+      "text": "fire",
+      "start": 2.756,
+      "end": 3.101
+    },
+    {
+      "text": "reasonably",
+      "start": 3.101,
+      "end": 3.588
+    },
+    {
+      "text": "well,",
+      "start": 3.588,
+      "end": 4.173
+    },
+    {
+      "text": "and",
+      "start": 4.173,
+      "end": 4.29
+    },
+    {
+      "text": "offers",
+      "start": 4.29,
+      "end": 4.64
+    },
+    {
+      "text": "considerable",
+      "start": 4.64,
+      "end": 5.227
+    },
+    {
+      "text": "mass",
+      "start": 5.227,
+      "end": 5.638
+    },
+    {
+      "text": "and",
+      "start": 5.638,
+      "end": 5.728
+    },
+    {
+      "text": "stiffness,",
+      "start": 5.728,
+      "end": 6.518
+    },
+    {
+      "text": "which",
+      "start": 6.518,
+      "end": 6.696
+    },
+    {
+      "text": "helps",
+      "start": 6.696,
+      "end": 7.011
+    },
+    {
+      "text": "limit",
+      "start": 7.011,
+      "end": 7.317
+    },
+    {
+      "text": "vibration",
+      "start": 7.317,
+      "end": 7.987
+    },
+    {
+      "text": "under",
+      "start": 7.987,
+      "end": 8.202
+    },
+    {
+      "text": "wind.",
+      "start": 8.202,
+      "end": 9.336
+    }
+  ]
+}

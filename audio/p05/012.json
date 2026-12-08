@@ -1,0 +1,38 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 12,
+  "audio": "audio/p05/012.mp3",
+  "duration": 2.16,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.135
+    },
+    {
+      "text": "second",
+      "start": 0.135,
+      "end": 0.554
+    },
+    {
+      "text": "pass",
+      "start": 0.554,
+      "end": 0.937
+    },
+    {
+      "text": "is",
+      "start": 0.937,
+      "end": 1.062
+    },
+    {
+      "text": "more",
+      "start": 1.062,
+      "end": 1.247
+    },
+    {
+      "text": "careful.",
+      "start": 1.247,
+      "end": 2.16
+    }
+  ]
+}

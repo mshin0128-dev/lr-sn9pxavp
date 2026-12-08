@@ -1,0 +1,153 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 41,
+  "audio": "audio/p05/041.mp3",
+  "duration": 8.184,
+  "words": [
+    {
+      "text": "Think",
+      "start": 0.015,
+      "end": 0.28
+    },
+    {
+      "text": "of",
+      "start": 0.28,
+      "end": 0.375
+    },
+    {
+      "text": "each",
+      "start": 0.375,
+      "end": 0.585
+    },
+    {
+      "text": "paper",
+      "start": 0.585,
+      "end": 0.945
+    },
+    {
+      "text": "not",
+      "start": 0.945,
+      "end": 1.165
+    },
+    {
+      "text": "as",
+      "start": 1.165,
+      "end": 1.291
+    },
+    {
+      "text": "a",
+      "start": 1.291,
+      "end": 1.316
+    },
+    {
+      "text": "wall",
+      "start": 1.316,
+      "end": 1.662
+    },
+    {
+      "text": "to",
+      "start": 1.662,
+      "end": 1.767
+    },
+    {
+      "text": "climb",
+      "start": 1.767,
+      "end": 2.202
+    },
+    {
+      "text": "but",
+      "start": 2.202,
+      "end": 2.297
+    },
+    {
+      "text": "as",
+      "start": 2.297,
+      "end": 2.433
+    },
+    {
+      "text": "a",
+      "start": 2.433,
+      "end": 2.478
+    },
+    {
+      "text": "conversation",
+      "start": 2.478,
+      "end": 3.215
+    },
+    {
+      "text": "with",
+      "start": 3.215,
+      "end": 3.335
+    },
+    {
+      "text": "another",
+      "start": 3.335,
+      "end": 3.625
+    },
+    {
+      "text": "researcher,",
+      "start": 3.625,
+      "end": 4.419
+    },
+    {
+      "text": "in",
+      "start": 4.419,
+      "end": 4.529
+    },
+    {
+      "text": "which",
+      "start": 4.529,
+      "end": 4.741
+    },
+    {
+      "text": "you",
+      "start": 4.741,
+      "end": 4.861
+    },
+    {
+      "text": "are",
+      "start": 4.861,
+      "end": 4.956
+    },
+    {
+      "text": "allowed",
+      "start": 4.956,
+      "end": 5.252
+    },
+    {
+      "text": "to",
+      "start": 5.252,
+      "end": 5.337
+    },
+    {
+      "text": "ask",
+      "start": 5.337,
+      "end": 5.622
+    },
+    {
+      "text": "questions",
+      "start": 5.622,
+      "end": 6.179
+    },
+    {
+      "text": "and",
+      "start": 6.179,
+      "end": 6.259
+    },
+    {
+      "text": "to",
+      "start": 6.259,
+      "end": 6.349
+    },
+    {
+      "text": "disagree",
+      "start": 6.349,
+      "end": 6.863
+    },
+    {
+      "text": "politely.",
+      "start": 6.863,
+      "end": 8.184
+    }
+  ]
+}

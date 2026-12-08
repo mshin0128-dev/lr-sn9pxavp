@@ -1,0 +1,58 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 5,
+  "audio": "audio/p04/005.mp3",
+  "duration": 3.936,
+  "words": [
+    {
+      "text": "Steel",
+      "start": 0.015,
+      "end": 0.405
+    },
+    {
+      "text": "bars",
+      "start": 0.405,
+      "end": 0.82
+    },
+    {
+      "text": "embedded",
+      "start": 0.82,
+      "end": 1.205
+    },
+    {
+      "text": "in",
+      "start": 1.205,
+      "end": 1.315
+    },
+    {
+      "text": "the",
+      "start": 1.315,
+      "end": 1.37
+    },
+    {
+      "text": "concrete",
+      "start": 1.37,
+      "end": 1.948
+    },
+    {
+      "text": "carry",
+      "start": 1.948,
+      "end": 2.273
+    },
+    {
+      "text": "the",
+      "start": 2.273,
+      "end": 2.354
+    },
+    {
+      "text": "tensile",
+      "start": 2.354,
+      "end": 2.895
+    },
+    {
+      "text": "forces.",
+      "start": 2.895,
+      "end": 3.936
+    }
+  ]
+}

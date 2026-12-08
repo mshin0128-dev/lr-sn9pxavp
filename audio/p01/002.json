@@ -1,0 +1,38 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 2,
+  "audio": "audio/p01/002.mp3",
+  "duration": 2.592,
+  "words": [
+    {
+      "text": "The",
+      "start": 0.015,
+      "end": 0.195
+    },
+    {
+      "text": "announcement",
+      "start": 0.195,
+      "end": 0.796
+    },
+    {
+      "text": "drew",
+      "start": 0.796,
+      "end": 1.041
+    },
+    {
+      "text": "a",
+      "start": 1.041,
+      "end": 1.071
+    },
+    {
+      "text": "mixed",
+      "start": 1.071,
+      "end": 1.452
+    },
+    {
+      "text": "response.",
+      "start": 1.452,
+      "end": 2.592
+    }
+  ]
+}

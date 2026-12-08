@@ -1,0 +1,58 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 33,
+  "audio": "audio/p01/033.mp3",
+  "duration": 3.0,
+  "words": [
+    {
+      "text": "\"Now",
+      "start": 0.0,
+      "end": 0.265
+    },
+    {
+      "text": "we",
+      "start": 0.265,
+      "end": 0.445
+    },
+    {
+      "text": "ask",
+      "start": 0.445,
+      "end": 0.835
+    },
+    {
+      "text": "what",
+      "start": 0.835,
+      "end": 0.94
+    },
+    {
+      "text": "we",
+      "start": 0.94,
+      "end": 1.095
+    },
+    {
+      "text": "are",
+      "start": 1.095,
+      "end": 1.205
+    },
+    {
+      "text": "actually",
+      "start": 1.205,
+      "end": 1.665
+    },
+    {
+      "text": "trying",
+      "start": 1.665,
+      "end": 1.994
+    },
+    {
+      "text": "to",
+      "start": 1.994,
+      "end": 2.074
+    },
+    {
+      "text": "achieve.\"",
+      "start": 2.074,
+      "end": 3.0
+    }
+  ]
+}

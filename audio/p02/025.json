@@ -1,0 +1,98 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 25,
+  "audio": "audio/p02/025.mp3",
+  "duration": 5.832,
+  "words": [
+    {
+      "text": "Going",
+      "start": 0.015,
+      "end": 0.35
+    },
+    {
+      "text": "to",
+      "start": 0.35,
+      "end": 0.441
+    },
+    {
+      "text": "bed",
+      "start": 0.441,
+      "end": 0.833
+    },
+    {
+      "text": "and",
+      "start": 0.833,
+      "end": 0.973
+    },
+    {
+      "text": "waking",
+      "start": 0.973,
+      "end": 1.325
+    },
+    {
+      "text": "up",
+      "start": 1.325,
+      "end": 1.545
+    },
+    {
+      "text": "at",
+      "start": 1.545,
+      "end": 1.631
+    },
+    {
+      "text": "roughly",
+      "start": 1.631,
+      "end": 2.006
+    },
+    {
+      "text": "the",
+      "start": 2.006,
+      "end": 2.081
+    },
+    {
+      "text": "same",
+      "start": 2.081,
+      "end": 2.416
+    },
+    {
+      "text": "time",
+      "start": 2.416,
+      "end": 2.835
+    },
+    {
+      "text": "every",
+      "start": 2.835,
+      "end": 3.1
+    },
+    {
+      "text": "day",
+      "start": 3.1,
+      "end": 3.42
+    },
+    {
+      "text": "helps",
+      "start": 3.42,
+      "end": 3.725
+    },
+    {
+      "text": "stabilize",
+      "start": 3.725,
+      "end": 4.334
+    },
+    {
+      "text": "the",
+      "start": 4.334,
+      "end": 4.394
+    },
+    {
+      "text": "body",
+      "start": 4.394,
+      "end": 4.69
+    },
+    {
+      "text": "clock.",
+      "start": 4.69,
+      "end": 5.832
+    }
+  ]
+}

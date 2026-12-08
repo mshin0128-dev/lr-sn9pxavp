@@ -1,0 +1,108 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 34,
+  "audio": "audio/p05/034.mp3",
+  "duration": 7.368,
+  "words": [
+    {
+      "text": "Over",
+      "start": 0.015,
+      "end": 0.245
+    },
+    {
+      "text": "time,",
+      "start": 0.245,
+      "end": 0.965
+    },
+    {
+      "text": "these",
+      "start": 0.965,
+      "end": 1.246
+    },
+    {
+      "text": "notes",
+      "start": 1.246,
+      "end": 1.567
+    },
+    {
+      "text": "become",
+      "start": 1.567,
+      "end": 1.852
+    },
+    {
+      "text": "a",
+      "start": 1.852,
+      "end": 1.887
+    },
+    {
+      "text": "map",
+      "start": 1.887,
+      "end": 2.198
+    },
+    {
+      "text": "of",
+      "start": 2.198,
+      "end": 2.278
+    },
+    {
+      "text": "the",
+      "start": 2.278,
+      "end": 2.345
+    },
+    {
+      "text": "field,",
+      "start": 2.345,
+      "end": 3.041
+    },
+    {
+      "text": "showing",
+      "start": 3.041,
+      "end": 3.401
+    },
+    {
+      "text": "which",
+      "start": 3.401,
+      "end": 3.598
+    },
+    {
+      "text": "ideas",
+      "start": 3.598,
+      "end": 4.089
+    },
+    {
+      "text": "are",
+      "start": 4.089,
+      "end": 4.164
+    },
+    {
+      "text": "connected",
+      "start": 4.164,
+      "end": 4.684
+    },
+    {
+      "text": "and",
+      "start": 4.684,
+      "end": 4.791
+    },
+    {
+      "text": "where",
+      "start": 4.791,
+      "end": 5.031
+    },
+    {
+      "text": "unresolved",
+      "start": 5.031,
+      "end": 5.642
+    },
+    {
+      "text": "problems",
+      "start": 5.642,
+      "end": 6.121
+    },
+    {
+      "text": "remain.",
+      "start": 6.121,
+      "end": 7.368
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 15,
+  "audio": "audio/p02/015.mp3",
+  "duration": 8.76,
+  "words": [
+    {
+      "text": "This",
+      "start": 0.015,
+      "end": 0.285
+    },
+    {
+      "text": "is",
+      "start": 0.285,
+      "end": 0.415
+    },
+    {
+      "text": "one",
+      "start": 0.415,
+      "end": 0.65
+    },
+    {
+      "text": "reason",
+      "start": 0.65,
+      "end": 1.07
+    },
+    {
+      "text": "why",
+      "start": 1.07,
+      "end": 1.287
+    },
+    {
+      "text": "drowsy",
+      "start": 1.287,
+      "end": 1.762
+    },
+    {
+      "text": "driving",
+      "start": 1.762,
+      "end": 2.242
+    },
+    {
+      "text": "is",
+      "start": 2.242,
+      "end": 2.368
+    },
+    {
+      "text": "considered",
+      "start": 2.368,
+      "end": 2.798
+    },
+    {
+      "text": "so",
+      "start": 2.798,
+      "end": 3.028
+    },
+    {
+      "text": "dangerous:",
+      "start": 3.028,
+      "end": 4.045
+    },
+    {
+      "text": "the",
+      "start": 4.045,
+      "end": 4.14
+    },
+    {
+      "text": "driver",
+      "start": 4.14,
+      "end": 4.545
+    },
+    {
+      "text": "feels",
+      "start": 4.545,
+      "end": 4.845
+    },
+    {
+      "text": "capable",
+      "start": 4.845,
+      "end": 5.375
+    },
+    {
+      "text": "even",
+      "start": 5.375,
+      "end": 5.6
+    },
+    {
+      "text": "though",
+      "start": 5.6,
+      "end": 5.77
+    },
+    {
+      "text": "his",
+      "start": 5.77,
+      "end": 5.99
+    },
+    {
+      "text": "or",
+      "start": 5.99,
+      "end": 6.09
+    },
+    {
+      "text": "her",
+      "start": 6.09,
+      "end": 6.22
+    },
+    {
+      "text": "reactions",
+      "start": 6.22,
+      "end": 6.832
+    },
+    {
+      "text": "have",
+      "start": 6.832,
+      "end": 6.937
+    },
+    {
+      "text": "already",
+      "start": 6.937,
+      "end": 7.347
+    },
+    {
+      "text": "been",
+      "start": 7.347,
+      "end": 7.49
+    },
+    {
+      "text": "impaired.",
+      "start": 7.49,
+      "end": 8.76
+    }
+  ]
+}

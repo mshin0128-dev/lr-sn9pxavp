@@ -1,0 +1,148 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 32,
+  "audio": "audio/p05/032.mp3",
+  "duration": 8.832,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.1
+    },
+    {
+      "text": "good",
+      "start": 0.1,
+      "end": 0.34
+    },
+    {
+      "text": "habit",
+      "start": 0.34,
+      "end": 0.73
+    },
+    {
+      "text": "is",
+      "start": 0.73,
+      "end": 0.856
+    },
+    {
+      "text": "to",
+      "start": 0.856,
+      "end": 0.936
+    },
+    {
+      "text": "write",
+      "start": 0.936,
+      "end": 1.166
+    },
+    {
+      "text": "a",
+      "start": 1.166,
+      "end": 1.212
+    },
+    {
+      "text": "short",
+      "start": 1.212,
+      "end": 1.557
+    },
+    {
+      "text": "summary",
+      "start": 1.557,
+      "end": 2.009
+    },
+    {
+      "text": "in",
+      "start": 2.009,
+      "end": 2.094
+    },
+    {
+      "text": "your",
+      "start": 2.094,
+      "end": 2.229
+    },
+    {
+      "text": "own",
+      "start": 2.229,
+      "end": 2.409
+    },
+    {
+      "text": "words",
+      "start": 2.409,
+      "end": 2.848
+    },
+    {
+      "text": "after",
+      "start": 2.848,
+      "end": 3.132
+    },
+    {
+      "text": "each",
+      "start": 3.132,
+      "end": 3.292
+    },
+    {
+      "text": "paper,",
+      "start": 3.292,
+      "end": 3.931
+    },
+    {
+      "text": "including",
+      "start": 3.931,
+      "end": 4.361
+    },
+    {
+      "text": "the",
+      "start": 4.361,
+      "end": 4.416
+    },
+    {
+      "text": "question,",
+      "start": 4.416,
+      "end": 5.152
+    },
+    {
+      "text": "the",
+      "start": 5.152,
+      "end": 5.232
+    },
+    {
+      "text": "method,",
+      "start": 5.232,
+      "end": 5.874
+    },
+    {
+      "text": "the",
+      "start": 5.874,
+      "end": 5.954
+    },
+    {
+      "text": "main",
+      "start": 5.954,
+      "end": 6.214
+    },
+    {
+      "text": "findings,",
+      "start": 6.214,
+      "end": 6.938
+    },
+    {
+      "text": "and",
+      "start": 6.938,
+      "end": 7.058
+    },
+    {
+      "text": "your",
+      "start": 7.058,
+      "end": 7.218
+    },
+    {
+      "text": "own",
+      "start": 7.218,
+      "end": 7.373
+    },
+    {
+      "text": "questions.",
+      "start": 7.373,
+      "end": 8.832
+    }
+  ]
+}

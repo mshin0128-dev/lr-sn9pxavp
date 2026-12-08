@@ -1,0 +1,103 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 11,
+  "audio": "audio/p02/011.mp3",
+  "duration": 6.312,
+  "words": [
+    {
+      "text": "Researchers",
+      "start": 0.015,
+      "end": 0.647
+    },
+    {
+      "text": "are",
+      "start": 0.647,
+      "end": 0.722
+    },
+    {
+      "text": "still",
+      "start": 0.722,
+      "end": 1.056
+    },
+    {
+      "text": "debating",
+      "start": 1.056,
+      "end": 1.493
+    },
+    {
+      "text": "the",
+      "start": 1.493,
+      "end": 1.558
+    },
+    {
+      "text": "details,",
+      "start": 1.558,
+      "end": 2.324
+    },
+    {
+      "text": "and",
+      "start": 2.324,
+      "end": 2.433
+    },
+    {
+      "text": "it",
+      "start": 2.433,
+      "end": 2.493
+    },
+    {
+      "text": "would",
+      "start": 2.493,
+      "end": 2.618
+    },
+    {
+      "text": "be",
+      "start": 2.618,
+      "end": 2.769
+    },
+    {
+      "text": "a",
+      "start": 2.769,
+      "end": 2.794
+    },
+    {
+      "text": "mistake",
+      "start": 2.794,
+      "end": 3.324
+    },
+    {
+      "text": "to",
+      "start": 3.324,
+      "end": 3.424
+    },
+    {
+      "text": "treat",
+      "start": 3.424,
+      "end": 3.719
+    },
+    {
+      "text": "any",
+      "start": 3.719,
+      "end": 3.94
+    },
+    {
+      "text": "single",
+      "start": 3.94,
+      "end": 4.301
+    },
+    {
+      "text": "explanation",
+      "start": 4.301,
+      "end": 4.986
+    },
+    {
+      "text": "as",
+      "start": 4.986,
+      "end": 5.142
+    },
+    {
+      "text": "final.",
+      "start": 5.142,
+      "end": 6.312
+    }
+  ]
+}

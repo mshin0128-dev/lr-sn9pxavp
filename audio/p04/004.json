@@ -1,0 +1,93 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 4,
+  "audio": "audio/p04/004.mp3",
+  "duration": 6.672,
+  "words": [
+    {
+      "text": "Concrete",
+      "start": 0.015,
+      "end": 0.51
+    },
+    {
+      "text": "is",
+      "start": 0.51,
+      "end": 0.63
+    },
+    {
+      "text": "strong",
+      "start": 0.63,
+      "end": 1.155
+    },
+    {
+      "text": "when",
+      "start": 1.155,
+      "end": 1.332
+    },
+    {
+      "text": "compressed",
+      "start": 1.332,
+      "end": 1.92
+    },
+    {
+      "text": "but",
+      "start": 1.92,
+      "end": 2.051
+    },
+    {
+      "text": "weak",
+      "start": 2.051,
+      "end": 2.377
+    },
+    {
+      "text": "in",
+      "start": 2.377,
+      "end": 2.492
+    },
+    {
+      "text": "tension;",
+      "start": 2.492,
+      "end": 3.27
+    },
+    {
+      "text": "it",
+      "start": 3.27,
+      "end": 3.355
+    },
+    {
+      "text": "cracks",
+      "start": 3.355,
+      "end": 3.795
+    },
+    {
+      "text": "under",
+      "start": 3.795,
+      "end": 4.04
+    },
+    {
+      "text": "a",
+      "start": 4.04,
+      "end": 4.055
+    },
+    {
+      "text": "relatively",
+      "start": 4.055,
+      "end": 4.64
+    },
+    {
+      "text": "small",
+      "start": 4.64,
+      "end": 5.004
+    },
+    {
+      "text": "pulling",
+      "start": 5.004,
+      "end": 5.384
+    },
+    {
+      "text": "force.",
+      "start": 5.384,
+      "end": 6.672
+    }
+  ]
+}

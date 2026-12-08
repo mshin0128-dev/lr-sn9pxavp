@@ -1,0 +1,83 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 28,
+  "audio": "audio/p02/028.mp3",
+  "duration": 5.328,
+  "words": [
+    {
+      "text": "None",
+      "start": 0.015,
+      "end": 0.255
+    },
+    {
+      "text": "of",
+      "start": 0.255,
+      "end": 0.365
+    },
+    {
+      "text": "these",
+      "start": 0.365,
+      "end": 0.562
+    },
+    {
+      "text": "suggestions",
+      "start": 0.562,
+      "end": 1.284
+    },
+    {
+      "text": "is",
+      "start": 1.284,
+      "end": 1.394
+    },
+    {
+      "text": "a",
+      "start": 1.394,
+      "end": 1.439
+    },
+    {
+      "text": "guarantee,",
+      "start": 1.439,
+      "end": 2.266
+    },
+    {
+      "text": "but",
+      "start": 2.266,
+      "end": 2.401
+    },
+    {
+      "text": "they",
+      "start": 2.401,
+      "end": 2.496
+    },
+    {
+      "text": "are",
+      "start": 2.496,
+      "end": 2.611
+    },
+    {
+      "text": "inexpensive",
+      "start": 2.611,
+      "end": 3.36
+    },
+    {
+      "text": "and",
+      "start": 3.36,
+      "end": 3.475
+    },
+    {
+      "text": "carry",
+      "start": 3.475,
+      "end": 3.836
+    },
+    {
+      "text": "little",
+      "start": 3.836,
+      "end": 4.096
+    },
+    {
+      "text": "risk.",
+      "start": 4.096,
+      "end": 5.328
+    }
+  ]
+}

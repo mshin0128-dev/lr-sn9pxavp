@@ -1,0 +1,118 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 35,
+  "audio": "audio/p05/035.mp3",
+  "duration": 7.8,
+  "words": [
+    {
+      "text": "Many",
+      "start": 0.015,
+      "end": 0.32
+    },
+    {
+      "text": "researchers",
+      "start": 0.32,
+      "end": 0.951
+    },
+    {
+      "text": "use",
+      "start": 0.951,
+      "end": 1.161
+    },
+    {
+      "text": "reference-management",
+      "start": 1.161,
+      "end": 2.075
+    },
+    {
+      "text": "software",
+      "start": 2.075,
+      "end": 2.587
+    },
+    {
+      "text": "to",
+      "start": 2.587,
+      "end": 2.697
+    },
+    {
+      "text": "organize",
+      "start": 2.697,
+      "end": 3.178
+    },
+    {
+      "text": "papers,",
+      "start": 3.178,
+      "end": 3.899
+    },
+    {
+      "text": "but",
+      "start": 3.899,
+      "end": 4.014
+    },
+    {
+      "text": "the",
+      "start": 4.014,
+      "end": 4.074
+    },
+    {
+      "text": "tool",
+      "start": 4.074,
+      "end": 4.359
+    },
+    {
+      "text": "matters",
+      "start": 4.359,
+      "end": 4.749
+    },
+    {
+      "text": "less",
+      "start": 4.749,
+      "end": 5.014
+    },
+    {
+      "text": "than",
+      "start": 5.014,
+      "end": 5.128
+    },
+    {
+      "text": "the",
+      "start": 5.128,
+      "end": 5.193
+    },
+    {
+      "text": "habit",
+      "start": 5.193,
+      "end": 5.529
+    },
+    {
+      "text": "of",
+      "start": 5.529,
+      "end": 5.649
+    },
+    {
+      "text": "recording",
+      "start": 5.649,
+      "end": 6.179
+    },
+    {
+      "text": "what",
+      "start": 6.179,
+      "end": 6.341
+    },
+    {
+      "text": "you",
+      "start": 6.341,
+      "end": 6.456
+    },
+    {
+      "text": "have",
+      "start": 6.456,
+      "end": 6.581
+    },
+    {
+      "text": "learned.",
+      "start": 6.581,
+      "end": 7.8
+    }
+  ]
+}

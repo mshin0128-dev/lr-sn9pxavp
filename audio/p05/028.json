@@ -1,0 +1,118 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 28,
+  "audio": "audio/p05/028.mp3",
+  "duration": 6.864,
+  "words": [
+    {
+      "text": "If",
+      "start": 0.015,
+      "end": 0.16
+    },
+    {
+      "text": "you",
+      "start": 0.16,
+      "end": 0.28
+    },
+    {
+      "text": "learn",
+      "start": 0.28,
+      "end": 0.58
+    },
+    {
+      "text": "to",
+      "start": 0.58,
+      "end": 0.655
+    },
+    {
+      "text": "recognize",
+      "start": 0.655,
+      "end": 1.247
+    },
+    {
+      "text": "these",
+      "start": 1.247,
+      "end": 1.407
+    },
+    {
+      "text": "signals,",
+      "start": 1.407,
+      "end": 2.169
+    },
+    {
+      "text": "you",
+      "start": 2.169,
+      "end": 2.269
+    },
+    {
+      "text": "can",
+      "start": 2.269,
+      "end": 2.415
+    },
+    {
+      "text": "follow",
+      "start": 2.415,
+      "end": 2.76
+    },
+    {
+      "text": "the",
+      "start": 2.76,
+      "end": 2.84
+    },
+    {
+      "text": "flow",
+      "start": 2.84,
+      "end": 3.171
+    },
+    {
+      "text": "of",
+      "start": 3.171,
+      "end": 3.231
+    },
+    {
+      "text": "an",
+      "start": 3.231,
+      "end": 3.311
+    },
+    {
+      "text": "argument",
+      "start": 3.311,
+      "end": 3.831
+    },
+    {
+      "text": "even",
+      "start": 3.831,
+      "end": 4.101
+    },
+    {
+      "text": "when",
+      "start": 4.101,
+      "end": 4.281
+    },
+    {
+      "text": "some",
+      "start": 4.281,
+      "end": 4.471
+    },
+    {
+      "text": "technical",
+      "start": 4.471,
+      "end": 4.907
+    },
+    {
+      "text": "terms",
+      "start": 4.907,
+      "end": 5.337
+    },
+    {
+      "text": "are",
+      "start": 5.337,
+      "end": 5.442
+    },
+    {
+      "text": "unfamiliar.",
+      "start": 5.442,
+      "end": 6.864
+    }
+  ]
+}

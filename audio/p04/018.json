@@ -1,0 +1,68 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 18,
+  "audio": "audio/p04/018.mp3",
+  "duration": 4.728,
+  "words": [
+    {
+      "text": "In",
+      "start": 0.015,
+      "end": 0.15
+    },
+    {
+      "text": "recent",
+      "start": 0.15,
+      "end": 0.559
+    },
+    {
+      "text": "years,",
+      "start": 0.559,
+      "end": 1.089
+    },
+    {
+      "text": "engineered",
+      "start": 1.089,
+      "end": 1.574
+    },
+    {
+      "text": "wood",
+      "start": 1.574,
+      "end": 1.824
+    },
+    {
+      "text": "products",
+      "start": 1.824,
+      "end": 2.299
+    },
+    {
+      "text": "have",
+      "start": 2.299,
+      "end": 2.406
+    },
+    {
+      "text": "extended",
+      "start": 2.406,
+      "end": 2.941
+    },
+    {
+      "text": "what",
+      "start": 2.941,
+      "end": 3.111
+    },
+    {
+      "text": "timber",
+      "start": 3.111,
+      "end": 3.476
+    },
+    {
+      "text": "can",
+      "start": 3.476,
+      "end": 3.647
+    },
+    {
+      "text": "do.",
+      "start": 3.647,
+      "end": 4.728
+    }
+  ]
+}

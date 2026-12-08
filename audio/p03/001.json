@@ -1,0 +1,168 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 1,
+  "audio": "audio/p03/001.mp3",
+  "duration": 10.08,
+  "words": [
+    {
+      "text": "Over",
+      "start": 0.015,
+      "end": 0.25
+    },
+    {
+      "text": "the",
+      "start": 0.25,
+      "end": 0.34
+    },
+    {
+      "text": "past",
+      "start": 0.34,
+      "end": 0.703
+    },
+    {
+      "text": "century,",
+      "start": 0.703,
+      "end": 1.442
+    },
+    {
+      "text": "engineers",
+      "start": 1.442,
+      "end": 1.973
+    },
+    {
+      "text": "have",
+      "start": 1.973,
+      "end": 2.088
+    },
+    {
+      "text": "developed",
+      "start": 2.088,
+      "end": 2.523
+    },
+    {
+      "text": "a",
+      "start": 2.523,
+      "end": 2.563
+    },
+    {
+      "text": "body",
+      "start": 2.563,
+      "end": 2.933
+    },
+    {
+      "text": "of",
+      "start": 2.933,
+      "end": 3.013
+    },
+    {
+      "text": "knowledge",
+      "start": 3.013,
+      "end": 3.43
+    },
+    {
+      "text": "about",
+      "start": 3.43,
+      "end": 3.635
+    },
+    {
+      "text": "how",
+      "start": 3.635,
+      "end": 3.835
+    },
+    {
+      "text": "buildings",
+      "start": 3.835,
+      "end": 4.276
+    },
+    {
+      "text": "behave",
+      "start": 4.276,
+      "end": 4.763
+    },
+    {
+      "text": "when",
+      "start": 4.763,
+      "end": 4.903
+    },
+    {
+      "text": "the",
+      "start": 4.903,
+      "end": 4.958
+    },
+    {
+      "text": "ground",
+      "start": 4.958,
+      "end": 5.309
+    },
+    {
+      "text": "shakes,",
+      "start": 5.309,
+      "end": 5.984
+    },
+    {
+      "text": "and",
+      "start": 5.984,
+      "end": 6.069
+    },
+    {
+      "text": "much",
+      "start": 6.069,
+      "end": 6.301
+    },
+    {
+      "text": "of",
+      "start": 6.301,
+      "end": 6.376
+    },
+    {
+      "text": "it",
+      "start": 6.376,
+      "end": 6.471
+    },
+    {
+      "text": "has",
+      "start": 6.471,
+      "end": 6.651
+    },
+    {
+      "text": "been",
+      "start": 6.651,
+      "end": 6.811
+    },
+    {
+      "text": "written",
+      "start": 6.811,
+      "end": 7.086
+    },
+    {
+      "text": "into",
+      "start": 7.086,
+      "end": 7.266
+    },
+    {
+      "text": "building",
+      "start": 7.266,
+      "end": 7.651
+    },
+    {
+      "text": "codes",
+      "start": 7.651,
+      "end": 8.028
+    },
+    {
+      "text": "after",
+      "start": 8.028,
+      "end": 8.279
+    },
+    {
+      "text": "damaging",
+      "start": 8.279,
+      "end": 8.76
+    },
+    {
+      "text": "events.",
+      "start": 8.76,
+      "end": 10.08
+    }
+  ]
+}

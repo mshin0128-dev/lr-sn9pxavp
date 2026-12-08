@@ -1,0 +1,98 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 15,
+  "audio": "audio/p04/015.mp3",
+  "duration": 7.032,
+  "words": [
+    {
+      "text": "However,",
+      "start": 0.015,
+      "end": 0.838
+    },
+    {
+      "text": "wood",
+      "start": 0.838,
+      "end": 1.063
+    },
+    {
+      "text": "is",
+      "start": 1.063,
+      "end": 1.188
+    },
+    {
+      "text": "an",
+      "start": 1.188,
+      "end": 1.253
+    },
+    {
+      "text": "anisotropic",
+      "start": 1.253,
+      "end": 2.051
+    },
+    {
+      "text": "material:",
+      "start": 2.051,
+      "end": 2.984
+    },
+    {
+      "text": "its",
+      "start": 2.984,
+      "end": 3.121
+    },
+    {
+      "text": "strength",
+      "start": 3.121,
+      "end": 3.571
+    },
+    {
+      "text": "and",
+      "start": 3.571,
+      "end": 3.686
+    },
+    {
+      "text": "stiffness",
+      "start": 3.686,
+      "end": 4.221
+    },
+    {
+      "text": "differ",
+      "start": 4.221,
+      "end": 4.566
+    },
+    {
+      "text": "depending",
+      "start": 4.566,
+      "end": 4.998
+    },
+    {
+      "text": "on",
+      "start": 4.998,
+      "end": 5.128
+    },
+    {
+      "text": "the",
+      "start": 5.128,
+      "end": 5.193
+    },
+    {
+      "text": "direction",
+      "start": 5.193,
+      "end": 5.653
+    },
+    {
+      "text": "of",
+      "start": 5.653,
+      "end": 5.748
+    },
+    {
+      "text": "the",
+      "start": 5.748,
+      "end": 5.828
+    },
+    {
+      "text": "grain.",
+      "start": 5.828,
+      "end": 7.032
+    }
+  ]
+}

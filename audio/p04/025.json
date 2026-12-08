@@ -1,0 +1,148 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 25,
+  "audio": "audio/p04/025.mp3",
+  "duration": 9.72,
+  "words": [
+    {
+      "text": "A",
+      "start": 0.015,
+      "end": 0.09
+    },
+    {
+      "text": "designer",
+      "start": 0.09,
+      "end": 0.59
+    },
+    {
+      "text": "might",
+      "start": 0.59,
+      "end": 0.831
+    },
+    {
+      "text": "choose",
+      "start": 0.831,
+      "end": 1.136
+    },
+    {
+      "text": "a",
+      "start": 1.136,
+      "end": 1.161
+    },
+    {
+      "text": "reinforced",
+      "start": 1.161,
+      "end": 1.852
+    },
+    {
+      "text": "concrete",
+      "start": 1.852,
+      "end": 2.322
+    },
+    {
+      "text": "core",
+      "start": 2.322,
+      "end": 2.672
+    },
+    {
+      "text": "for",
+      "start": 2.672,
+      "end": 2.807
+    },
+    {
+      "text": "stiffness",
+      "start": 2.807,
+      "end": 3.322
+    },
+    {
+      "text": "and",
+      "start": 3.322,
+      "end": 3.462
+    },
+    {
+      "text": "fire",
+      "start": 3.462,
+      "end": 3.836
+    },
+    {
+      "text": "resistance,",
+      "start": 3.836,
+      "end": 4.79
+    },
+    {
+      "text": "with",
+      "start": 4.79,
+      "end": 4.94
+    },
+    {
+      "text": "timber",
+      "start": 4.94,
+      "end": 5.275
+    },
+    {
+      "text": "floors",
+      "start": 5.275,
+      "end": 5.715
+    },
+    {
+      "text": "and",
+      "start": 5.715,
+      "end": 5.81
+    },
+    {
+      "text": "frames",
+      "start": 5.81,
+      "end": 6.221
+    },
+    {
+      "text": "around",
+      "start": 6.221,
+      "end": 6.523
+    },
+    {
+      "text": "it",
+      "start": 6.523,
+      "end": 6.636
+    },
+    {
+      "text": "to",
+      "start": 6.636,
+      "end": 6.726
+    },
+    {
+      "text": "reduce",
+      "start": 6.726,
+      "end": 7.136
+    },
+    {
+      "text": "the",
+      "start": 7.136,
+      "end": 7.211
+    },
+    {
+      "text": "total",
+      "start": 7.211,
+      "end": 7.508
+    },
+    {
+      "text": "weight",
+      "start": 7.508,
+      "end": 7.827
+    },
+    {
+      "text": "and",
+      "start": 7.827,
+      "end": 7.977
+    },
+    {
+      "text": "carbon",
+      "start": 7.977,
+      "end": 8.337
+    },
+    {
+      "text": "emissions.",
+      "start": 8.337,
+      "end": 9.72
+    }
+  ]
+}

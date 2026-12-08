@@ -1,0 +1,123 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 10,
+  "audio": "audio/p03/010.mp3",
+  "duration": 8.328,
+  "words": [
+    {
+      "text": "For",
+      "start": 0.015,
+      "end": 0.17
+    },
+    {
+      "text": "this",
+      "start": 0.17,
+      "end": 0.439
+    },
+    {
+      "text": "reason,",
+      "start": 0.439,
+      "end": 1.074
+    },
+    {
+      "text": "engineers",
+      "start": 1.074,
+      "end": 1.64
+    },
+    {
+      "text": "aim",
+      "start": 1.64,
+      "end": 1.87
+    },
+    {
+      "text": "for",
+      "start": 1.87,
+      "end": 2.046
+    },
+    {
+      "text": "a",
+      "start": 2.046,
+      "end": 2.066
+    },
+    {
+      "text": "balanced",
+      "start": 2.066,
+      "end": 2.536
+    },
+    {
+      "text": "arrangement",
+      "start": 2.536,
+      "end": 3.066
+    },
+    {
+      "text": "of",
+      "start": 3.066,
+      "end": 3.174
+    },
+    {
+      "text": "walls",
+      "start": 3.174,
+      "end": 3.529
+    },
+    {
+      "text": "and",
+      "start": 3.529,
+      "end": 3.624
+    },
+    {
+      "text": "frames,",
+      "start": 3.624,
+      "end": 4.345
+    },
+    {
+      "text": "and",
+      "start": 4.345,
+      "end": 4.465
+    },
+    {
+      "text": "for",
+      "start": 4.465,
+      "end": 4.63
+    },
+    {
+      "text": "a",
+      "start": 4.63,
+      "end": 4.635
+    },
+    {
+      "text": "layout",
+      "start": 4.635,
+      "end": 5.154
+    },
+    {
+      "text": "that",
+      "start": 5.154,
+      "end": 5.239
+    },
+    {
+      "text": "avoids",
+      "start": 5.239,
+      "end": 5.644
+    },
+    {
+      "text": "large",
+      "start": 5.644,
+      "end": 5.995
+    },
+    {
+      "text": "irregularities",
+      "start": 5.995,
+      "end": 6.802
+    },
+    {
+      "text": "in",
+      "start": 6.802,
+      "end": 6.907
+    },
+    {
+      "text": "stiffness.",
+      "start": 6.907,
+      "end": 8.328
+    }
+  ]
+}

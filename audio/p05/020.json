@@ -1,0 +1,113 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 20,
+  "audio": "audio/p05/020.mp3",
+  "duration": 8.376,
+  "words": [
+    {
+      "text": "Ask",
+      "start": 0.015,
+      "end": 0.32
+    },
+    {
+      "text": "whether",
+      "start": 0.32,
+      "end": 0.54
+    },
+    {
+      "text": "the",
+      "start": 0.54,
+      "end": 0.625
+    },
+    {
+      "text": "method",
+      "start": 0.625,
+      "end": 0.975
+    },
+    {
+      "text": "was",
+      "start": 0.975,
+      "end": 1.14
+    },
+    {
+      "text": "appropriate,",
+      "start": 1.14,
+      "end": 1.93
+    },
+    {
+      "text": "whether",
+      "start": 1.93,
+      "end": 2.15
+    },
+    {
+      "text": "the",
+      "start": 2.15,
+      "end": 2.29
+    },
+    {
+      "text": "experiment",
+      "start": 2.29,
+      "end": 2.862
+    },
+    {
+      "text": "included",
+      "start": 2.862,
+      "end": 3.272
+    },
+    {
+      "text": "a",
+      "start": 3.272,
+      "end": 3.322
+    },
+    {
+      "text": "suitable",
+      "start": 3.322,
+      "end": 3.722
+    },
+    {
+      "text": "comparison,",
+      "start": 3.722,
+      "end": 4.623
+    },
+    {
+      "text": "and",
+      "start": 4.623,
+      "end": 4.742
+    },
+    {
+      "text": "whether",
+      "start": 4.742,
+      "end": 4.972
+    },
+    {
+      "text": "the",
+      "start": 4.972,
+      "end": 5.117
+    },
+    {
+      "text": "authors",
+      "start": 5.117,
+      "end": 5.53
+    },
+    {
+      "text": "considered",
+      "start": 5.53,
+      "end": 5.975
+    },
+    {
+      "text": "other",
+      "start": 5.975,
+      "end": 6.22
+    },
+    {
+      "text": "possible",
+      "start": 6.22,
+      "end": 6.732
+    },
+    {
+      "text": "explanations.",
+      "start": 6.732,
+      "end": 8.376
+    }
+  ]
+}

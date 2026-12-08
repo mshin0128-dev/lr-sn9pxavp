@@ -1,0 +1,128 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 10,
+  "audio": "audio/p02/010.mp3",
+  "duration": 8.616,
+  "words": [
+    {
+      "text": "Deep",
+      "start": 0.015,
+      "end": 0.345
+    },
+    {
+      "text": "sleep",
+      "start": 0.345,
+      "end": 0.709
+    },
+    {
+      "text": "appears",
+      "start": 0.709,
+      "end": 1.134
+    },
+    {
+      "text": "to",
+      "start": 1.134,
+      "end": 1.222
+    },
+    {
+      "text": "be",
+      "start": 1.222,
+      "end": 1.367
+    },
+    {
+      "text": "particularly",
+      "start": 1.367,
+      "end": 2.052
+    },
+    {
+      "text": "important",
+      "start": 2.052,
+      "end": 2.493
+    },
+    {
+      "text": "for",
+      "start": 2.493,
+      "end": 2.618
+    },
+    {
+      "text": "facts",
+      "start": 2.618,
+      "end": 3.043
+    },
+    {
+      "text": "and",
+      "start": 3.043,
+      "end": 3.108
+    },
+    {
+      "text": "events,",
+      "start": 3.108,
+      "end": 3.852
+    },
+    {
+      "text": "while",
+      "start": 3.852,
+      "end": 4.028
+    },
+    {
+      "text": "REM",
+      "start": 4.028,
+      "end": 4.283
+    },
+    {
+      "text": "sleep",
+      "start": 4.283,
+      "end": 4.681
+    },
+    {
+      "text": "may",
+      "start": 4.681,
+      "end": 4.876
+    },
+    {
+      "text": "help",
+      "start": 4.876,
+      "end": 5.107
+    },
+    {
+      "text": "the",
+      "start": 5.107,
+      "end": 5.167
+    },
+    {
+      "text": "brain",
+      "start": 5.167,
+      "end": 5.547
+    },
+    {
+      "text": "connect",
+      "start": 5.547,
+      "end": 5.907
+    },
+    {
+      "text": "new",
+      "start": 5.907,
+      "end": 6.127
+    },
+    {
+      "text": "information",
+      "start": 6.127,
+      "end": 6.783
+    },
+    {
+      "text": "with",
+      "start": 6.783,
+      "end": 6.918
+    },
+    {
+      "text": "existing",
+      "start": 6.918,
+      "end": 7.383
+    },
+    {
+      "text": "knowledge.",
+      "start": 7.383,
+      "end": 8.616
+    }
+  ]
+}

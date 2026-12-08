@@ -1,0 +1,73 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 19,
+  "audio": "audio/p05/019.mp3",
+  "duration": 4.704,
+  "words": [
+    {
+      "text": "Here,",
+      "start": 0.015,
+      "end": 0.655
+    },
+    {
+      "text": "you",
+      "start": 0.655,
+      "end": 0.78
+    },
+    {
+      "text": "try",
+      "start": 0.78,
+      "end": 1.025
+    },
+    {
+      "text": "to",
+      "start": 1.025,
+      "end": 1.12
+    },
+    {
+      "text": "judge",
+      "start": 1.12,
+      "end": 1.535
+    },
+    {
+      "text": "whether",
+      "start": 1.535,
+      "end": 1.771
+    },
+    {
+      "text": "the",
+      "start": 1.771,
+      "end": 1.856
+    },
+    {
+      "text": "conclusions",
+      "start": 1.856,
+      "end": 2.528
+    },
+    {
+      "text": "are",
+      "start": 2.528,
+      "end": 2.603
+    },
+    {
+      "text": "supported",
+      "start": 2.603,
+      "end": 3.092
+    },
+    {
+      "text": "by",
+      "start": 3.092,
+      "end": 3.244
+    },
+    {
+      "text": "the",
+      "start": 3.244,
+      "end": 3.374
+    },
+    {
+      "text": "evidence.",
+      "start": 3.374,
+      "end": 4.704
+    }
+  ]
+}

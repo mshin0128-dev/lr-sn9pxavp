@@ -1,0 +1,78 @@
+{
+  "passageId": "p02",
+  "sentenceIndex": 8,
+  "audio": "audio/p02/008.mp3",
+  "duration": 5.184,
+  "words": [
+    {
+      "text": "Scientists",
+      "start": 0.015,
+      "end": 0.71
+    },
+    {
+      "text": "have",
+      "start": 0.71,
+      "end": 0.845
+    },
+    {
+      "text": "also",
+      "start": 0.845,
+      "end": 1.16
+    },
+    {
+      "text": "learned",
+      "start": 1.16,
+      "end": 1.561
+    },
+    {
+      "text": "that",
+      "start": 1.561,
+      "end": 1.676
+    },
+    {
+      "text": "different",
+      "start": 1.676,
+      "end": 2.041
+    },
+    {
+      "text": "stages",
+      "start": 2.041,
+      "end": 2.466
+    },
+    {
+      "text": "of",
+      "start": 2.466,
+      "end": 2.536
+    },
+    {
+      "text": "sleep",
+      "start": 2.536,
+      "end": 2.996
+    },
+    {
+      "text": "seem",
+      "start": 2.996,
+      "end": 3.26
+    },
+    {
+      "text": "to",
+      "start": 3.26,
+      "end": 3.33
+    },
+    {
+      "text": "play",
+      "start": 3.33,
+      "end": 3.576
+    },
+    {
+      "text": "different",
+      "start": 3.576,
+      "end": 3.886
+    },
+    {
+      "text": "roles.",
+      "start": 3.886,
+      "end": 5.184
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 3,
+  "audio": "audio/p05/003.mp3",
+  "duration": 2.856,
+  "words": [
+    {
+      "text": "Experienced",
+      "start": 0.015,
+      "end": 0.761
+    },
+    {
+      "text": "researchers",
+      "start": 0.761,
+      "end": 1.401
+    },
+    {
+      "text": "rarely",
+      "start": 1.401,
+      "end": 1.807
+    },
+    {
+      "text": "do",
+      "start": 1.807,
+      "end": 2.027
+    },
+    {
+      "text": "this.",
+      "start": 2.027,
+      "end": 2.856
+    }
+  ]
+}

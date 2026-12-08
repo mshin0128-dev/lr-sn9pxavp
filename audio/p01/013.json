@@ -1,0 +1,103 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 13,
+  "audio": "audio/p01/013.mp3",
+  "duration": 6.48,
+  "words": [
+    {
+      "text": "Approval",
+      "start": 0.015,
+      "end": 0.43
+    },
+    {
+      "text": "procedures",
+      "start": 0.43,
+      "end": 1.045
+    },
+    {
+      "text": "for",
+      "start": 1.045,
+      "end": 1.155
+    },
+    {
+      "text": "small",
+      "start": 1.155,
+      "end": 1.495
+    },
+    {
+      "text": "purchases",
+      "start": 1.495,
+      "end": 2.096
+    },
+    {
+      "text": "were",
+      "start": 2.096,
+      "end": 2.196
+    },
+    {
+      "text": "simplified",
+      "start": 2.196,
+      "end": 2.883
+    },
+    {
+      "text": "so",
+      "start": 2.883,
+      "end": 3.023
+    },
+    {
+      "text": "that",
+      "start": 3.023,
+      "end": 3.163
+    },
+    {
+      "text": "staff",
+      "start": 3.163,
+      "end": 3.595
+    },
+    {
+      "text": "no",
+      "start": 3.595,
+      "end": 3.725
+    },
+    {
+      "text": "longer",
+      "start": 3.725,
+      "end": 4.085
+    },
+    {
+      "text": "had",
+      "start": 4.085,
+      "end": 4.25
+    },
+    {
+      "text": "to",
+      "start": 4.25,
+      "end": 4.323
+    },
+    {
+      "text": "wait",
+      "start": 4.323,
+      "end": 4.573
+    },
+    {
+      "text": "days",
+      "start": 4.573,
+      "end": 4.933
+    },
+    {
+      "text": "for",
+      "start": 4.933,
+      "end": 5.095
+    },
+    {
+      "text": "a",
+      "start": 5.095,
+      "end": 5.11
+    },
+    {
+      "text": "signature.",
+      "start": 5.11,
+      "end": 6.48
+    }
+  ]
+}

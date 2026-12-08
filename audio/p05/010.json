@@ -1,0 +1,43 @@
+{
+  "passageId": "p05",
+  "sentenceIndex": 10,
+  "audio": "audio/p05/010.mp3",
+  "duration": 2.184,
+  "words": [
+    {
+      "text": "Is",
+      "start": 0.015,
+      "end": 0.175
+    },
+    {
+      "text": "the",
+      "start": 0.175,
+      "end": 0.26
+    },
+    {
+      "text": "paper",
+      "start": 0.26,
+      "end": 0.695
+    },
+    {
+      "text": "relevant",
+      "start": 0.695,
+      "end": 1.158
+    },
+    {
+      "text": "to",
+      "start": 1.158,
+      "end": 1.229
+    },
+    {
+      "text": "my",
+      "start": 1.229,
+      "end": 1.399
+    },
+    {
+      "text": "work?",
+      "start": 1.399,
+      "end": 2.184
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 13,
+  "audio": "audio/p04/013.mp3",
+  "duration": 7.176,
+  "words": [
+    {
+      "text": "Because",
+      "start": 0.015,
+      "end": 0.441
+    },
+    {
+      "text": "the",
+      "start": 0.441,
+      "end": 0.516
+    },
+    {
+      "text": "weight",
+      "start": 0.516,
+      "end": 0.816
+    },
+    {
+      "text": "of",
+      "start": 0.816,
+      "end": 0.906
+    },
+    {
+      "text": "a",
+      "start": 0.906,
+      "end": 0.956
+    },
+    {
+      "text": "building",
+      "start": 0.956,
+      "end": 1.406
+    },
+    {
+      "text": "directly",
+      "start": 1.406,
+      "end": 1.877
+    },
+    {
+      "text": "affects",
+      "start": 1.877,
+      "end": 2.249
+    },
+    {
+      "text": "the",
+      "start": 2.249,
+      "end": 2.299
+    },
+    {
+      "text": "seismic",
+      "start": 2.299,
+      "end": 2.773
+    },
+    {
+      "text": "force,",
+      "start": 2.773,
+      "end": 3.552
+    },
+    {
+      "text": "a",
+      "start": 3.552,
+      "end": 3.572
+    },
+    {
+      "text": "light",
+      "start": 3.572,
+      "end": 3.887
+    },
+    {
+      "text": "structure",
+      "start": 3.887,
+      "end": 4.355
+    },
+    {
+      "text": "can",
+      "start": 4.355,
+      "end": 4.48
+    },
+    {
+      "text": "have",
+      "start": 4.48,
+      "end": 4.63
+    },
+    {
+      "text": "an",
+      "start": 4.63,
+      "end": 4.707
+    },
+    {
+      "text": "advantage",
+      "start": 4.707,
+      "end": 5.272
+    },
+    {
+      "text": "in",
+      "start": 5.272,
+      "end": 5.372
+    },
+    {
+      "text": "earthquake",
+      "start": 5.372,
+      "end": 5.863
+    },
+    {
+      "text": "regions.",
+      "start": 5.863,
+      "end": 7.176
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 21,
+  "audio": "audio/p04/021.mp3",
+  "duration": 4.68,
+  "words": [
+    {
+      "text": "These",
+      "start": 0.015,
+      "end": 0.315
+    },
+    {
+      "text": "products",
+      "start": 0.315,
+      "end": 0.826
+    },
+    {
+      "text": "have",
+      "start": 0.826,
+      "end": 0.916
+    },
+    {
+      "text": "been",
+      "start": 0.916,
+      "end": 1.081
+    },
+    {
+      "text": "used",
+      "start": 1.081,
+      "end": 1.426
+    },
+    {
+      "text": "for",
+      "start": 1.426,
+      "end": 1.566
+    },
+    {
+      "text": "multi-story",
+      "start": 1.566,
+      "end": 2.363
+    },
+    {
+      "text": "buildings",
+      "start": 2.363,
+      "end": 2.82
+    },
+    {
+      "text": "in",
+      "start": 2.82,
+      "end": 2.93
+    },
+    {
+      "text": "several",
+      "start": 2.93,
+      "end": 3.285
+    },
+    {
+      "text": "countries.",
+      "start": 3.285,
+      "end": 4.68
+    }
+  ]
+}

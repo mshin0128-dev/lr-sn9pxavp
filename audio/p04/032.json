@@ -1,0 +1,63 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 32,
+  "audio": "audio/p04/032.mp3",
+  "duration": 4.704,
+  "words": [
+    {
+      "text": "Such",
+      "start": 0.015,
+      "end": 0.36
+    },
+    {
+      "text": "life-cycle",
+      "start": 0.36,
+      "end": 0.966
+    },
+    {
+      "text": "thinking",
+      "start": 0.966,
+      "end": 1.416
+    },
+    {
+      "text": "may",
+      "start": 1.416,
+      "end": 1.606
+    },
+    {
+      "text": "well",
+      "start": 1.606,
+      "end": 1.866
+    },
+    {
+      "text": "shape",
+      "start": 1.866,
+      "end": 2.242
+    },
+    {
+      "text": "the",
+      "start": 2.242,
+      "end": 2.302
+    },
+    {
+      "text": "next",
+      "start": 2.302,
+      "end": 2.617
+    },
+    {
+      "text": "generation",
+      "start": 2.617,
+      "end": 3.155
+    },
+    {
+      "text": "of",
+      "start": 3.155,
+      "end": 3.225
+    },
+    {
+      "text": "structures.",
+      "start": 3.225,
+      "end": 4.704
+    }
+  ]
+}

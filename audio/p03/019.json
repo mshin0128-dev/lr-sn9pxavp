@@ -1,0 +1,203 @@
+{
+  "passageId": "p03",
+  "sentenceIndex": 19,
+  "audio": "audio/p03/019.mp3",
+  "duration": 12.648,
+  "words": [
+    {
+      "text": "Because",
+      "start": 0.015,
+      "end": 0.456
+    },
+    {
+      "text": "the",
+      "start": 0.456,
+      "end": 0.596
+    },
+    {
+      "text": "isolated",
+      "start": 0.596,
+      "end": 1.17
+    },
+    {
+      "text": "structure",
+      "start": 1.17,
+      "end": 1.706
+    },
+    {
+      "text": "has",
+      "start": 1.706,
+      "end": 1.876
+    },
+    {
+      "text": "a",
+      "start": 1.876,
+      "end": 1.891
+    },
+    {
+      "text": "long",
+      "start": 1.891,
+      "end": 2.256
+    },
+    {
+      "text": "natural",
+      "start": 2.256,
+      "end": 2.647
+    },
+    {
+      "text": "period,",
+      "start": 2.647,
+      "end": 3.397
+    },
+    {
+      "text": "it",
+      "start": 3.397,
+      "end": 3.472
+    },
+    {
+      "text": "responds",
+      "start": 3.472,
+      "end": 4.008
+    },
+    {
+      "text": "to",
+      "start": 4.008,
+      "end": 4.108
+    },
+    {
+      "text": "the",
+      "start": 4.108,
+      "end": 4.198
+    },
+    {
+      "text": "ground",
+      "start": 4.198,
+      "end": 4.618
+    },
+    {
+      "text": "in",
+      "start": 4.618,
+      "end": 4.697
+    },
+    {
+      "text": "a",
+      "start": 4.697,
+      "end": 4.757
+    },
+    {
+      "text": "gentle",
+      "start": 4.757,
+      "end": 5.117
+    },
+    {
+      "text": "swaying",
+      "start": 5.117,
+      "end": 5.537
+    },
+    {
+      "text": "motion",
+      "start": 5.537,
+      "end": 5.996
+    },
+    {
+      "text": "rather",
+      "start": 5.996,
+      "end": 6.276
+    },
+    {
+      "text": "than",
+      "start": 6.276,
+      "end": 6.381
+    },
+    {
+      "text": "a",
+      "start": 6.381,
+      "end": 6.426
+    },
+    {
+      "text": "violent",
+      "start": 6.426,
+      "end": 6.826
+    },
+    {
+      "text": "shaking,",
+      "start": 6.826,
+      "end": 7.628
+    },
+    {
+      "text": "and",
+      "start": 7.628,
+      "end": 7.723
+    },
+    {
+      "text": "the",
+      "start": 7.723,
+      "end": 7.795
+    },
+    {
+      "text": "deformation",
+      "start": 7.795,
+      "end": 8.495
+    },
+    {
+      "text": "is",
+      "start": 8.495,
+      "end": 8.612
+    },
+    {
+      "text": "concentrated",
+      "start": 8.612,
+      "end": 9.277
+    },
+    {
+      "text": "in",
+      "start": 9.277,
+      "end": 9.385
+    },
+    {
+      "text": "the",
+      "start": 9.385,
+      "end": 9.495
+    },
+    {
+      "text": "isolation",
+      "start": 9.495,
+      "end": 10.106
+    },
+    {
+      "text": "layer",
+      "start": 10.106,
+      "end": 10.446
+    },
+    {
+      "text": "rather",
+      "start": 10.446,
+      "end": 10.744
+    },
+    {
+      "text": "than",
+      "start": 10.744,
+      "end": 10.869
+    },
+    {
+      "text": "in",
+      "start": 10.869,
+      "end": 10.994
+    },
+    {
+      "text": "the",
+      "start": 10.994,
+      "end": 11.054
+    },
+    {
+      "text": "floors",
+      "start": 11.054,
+      "end": 11.487
+    },
+    {
+      "text": "above.",
+      "start": 11.487,
+      "end": 12.648
+    }
+  ]
+}

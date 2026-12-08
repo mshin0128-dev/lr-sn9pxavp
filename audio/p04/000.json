@@ -1,0 +1,103 @@
+{
+  "passageId": "p04",
+  "sentenceIndex": 0,
+  "audio": "audio/p04/000.mp3",
+  "duration": 6.936,
+  "words": [
+    {
+      "text": "Reinforced",
+      "start": 0.015,
+      "end": 0.697
+    },
+    {
+      "text": "concrete",
+      "start": 0.697,
+      "end": 1.228
+    },
+    {
+      "text": "and",
+      "start": 1.228,
+      "end": 1.393
+    },
+    {
+      "text": "timber",
+      "start": 1.393,
+      "end": 1.843
+    },
+    {
+      "text": "are",
+      "start": 1.843,
+      "end": 1.947
+    },
+    {
+      "text": "among",
+      "start": 1.947,
+      "end": 2.167
+    },
+    {
+      "text": "the",
+      "start": 2.167,
+      "end": 2.217
+    },
+    {
+      "text": "most",
+      "start": 2.217,
+      "end": 2.497
+    },
+    {
+      "text": "widely",
+      "start": 2.497,
+      "end": 2.918
+    },
+    {
+      "text": "used",
+      "start": 2.918,
+      "end": 3.237
+    },
+    {
+      "text": "structural",
+      "start": 3.237,
+      "end": 3.714
+    },
+    {
+      "text": "materials,",
+      "start": 3.714,
+      "end": 4.566
+    },
+    {
+      "text": "yet",
+      "start": 4.566,
+      "end": 4.741
+    },
+    {
+      "text": "they",
+      "start": 4.741,
+      "end": 4.836
+    },
+    {
+      "text": "could",
+      "start": 4.836,
+      "end": 4.976
+    },
+    {
+      "text": "hardly",
+      "start": 4.976,
+      "end": 5.362
+    },
+    {
+      "text": "be",
+      "start": 5.362,
+      "end": 5.487
+    },
+    {
+      "text": "more",
+      "start": 5.487,
+      "end": 5.717
+    },
+    {
+      "text": "different.",
+      "start": 5.717,
+      "end": 6.936
+    }
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "passageId": "p01",
+  "sentenceIndex": 22,
+  "audio": "audio/p01/022.mp3",
+  "duration": 9.264,
+  "words": [
+    {
+      "text": "Productivity",
+      "start": 0.015,
+      "end": 0.724
+    },
+    {
+      "text": "was",
+      "start": 0.724,
+      "end": 0.917
+    },
+    {
+      "text": "harder",
+      "start": 0.917,
+      "end": 1.232
+    },
+    {
+      "text": "to",
+      "start": 1.232,
+      "end": 1.332
+    },
+    {
+      "text": "judge,",
+      "start": 1.332,
+      "end": 1.955
+    },
+    {
+      "text": "since",
+      "start": 1.955,
+      "end": 2.195
+    },
+    {
+      "text": "it",
+      "start": 2.195,
+      "end": 2.26
+    },
+    {
+      "text": "depends",
+      "start": 2.26,
+      "end": 2.701
+    },
+    {
+      "text": "on",
+      "start": 2.701,
+      "end": 2.836
+    },
+    {
+      "text": "many",
+      "start": 2.836,
+      "end": 3.071
+    },
+    {
+      "text": "factors,",
+      "start": 3.071,
+      "end": 3.865
+    },
+    {
+      "text": "but",
+      "start": 3.865,
+      "end": 3.985
+    },
+    {
+      "text": "the",
+      "start": 3.985,
+      "end": 4.04
+    },
+    {
+      "text": "finance",
+      "start": 4.04,
+      "end": 4.506
+    },
+    {
+      "text": "department",
+      "start": 4.506,
+      "end": 4.936
+    },
+    {
+      "text": "found",
+      "start": 4.936,
+      "end": 5.221
+    },
+    {
+      "text": "that",
+      "start": 5.221,
+      "end": 5.321
+    },
+    {
+      "text": "sales",
+      "start": 5.321,
+      "end": 5.761
+    },
+    {
+      "text": "and",
+      "start": 5.761,
+      "end": 5.851
+    },
+    {
+      "text": "order",
+      "start": 5.851,
+      "end": 6.112
+    },
+    {
+      "text": "processing",
+      "start": 6.112,
+      "end": 6.706
+    },
+    {
+      "text": "times",
+      "start": 6.706,
+      "end": 7.149
+    },
+    {
+      "text": "had",
+      "start": 7.149,
+      "end": 7.299
+    },
+    {
+      "text": "remained",
+      "start": 7.299,
+      "end": 7.634
+    },
+    {
+      "text": "broadly",
+      "start": 7.634,
+      "end": 8.045
+    },
+    {
+      "text": "stable.",
+      "start": 8.045,
+      "end": 9.264
+    }
+  ]
+}
